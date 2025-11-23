@@ -1,0 +1,593 @@
+{
+  "app": {
+    "printPreview": "Çap ön baxışı",
+    "savePdf": "PDF-i yadda saxla",
+    "print": "Çap et",
+    "back": "Geri qayıt",
+    "pdfSavedInfo": "PDF saxlanıldı. Sənədlər qovluğunu yoxlayın və ya Paylaş menyusundan istifadə edin.",
+    "pdfSaveError": "PDF saxlanılarkən xəta baş verdi. Yenidən cəhd edin.",
+    "pdfCreateError": "PDF yaradılarkən xəta baş verdi. Yenidən cəhd edin.",
+    "pdfJobName": "İlk Sözlər Kartları",
+    "shareTitle": "PDF saxlanıldı",
+    "shareText": "PDF faylı saxlanıldı. Paylaşmaq istəyirsiniz?",
+    "shareDialogTitle": "PDF paylaş",
+    "developing": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "choice": {
+    "readQuestion": "Sualı səsləndir",
+    "matchPrompt": "Hansısı buna uyğundur?",
+    "label": "Yarlıq",
+    "hint": "İpucu",
+    "showLabel": "Yarlıqları göstər",
+    "hideLabel": "Yarlıqları gizlət",
+    "showHint": "İpucunu göstər",
+    "hideHint": "İpucunu gizlət",
+    "banImageAria": "Bu şəkli bir daha göstərmə",
+    "learnColors": "Rəngləri öyrən",
+    "learnShapes": "Formaları öyrən",
+    "learnEmotions": "Hissləri öyrən"
+  },
+  "feedback": {
+    "correctPrefix": "Bəli, bu",
+    "wrongPrefix": "Xeyr, bu",
+    "sentence": {
+      "correct": "Bəli, bu {adjective} {noun}.",
+      "wrong": "Xeyr, bu {adjective} {noun}."
+    },
+    "rightPrefix": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "settings": {
+    "language": "Dil",
+    "languageSubtitle": "İnterfeys və səs dili",
+    "languageNote": "Hərf fəaliyyətləri hələlik yalnız türk dilindədir."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Əşyalar",
+      "subtitle": "Türk dili xaricində dillər üçün sabit sual‑cavab dəstləri"
+    }
+  },
+  "accessibility": {
+    "autoSpeakOn": "[AZ-TRANSLATION-NEEDED]",
+    "autoSpeakOff": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "menu": {
+    "hello": "[AZ-TRANSLATION-NEEDED]",
+    "appTitle": "[AZ-TRANSLATION-NEEDED]",
+    "random": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "parentTips": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "letterSound": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "objects": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "concepts": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "reasoning": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "fineMotor": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "fineMotor": {
+        "lineTracing": "[AZ-TRANSLATION-NEEDED]",
+        "shapeColoring": "[AZ-TRANSLATION-NEEDED]",
+        "rhythmFollowing": "[AZ-TRANSLATION-NEEDED]"
+      }
+    }
+  },
+  "reasoning": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "functionalMatching": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "causeEffect": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "sequencingStories": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "patternCompletion": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "sudoku": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "memoryCards": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "subtitle": "[AZ-TRANSLATION-NEEDED]",
+        "instruction": "[AZ-TRANSLATION-NEEDED]",
+        "memorizeTitle": "[AZ-TRANSLATION-NEEDED]",
+        "playTitle": "[AZ-TRANSLATION-NEEDED]"
+      }
+    }
+  },
+  "communication": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "subtitle": "[AZ-TRANSLATION-NEEDED]",
+    "composeHint": "[AZ-TRANSLATION-NEEDED]",
+    "printHint": "[AZ-TRANSLATION-NEEDED]",
+    "finishSelection": "[AZ-TRANSLATION-NEEDED]",
+    "addToBasket": "[AZ-TRANSLATION-NEEDED]",
+    "finishSelectionAria": "[AZ-TRANSLATION-NEEDED]",
+    "selectForPrintAria": "[AZ-TRANSLATION-NEEDED]",
+    "clearSentenceAria": "[AZ-TRANSLATION-NEEDED]",
+    "speakSentenceAria": "[AZ-TRANSLATION-NEEDED]",
+    "selectCardsForCategory": "[AZ-TRANSLATION-NEEDED]",
+    "printSelectionHelp": "[AZ-TRANSLATION-NEEDED]",
+    "printSelectionCount": "[AZ-TRANSLATION-NEEDED]",
+    "removeFromBasket": "[AZ-TRANSLATION-NEEDED]",
+    "printBasketTitle": "[AZ-TRANSLATION-NEEDED]",
+    "basketEmpty": "[AZ-TRANSLATION-NEEDED]",
+    "basketEmptyHelp": "[AZ-TRANSLATION-NEEDED]",
+    "clear": "[AZ-TRANSLATION-NEEDED]",
+    "clearBasketAria": "[AZ-TRANSLATION-NEEDED]",
+    "printSelectedAria": "[AZ-TRANSLATION-NEEDED]",
+    "printPoolLimitWarning": "[AZ-TRANSLATION-NEEDED]",
+    "printPoolLimitTooMany": "[AZ-TRANSLATION-NEEDED]",
+    "categories": {
+      "ihtiyaclar": "[AZ-TRANSLATION-NEEDED]",
+      "eylemler": "[AZ-TRANSLATION-NEEDED]",
+      "duygular": "[AZ-TRANSLATION-NEEDED]",
+      "kisiler": "[AZ-TRANSLATION-NEEDED]",
+      "yerler": "[AZ-TRANSLATION-NEEDED]",
+      "esyalar": "[AZ-TRANSLATION-NEEDED]",
+      "hayvanlar": "[AZ-TRANSLATION-NEEDED]",
+      "tasitlar": "[AZ-TRANSLATION-NEEDED]"
+    }
+  },
+  "settingsEx": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "premium": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "desc": "[AZ-TRANSLATION-NEEDED]",
+      "cta": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "profile": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "active": "[AZ-TRANSLATION-NEEDED]",
+      "manage": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "theme": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "general": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "mute": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "autoSpeak": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "fastMode": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "content": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "banButton": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "manageBanned": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "activityManagement": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "data": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "reset": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]",
+      "confirm": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "about": {
+      "title": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "privacy": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "subtitle": "[AZ-TRANSLATION-NEEDED]",
+      "read": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "backToSettingsAria": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "achievements": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "subtitle": "[AZ-TRANSLATION-NEEDED]",
+    "viewReportAria": "[AZ-TRANSLATION-NEEDED]",
+    "completed": "[AZ-TRANSLATION-NEEDED]",
+    "categories": {
+      "letterSound": "[AZ-TRANSLATION-NEEDED]",
+      "objects": "[AZ-TRANSLATION-NEEDED]",
+      "concept": "[AZ-TRANSLATION-NEEDED]",
+      "reasoning": "[AZ-TRANSLATION-NEEDED]"
+    }
+  },
+  "common": {
+    "previous": "[AZ-TRANSLATION-NEEDED]",
+    "next": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "letters": {
+    "groups": "[AZ-TRANSLATION-NEEDED]",
+    "letters": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "completion": {
+    "heading": "[AZ-TRANSLATION-NEEDED]",
+    "msg": {
+      "low": "[AZ-TRANSLATION-NEEDED]",
+      "mid": "[AZ-TRANSLATION-NEEDED]",
+      "high": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "restart": "[AZ-TRANSLATION-NEEDED]",
+    "home": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "story": {
+    "readStory": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "themes": {
+    "simple": "[AZ-TRANSLATION-NEEDED]",
+    "balon": "[AZ-TRANSLATION-NEEDED]",
+    "gunes": "[AZ-TRANSLATION-NEEDED]",
+    "tilki": "[AZ-TRANSLATION-NEEDED]",
+    "ay": "[AZ-TRANSLATION-NEEDED]",
+    "geceorman": "[AZ-TRANSLATION-NEEDED]",
+    "yagmur": "[AZ-TRANSLATION-NEEDED]",
+    "kus": "[AZ-TRANSLATION-NEEDED]",
+    "tilki2": "[AZ-TRANSLATION-NEEDED]",
+    "kedi": "[AZ-TRANSLATION-NEEDED]",
+    "kar": "[AZ-TRANSLATION-NEEDED]",
+    "gunbatimi": "[AZ-TRANSLATION-NEEDED]",
+    "ay2": "[AZ-TRANSLATION-NEEDED]",
+    "zurafa": "[AZ-TRANSLATION-NEEDED]",
+    "geometri": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "tabs": {
+    "activities": "[AZ-TRANSLATION-NEEDED]",
+    "communication": "[AZ-TRANSLATION-NEEDED]",
+    "achievements": "[AZ-TRANSLATION-NEEDED]",
+    "settings": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "activityMgmt": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "objects": "[AZ-TRANSLATION-NEEDED]",
+    "concepts": "[AZ-TRANSLATION-NEEDED]",
+    "reasoning": "[AZ-TRANSLATION-NEEDED]",
+    "fineMotor": "[AZ-TRANSLATION-NEEDED]",
+    "enableAll": "[AZ-TRANSLATION-NEEDED]",
+    "enableAllHelp": "[AZ-TRANSLATION-NEEDED]",
+    "lineTracing": "[AZ-TRANSLATION-NEEDED]",
+    "shapeColoring": "[AZ-TRANSLATION-NEEDED]",
+    "rhythmFollowing": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "consent": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "body": "[AZ-TRANSLATION-NEEDED]",
+    "accept": "[AZ-TRANSLATION-NEEDED]",
+    "viewPolicy": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "letters.noWordsForGroup": "[AZ-TRANSLATION-NEEDED]",
+  "letters.couldNotCreateForLetter": "[AZ-TRANSLATION-NEEDED]",
+  "letters.syllableRestarting": "[AZ-TRANSLATION-NEEDED]",
+  "objects.noTestForCategory": "[AZ-TRANSLATION-NEEDED]",
+  "objects.activityRestarting": "[AZ-TRANSLATION-NEEDED]",
+  "categories.objectsIntl.noCuratedSet": "[AZ-TRANSLATION-NEEDED]",
+  "app.noContentForActivity": "[AZ-TRANSLATION-NEEDED]",
+  "app.noMoreImagesForActivity": "[AZ-TRANSLATION-NEEDED]",
+  "app.noActivitySelected": "[AZ-TRANSLATION-NEEDED]",
+  "app.activityLoadError": "[AZ-TRANSLATION-NEEDED]",
+  "app.randomActivityRestarting": "[AZ-TRANSLATION-NEEDED]",
+  "app.activityRestarting": "[AZ-TRANSLATION-NEEDED]",
+  "objects": {
+    "categories": {
+      "hayvan": "[AZ-TRANSLATION-NEEDED]",
+      "meyve": "[AZ-TRANSLATION-NEEDED]",
+      "sebze": "[AZ-TRANSLATION-NEEDED]",
+      "yiyecek": "[AZ-TRANSLATION-NEEDED]",
+      "giysi": "[AZ-TRANSLATION-NEEDED]",
+      "vücut": "[AZ-TRANSLATION-NEEDED]",
+      "mutfak": "[AZ-TRANSLATION-NEEDED]",
+      "ev": "[AZ-TRANSLATION-NEEDED]",
+      "ev_esya": "[AZ-TRANSLATION-NEEDED]",
+      "oyuncak": "[AZ-TRANSLATION-NEEDED]",
+      "ulasim": "[AZ-TRANSLATION-NEEDED]",
+      "muzik_aleti": "[AZ-TRANSLATION-NEEDED]",
+      "tamir_aleti": "[AZ-TRANSLATION-NEEDED]",
+      "eglence": "[AZ-TRANSLATION-NEEDED]",
+      "okul_esya": "[AZ-TRANSLATION-NEEDED]",
+      "profession": "[AZ-TRANSLATION-NEEDED]",
+      "insan": "[AZ-TRANSLATION-NEEDED]",
+      "bitki": "[AZ-TRANSLATION-NEEDED]",
+      "doğal yapı": "[AZ-TRANSLATION-NEEDED]",
+      "doğal nesne": "[AZ-TRANSLATION-NEEDED]",
+      "doğa olayı": "[AZ-TRANSLATION-NEEDED]",
+      "yer": "[AZ-TRANSLATION-NEEDED]",
+      "bina": "[AZ-TRANSLATION-NEEDED]",
+      "uzay": "[AZ-TRANSLATION-NEEDED]"
+    }
+  },
+  "parentTips": {
+    "guide": "[AZ-TRANSLATION-NEEDED]",
+    "learnTogether": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "text": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "profile": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "text": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "settings": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "themed": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "fastMode": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "ban": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      }
+    },
+    "progress": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "achievements": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      },
+      "report": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      }
+    },
+    "communication": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "text": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "customize": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "text": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "randomMode": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "text": "[AZ-TRANSLATION-NEEDED]"
+    },
+    "extra": {
+      "title": "[AZ-TRANSLATION-NEEDED]",
+      "practice": {
+        "title": "[AZ-TRANSLATION-NEEDED]",
+        "text": "[AZ-TRANSLATION-NEEDED]"
+      }
+    }
+  },
+  "questions": {
+    "q_which_is_different": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_big": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_small": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_higher": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_lower": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_left": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_right": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_on": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_under": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_few": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_many": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_odd": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_even": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_color": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_shape": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_object": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_shiny": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_matte": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_transparent": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_opaque": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_straight": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_curved": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_crowded": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_sparse": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_pointed": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_blunt": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_thick": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_thin": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_wide": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_narrow": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_hard": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_soft": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_rough": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_smooth": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_heavy": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_light": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_hot": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_cold": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_wet": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_dry": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_open": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_closed": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_hungry": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_full": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_messy": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_tidy": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_noisy": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_quiet": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_old": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_new": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_young": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_lazy": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_hardworking": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_fresh": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_stale": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_upright": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_alive": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_lifeless": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_bitter": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_sweet": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_sour": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_thorny": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_knotted": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_untied": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_long": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_short": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_wrinkled": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_broken": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_intact": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_clean": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_dirty": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_above": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_below": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_are_beside": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_are_opposite": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_in_front": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_behind": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_inside": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_outside": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_between": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_near": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_far": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_deep": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_shallow": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_faces_left": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_faces_right": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_before": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_after": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_day": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_night": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_fast": "[AZ-TRANSLATION-NEEDED]",
+    "q_which_is_slow": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_after_socks": "[AZ-TRANSLATION-NEEDED]",
+    "q_where_use_pillow": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_eat_soup_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_color_picture_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_write_paper_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_brush_teeth_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_hammer_nail_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_open_door_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_what_eat_pasta_with": "[AZ-TRANSLATION-NEEDED]",
+    "q_where_put_money": "[AZ-TRANSLATION-NEEDED]",
+    "q_does_this_have_sound": "[AZ-TRANSLATION-NEEDED]",
+    "q_put_ball_in_box": "[AZ-TRANSLATION-NEEDED]",
+    "q_put_book_on_table": "[AZ-TRANSLATION-NEEDED]",
+    "q_put_car_left_of_house": "[AZ-TRANSLATION-NEEDED]",
+    "q_put_apple_right_of_basket": "[AZ-TRANSLATION-NEEDED]",
+    "q_put_shoe_under_bed": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "parentReport": {
+    "title": "[AZ-TRANSLATION-NEEDED]",
+    "goBackAria": "[AZ-TRANSLATION-NEEDED]",
+    "viewAchievementsAria": "[AZ-TRANSLATION-NEEDED]",
+    "mostChallenging": "[AZ-TRANSLATION-NEEDED]",
+    "bestPerforming": "[AZ-TRANSLATION-NEEDED]",
+    "recommendations": "[AZ-TRANSLATION-NEEDED]",
+    "fullReport": "[AZ-TRANSLATION-NEEDED]",
+    "recentActivities": "[AZ-TRANSLATION-NEEDED]",
+    "successLabel": "[AZ-TRANSLATION-NEEDED]",
+    "errorLabel": "[AZ-TRANSLATION-NEEDED]",
+    "attemptsLabel": "[AZ-TRANSLATION-NEEDED]",
+    "noChallengesFound": "[AZ-TRANSLATION-NEEDED]",
+    "noSuccessDataYet": "[AZ-TRANSLATION-NEEDED]",
+    "noRecentActivities": "[AZ-TRANSLATION-NEEDED]",
+    "recommendationFocusOn": "[AZ-TRANSLATION-NEEDED]",
+    "recommendationModel": "[AZ-TRANSLATION-NEEDED]",
+    "recommendationReinforce": "[AZ-TRANSLATION-NEEDED]",
+    "recommendationGeneral": "[AZ-TRANSLATION-NEEDED]"
+  },
+  "concepts": {
+    "basic": "[AZ-TRANSLATION-NEEDED]",
+    "dimensional": "[AZ-TRANSLATION-NEEDED]",
+    "tactile": "[AZ-TRANSLATION-NEEDED]",
+    "state": "[AZ-TRANSLATION-NEEDED]",
+    "quantity": "[AZ-TRANSLATION-NEEDED]",
+    "location": "[AZ-TRANSLATION-NEEDED]",
+    "time": "[AZ-TRANSLATION-NEEDED]",
+    "activities": {
+      "yesNo": "[AZ-TRANSLATION-NEEDED]",
+      "colors": "[AZ-TRANSLATION-NEEDED]",
+      "shapes": "[AZ-TRANSLATION-NEEDED]",
+      "emotions": "[AZ-TRANSLATION-NEEDED]",
+      "parlakMat": "[AZ-TRANSLATION-NEEDED]",
+      "seffafOpak": "[AZ-TRANSLATION-NEEDED]",
+      "straightCurved": "[AZ-TRANSLATION-NEEDED]",
+      "bigSmall": "[AZ-TRANSLATION-NEEDED]",
+      "longShort": "[AZ-TRANSLATION-NEEDED]",
+      "thinThick": "[AZ-TRANSLATION-NEEDED]",
+      "wideNarrow": "[AZ-TRANSLATION-NEEDED]",
+      "heavyLight": "[AZ-TRANSLATION-NEEDED]",
+      "derinSig": "[AZ-TRANSLATION-NEEDED]",
+      "kalabalikTenha": "[AZ-TRANSLATION-NEEDED]",
+      "hardSoft": "[AZ-TRANSLATION-NEEDED]",
+      "roughSmooth": "[AZ-TRANSLATION-NEEDED]",
+      "dikenliPuruzsuz": "[AZ-TRANSLATION-NEEDED]",
+      "kirisikDuzgun": "[AZ-TRANSLATION-NEEDED]",
+      "sivriKut": "[AZ-TRANSLATION-NEEDED]",
+      "oldNew": "[AZ-TRANSLATION-NEEDED]",
+      "youngOld": "[AZ-TRANSLATION-NEEDED]",
+      "cleanDirty": "[AZ-TRANSLATION-NEEDED]",
+      "wetDry": "[AZ-TRANSLATION-NEEDED]",
+      "openClosed": "[AZ-TRANSLATION-NEEDED]",
+      "aliveLifeless": "[AZ-TRANSLATION-NEEDED]",
+      "brokenIntact": "[AZ-TRANSLATION-NEEDED]",
+      "messyClean": "[AZ-TRANSLATION-NEEDED]",
+      "tazeBayat": "[AZ-TRANSLATION-NEEDED]",
+      "dugumCozuk": "[AZ-TRANSLATION-NEEDED]",
+      "hungryFull": "[AZ-TRANSLATION-NEEDED]",
+      "tembelCaliskan": "[AZ-TRANSLATION-NEEDED]",
+      "hotCold": "[AZ-TRANSLATION-NEEDED]",
+      "bitterSweet": "[AZ-TRANSLATION-NEEDED]",
+      "tersDuz": "[AZ-TRANSLATION-NEEDED]",
+      "fewMuch": "[AZ-TRANSLATION-NEEDED]",
+      "halfQuarterWhole": "[AZ-TRANSLATION-NEEDED]",
+      "fullEmpty": "[AZ-TRANSLATION-NEEDED]",
+      "oddEven": "[AZ-TRANSLATION-NEEDED]",
+      "onUnder": "[AZ-TRANSLATION-NEEDED]",
+      "belowAbove": "[AZ-TRANSLATION-NEEDED]",
+      "inFrontOfBehind": "[AZ-TRANSLATION-NEEDED]",
+      "insideOutside": "[AZ-TRANSLATION-NEEDED]",
+      "besideOpposite": "[AZ-TRANSLATION-NEEDED]",
+      "between": "[AZ-TRANSLATION-NEEDED]",
+      "leftRight": "[AZ-TRANSLATION-NEEDED]",
+      "nearFar": "[AZ-TRANSLATION-NEEDED]",
+      "highLow": "[AZ-TRANSLATION-NEEDED]",
+      "beforeAfter": "[AZ-TRANSLATION-NEEDED]",
+      "dayNight": "[AZ-TRANSLATION-NEEDED]",
+      "fastSlow": "[AZ-TRANSLATION-NEEDED]",
+      "senses": "[AZ-TRANSLATION-NEEDED]"
+    }
+  },
+  "lineTracing": {
+    "instruction": "[AZ-TRANSLATION-NEEDED]"
+  }
+}

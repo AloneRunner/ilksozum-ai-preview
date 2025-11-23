@@ -1,0 +1,516 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Poppins', sans-serif;
+    touch-action: pan-y; /* Prevent horizontal scroll on mobile */
+    -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */
+}
+
+/* Responsive base font size */
+html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+@media (max-width: 380px) {
+    html {
+      font-size: 14px;
+    }
+}
+
+/* Custom Animations */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+    20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+.animate-shake {
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+}
+
+@keyframes fade-in-up-toast {
+    from {
+      opacity: 0;
+      transform: translate(-50%, 20px);
+    }
+    to {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+}
+.animate-fade-in-up-toast {
+    animation: fade-in-up-toast 0.4s ease-out forwards;
+}
+
+@keyframes cosmic-planet-rotate {
+    from {
+      transform: rotateY(0deg);
+    }
+    to {
+      transform: rotateY(360deg);
+    }
+}
+
+@keyframes cosmic-icon-float {
+    0%, 100% {
+      transform: translateY(0) scale(1);
+    }
+    50% {
+      transform: translateY(-3px) scale(1.05);
+    }
+}
+
+@keyframes bubble {
+    0% {
+      transform: translateY(0) scale(1);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-100vh) scale(1.2);
+      opacity: 0;
+    }
+}
+
+@keyframes sway {
+    0%, 100% {
+      transform: rotate(-2deg);
+    }
+    50% {
+      transform: rotate(2deg);
+    }
+}
+
+@keyframes tentacle {
+    0%, 100% {
+      transform: scaleY(1);
+    }
+    50% {
+      transform: scaleY(0.8);
+    }
+}
+
+.animate-bubble {
+    animation: bubble linear infinite;
+}
+
+.animate-sway {
+    animation: sway 4s ease-in-out infinite;
+}
+
+.animate-tentacle {
+    animation: tentacle 2s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+    }
+}
+.animate-pop-in {
+    animation: pop-in 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes cat-wave {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  40% {
+    transform: translateY(-2px) rotate(5deg);
+  }
+  60% {
+    transform: translateY(-1px) rotate(-4deg);
+  }
+}
+
+.text-shadow-soft {
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Animations for speed learning screen */
+@keyframes move-fast {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100vw); }
+}
+.animate-move-fast {
+  animation: move-fast 2s linear infinite;
+}
+
+@keyframes move-slow {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100vw); }
+}
+.animate-move-slow {
+  animation: move-slow 6s linear infinite;
+}
+
+
+/* Utility for delaying animations */
+.animation-delay-200 {
+    animation-delay: 200ms;
+}
+
+/* Print specific styles */
+@media print {
+  /* Hide elements that shouldn't be printed */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Reset body and root for printing to avoid layout issues */
+  body, #root, #root > div {
+    height: auto !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+  
+  /* Ensure the print area is visible and takes up space */
+  #print-area {
+    position: static !important;
+  }
+  
+  .page-container {
+    /* This forces a page break after each page container */
+    page-break-after: always;
+    break-after: page;
+  }
+  .page-container:last-of-type {
+    /* Prevents adding an extra blank page at the end */
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .printable-card-wrapper {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  @page {
+    size: A4;
+    margin: 1cm;
+  }
+
+  /* Force printing of background colors and images */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}
+
+/* Hint Animations for Big/Small Activity */
+@keyframes pulse-grow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+.animate-pulse-grow {
+  animation: pulse-grow 0.7s ease-in-out;
+}
+
+@keyframes pulse-shrink {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.9); }
+}
+.animate-pulse-shrink {
+  animation: pulse-shrink 0.7s ease-in-out;
+}
+
+/* Simple2 Theme Animations - Yumuşak ve neşeli */
+@keyframes bounce-slow {
+  0%, 100% { 
+    transform: translateY(0);
+  }
+  50% { 
+    transform: translateY(-12px);
+  }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0) rotate(0deg);
+  }
+  50% { 
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float-delayed {
+  0%, 100% { 
+    transform: translateY(0) rotate(0deg);
+  }
+  50% { 
+    transform: translateY(-12px) rotate(-5deg);
+  }
+}
+.animate-float-delayed {
+  animation: float-delayed 4.5s ease-in-out infinite;
+  animation-delay: 0.5s;
+}
+
+/* Cosmic background helpers */
+@keyframes pan-slow {
+  0% { background-position: 0px 0px; }
+  100% { background-position: 400px 200px; }
+}
+.animate-pan-slow {
+  animation: pan-slow 60s linear infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+.animate-twinkle {
+  animation: twinkle 2.5s ease-in-out infinite;
+}
+
+.cosmic-saturn-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+  pointer-events: none;
+  border-radius: 9999px;
+}
+.cosmic-saturn-ring--base {
+  width: 205%;
+  height: 76%;
+  transform: translate(-50%, -50%) rotate(-16deg);
+  background: radial-gradient(ellipse at center, transparent 36%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0.12) 60%, transparent 78%);
+  filter: drop-shadow(0 0 10px rgba(147,197,253,0.22));
+  opacity: 0.72;
+}
+.cosmic-saturn-ring--aura {
+  width: 220%;
+  height: 84%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  background: radial-gradient(ellipse at center, transparent 42%, rgba(255,255,255,0.07) 58%, transparent 82%);
+  filter: blur(3px);
+  opacity: 0.42;
+}
+
+.cosmic-moon-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 150%;
+  height: 150%;
+  transform-origin: center;
+  animation: orbit-moon 10s linear infinite;
+  pointer-events: none;
+}
+.cosmic-moon {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translateX(-50%);
+  border-radius: 9999px;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.95), rgba(255,255,255,0.4) 45%, rgba(147,197,253,0.2) 70%, transparent 80%);
+  box-shadow: 0 0 18px rgba(147,197,253,0.6);
+}
+
+@keyframes orbital-drift {
+  0%, 100% {
+    transform: translate3d(-4px, 4px, 0) scale(0.8);
+  }
+  50% {
+    transform: translate3d(6px, -6px, 0) scale(1.1);
+  }
+}
+
+@keyframes orbit-moon {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* CosmicOrb 2.0 animations - enhanced for Gemini-style effect */
+@keyframes pulse-glow {
+  0%, 100% { 
+    transform: scale(0.98); 
+    box-shadow: 0 0 30px rgba(255,255,255,0.25), 
+                0 0 60px currentColor, 
+                inset 0 0 20px rgba(255,255,255,0.15); 
+  }
+  50% { 
+    transform: scale(1.02); 
+    box-shadow: 0 0 50px rgba(255,255,255,0.4), 
+                0 0 100px currentColor, 
+                inset 0 0 30px rgba(255,255,255,0.25); 
+  }
+}
+.animate-pulse-glow { 
+  animation: pulse-glow 3s ease-in-out infinite; 
+}
+
+@keyframes spin-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes spin-ccw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+.animate-ring-slow { animation: spin-cw 20s linear infinite; }
+.animate-ring-slow-rev { animation: spin-ccw 25s linear infinite; }
+.animate-ring-fast { animation: spin-cw 5s linear infinite; }
+.animate-ring-fast-rev { animation: spin-ccw 6s linear infinite; }
+
+/* Subtle star-dots and nebula for inner panels */
+.cosmic-panel-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(1px 1px at 1px 1px, rgba(255,255,255,0.7) 1px, transparent 1px);
+  background-size: 26px 26px;
+  opacity: 0.16;
+}
+.cosmic-panel-bg.animate-pan-slow { opacity: 0.18; }
+.cosmic-panel-nebula {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.cosmic-panel-nebula::before,
+.cosmic-panel-nebula::after {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+}
+.cosmic-panel-nebula::before {
+  width: 48%; height: 48%; left: 8%; top: 10%;
+  background: radial-gradient(circle at 40% 40%, rgba(168,85,247,0.14), rgba(0,0,0,0));
+}
+.cosmic-panel-nebula::after {
+  width: 42%; height: 42%; right: 6%; bottom: 8%;
+  background: radial-gradient(circle at 60% 60%, rgba(56,189,248,0.14), rgba(0,0,0,0));
+}
+
+/* Shooting stars - enhanced */
+@keyframes shoot {
+  0%   { transform: translate3d(0,0,0) rotate(-20deg); opacity: 0; }
+  5%   { opacity: 1; }
+  100% { transform: translate3d(-120vw, 80vh, 0) rotate(-20deg); opacity: 0; }
+}
+.shooting-star {
+  position: absolute;
+  width: 160px;
+  height: 2.5px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.95), rgba(147,197,253,0.6), rgba(255,255,255,0.0));
+  filter: drop-shadow(0 0 8px rgba(255,255,255,0.8));
+  transform: rotate(-20deg);
+  animation: shoot 7s linear infinite;
+}
+
+/* Metin parlaklık/okunabilirlik yardımcısı */
+.text-glow-planet {
+  text-shadow: 0 2px 10px rgba(0,0,0,0.6), 0 0 16px rgba(0,0,0,0.35);
+}
+
+/* Minimal meteors: küçük noktalar rastgele belirip kaybolur */
+@keyframes meteor-pop {
+  0%   { opacity: 0; transform: translate3d(0,0,0) scale(0.8); }
+  15%  { opacity: 1; }
+  70%  { opacity: 1; transform: translate3d(12px, -8px, 0) scale(1); }
+  100% { opacity: 0; transform: translate3d(18px, -12px, 0) scale(0.9); }
+}
+.meteor {
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 30% 30%, #fff, rgba(255,255,255,0.4) 45%, rgba(147,197,253,0.2) 70%, transparent 80%);
+  box-shadow: 0 0 10px rgba(255,255,255,0.65);
+  animation-name: meteor-pop;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* UFO fly-by */
+@keyframes ufo-fly-ltr {
+  0%   { transform: translate3d(-20vw, 0, 0); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translate3d(120vw, -8vh, 0); opacity: 0; }
+}
+@keyframes ufo-fly-rtl {
+  0%   { transform: translate3d(120vw, 0, 0); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translate3d(-120vw, 8vh, 0); opacity: 0; }
+}
+.ufo {
+  position: absolute;
+  left: 0;
+  width: 44px;
+  height: 14px;
+  background: radial-gradient(ellipse at center, rgba(180,220,255,0.85), rgba(120,160,255,0.6));
+  border-radius: 9999px;
+  box-shadow: 0 0 18px rgba(147,197,253,0.55), 0 0 6px rgba(255,255,255,0.9) inset;
+  filter: drop-shadow(0 0 8px rgba(147,197,253,0.35));
+  animation-duration: 18s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.ufo--ltr { animation-name: ufo-fly-ltr; }
+.ufo--rtl { animation-name: ufo-fly-rtl; }
+.ufo-dome {
+  position: absolute;
+  left: 50%;
+  top: -6px;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 10px;
+  background: radial-gradient(circle at 50% 30%, rgba(255,255,255,0.95), rgba(147,197,253,0.6));
+  border-radius: 9999px 9999px 0 0;
+  box-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+/* Cosmic Buddy tiny animations */
+@keyframes buddy-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+.cosmic-buddy-blink > * {
+  transform-origin: center; 
+  animation: buddy-blink 4.2s infinite;
+}
+
+@keyframes buddy-pulse {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(14,165,233,0.18)); }
+  50% { filter: drop-shadow(0 0 18px rgba(56,189,248,0.35)); }
+}
+.cosmic-buddy-pulse { animation: buddy-pulse 2.6s ease-in-out infinite; }

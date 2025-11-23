@@ -1,0 +1,678 @@
+{
+  "app": {
+    "printPreview": "Druckvorschau",
+    "savePdf": "PDF speichern",
+    "print": "Drucken",
+    "back": "Zurück",
+    "developing": "In Entwicklung",
+    "pdfSavedInfo": "PDF gespeichert. Öffne deinen Ordner Dokumente oder nutze das Teilen-Menü.",
+    "pdfSaveError": "Beim Speichern der PDF ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "pdfCreateError": "Beim Erstellen der PDF ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "pdfJobName": "Meine Erstwörter-Karten",
+    "shareTitle": "PDF gespeichert",
+    "shareText": "Die PDF-Datei wurde gespeichert. Möchtest du sie teilen?",
+    "shareDialogTitle": "PDF teilen"
+  },
+  "choice": {
+    "readQuestion": "Frage vorlesen",
+    "matchPrompt": "Welche passt hierzu?",
+    "label": "Beschriftung",
+    "hint": "Hinweis",
+    "showLabel": "Beschriftungen anzeigen",
+    "hideLabel": "Beschriftungen ausblenden",
+    "showHint": "Hinweis anzeigen",
+    "hideHint": "Hinweis ausblenden",
+    "banImageAria": "Dieses Bild nicht mehr anzeigen",
+    "learnColors": "Farben lernen",
+    "learnShapes": "Formen lernen",
+    "learnEmotions": "Gefühle lernen"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Automatisches Vorlesen einschalten",
+    "autoSpeakOff": "Automatisches Vorlesen ausschalten"
+  },
+  "feedback": {
+    "correctPrefix": "Ja, das ist",
+    "wrongPrefix": "Nein, das ist",
+    "rightPrefix": "Richtig, das ist",
+    "sentence": {
+      "correct": "Ja, das {noun} ist {adjective}.",
+      "wrong": "Nein, das {noun} ist {adjective}."
+    }
+  },
+  "settings": {
+    "language": "Sprache",
+    "languageSubtitle": "Sprache der Oberfläche und Sprachausgabe",
+    "languageNote": "Buchstaben-Aktivitäten sind derzeit nur auf Türkisch verfügbar."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Gegenstände",
+      "subtitle": "Kuratiertes Gegenstands‑Set für Nicht‑Türkisch Sprachen"
+    }
+  },
+  "menu": {
+    "hello": "Hallo",
+    "appTitle": "Meine Erstwörter: Lernkarten",
+    "random": {
+      "title": "Zufallsmodus",
+      "subtitle": "Mischung aus ausgewählten Aktivitäten spielen"
+    },
+    "parentTips": {
+      "title": "Tipps für Eltern",
+      "subtitle": "App effektiver nutzen"
+    },
+    "letterSound": {
+      "title": "Buchstaben und Laute",
+      "subtitle": "Buchstaben und Laute lernen, buchstabieren und lesen."
+    },
+    "objects": {
+      "title": "Gegenstände lernen",
+      "subtitle": "Tiere, Früchte und mehr lernen."
+    },
+    "concepts": {
+      "title": "Konzepte lernen",
+      "subtitle": "Farben, Formen und Gegensatzpaare lernen."
+    },
+    "reasoning": {
+      "title": "Logik- und Denkspiele",
+      "subtitle": "Memo, Sudoku und Logikspiele spielen."
+    },
+    "fineMotor": {
+      "title": "Feinmotorik",
+      "subtitle": "Linien verfolgen, Malen und mehr"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Feinmotorik"
+      },
+      "fineMotor": {
+        "lineTracing": "Linien Nachzeichnen",
+        "shapeColoring": "Formen Ausmalen",
+        "rhythmFollowing": "Rhythmus Nachahmen"
+      }
+    }
+  },
+  "reasoning": {
+    "title": "Logik- und Denkspiele",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "Was passt nicht?",
+        "subtitle": "Finde, was nicht dazugehört"
+      },
+      "functionalMatching": {
+        "title": "Funktionales Zuordnen",
+        "subtitle": "Gegenstände nach Funktion zuordnen"
+      },
+      "causeEffect": {
+        "title": "Ursache und Wirkung",
+        "subtitle": "Beziehungen zwischen Ereignissen finden"
+      },
+      "sequencingStories": {
+        "title": "Geschichten ordnen",
+        "subtitle": "Bringe die Geschichte in die richtige Reihenfolge"
+      },
+      "patternCompletion": {
+        "title": "Muster vervollständigen",
+        "subtitle": "Die nächste Form vorhersagen"
+      },
+      "sudoku": {
+        "title": "Bilder-Sudoku",
+        "subtitle": "Fehlendes Teil ergänzen"
+      },
+      "memoryCards": {
+        "title": "Memo-Karten",
+        "subtitle": "Passende Paare finden",
+        "instruction": "[DE-TRANSLATION-NEEDED]",
+        "memorizeTitle": "[DE-TRANSLATION-NEEDED]",
+        "playTitle": "[DE-TRANSLATION-NEEDED]"
+      },
+      "dragAndDropCounting": {
+        "title": "Objekte bewegen",
+        "subtitle": "Bewege die angeforderte Anzahl"
+      },
+      "dragAndDropPositioning": {
+        "title": "Ball platzieren",
+        "subtitle": "Lege das Objekt an die richtige Stelle"
+      }
+    },
+    "memoryCards": {
+      "instruction": "Merke dir die Positionen und finde die passenden Paare.",
+      "memorizeTitle": "Einprägen!",
+      "playTitle": "Finde das Paar"
+    }
+  },
+  "communication": {
+    "title": "Visuelle Kommunikationskarten",
+    "subtitle": "Bildaustausch-Kommunikationssystem - drücken Sie Ihre Bedürfnisse durch Bilder aus.",
+    "composeHint": "Tippe auf Karten, um einen Satz zu bauen.",
+    "printHint": "Tippe auf Karten, um sie dem Korb hinzuzufügen.",
+    "finishSelection": "Auswahl abschließen",
+    "addToBasket": "Zum Korb hinzufügen",
+    "finishSelectionAria": "Kartenauswahl abschließen",
+    "selectForPrintAria": "Karten zum Drucken auswählen",
+    "clearSentenceAria": "Satz löschen",
+    "speakSentenceAria": "Satz vorlesen",
+    "selectCardsForCategory": "Karten für \"{title}\" auswählen",
+    "printSelectionHelp": "Wähle Karten, um sie in den Korb zu legen.",
+    "printSelectionCount": "",
+    "removeFromBasket": "aus dem Korb entfernen",
+    "printBasketTitle": "Druckkorb",
+    "basketEmpty": "Dein Korb ist leer",
+    "basketEmptyHelp": "Gehe zurück zu den Kategorien, um Karten zum Drucken hinzuzufügen.",
+    "clear": "Leeren",
+    "clearBasketAria": "Korb leeren",
+    "printSelectedAria": "Ausgewählte Karten drucken",
+    "printPoolLimitWarning": "Dein Korb ist fast voll oder voll. Du kannst bis zu 9 Karten hinzufügen.",
+    "printPoolLimitTooMany": "Du kannst bis zu 9 Karten drucken. Bitte entferne einige.",
+    "categories": {
+      "ihtiyaclar": "Grundbedürfnisse",
+      "eylemler": "Handlungen",
+      "duygular": "Gefühle",
+      "kisiler": "Personen",
+      "yerler": "Orte",
+      "esyalar": "Gegenstände",
+      "hayvanlar": "Tiere",
+      "tasitlar": "Fahrzeuge"
+    },
+    "subcategories": {
+      "meyveler": "Früchte",
+      "sebzeler": "Gemüse",
+      "ana-yemekler": "Hauptgerichte",
+      "kahvaltiliklar": "Frühstück",
+      "atistirmaliklar": "Snacks",
+      "icecekler": "Getränke",
+      "saglik": "Gesundheit",
+      "tuvalet": "Toilette",
+      "temizlik": "Hygiene",
+      "uyku": "Schlaf",
+      "gunluk": "Tagesabläufe",
+      "hareket": "Bewegung und Sport",
+      "sosyal": "Soziale Interaktionen",
+      "sanatsal": "Künstlerisch und Kreativ",
+      "istekler": "Wünsche",
+      "pozitif": "Positiv",
+      "negatif": "Negativ",
+      "fiziksel": "Körperliche Zustände",
+      "aile": "Familienmitglieder",
+      "okul_kisi": "Schulumfeld",
+      "meslekler": "Berufe",
+      "ev_yer": "Zuhause",
+      "okul_yer": "Schule",
+      "dis_mekan": "Draußen",
+      "ev_esya": "Haushaltsgegenstände",
+      "okul_esya": "Schulmaterialien",
+      "kiyafetler": "Kleidung",
+      "oyun_esya": "Spielzeug und Hobbys",
+      "evcil": "Haustiere",
+      "ciftlik": "Bauernhoftiere",
+      "vahsi": "Wilde Tiere",
+      "kara": "Landfahrzeuge",
+      "hava": "Luftfahrzeuge",
+      "deniz": "Wasserfahrzeuge"
+    }
+  },
+  "settingsEx": {
+    "title": "Einstellungen",
+    "premium": {
+      "title": "Premium‑Funktionen",
+      "desc": "Alle Werbung entfernen, Themen‑UI freischalten, Fortschrittsbericht ansehen und mehr!",
+      "cta": "Premium holen & unterstützen"
+    },
+    "profile": {
+      "title": "Profil",
+      "active": "Aktives Profil",
+      "manage": "Verwalten"
+    },
+    "theme": {
+      "title": "App‑Thema"
+    },
+    "general": {
+      "title": "Allgemeine Einstellungen"
+    },
+    "mute": {
+      "title": "Stummmodus",
+      "subtitle": "Schaltet alle Töne aus"
+    },
+    "autoSpeak": {
+      "title": "Automatisch vorlesen",
+      "subtitle": "Fragen werden automatisch vorgelesen"
+    },
+    "fastMode": {
+      "title": "Schnellmodus",
+      "subtitle": "Beschleunigt Übergänge"
+    },
+    "content": {
+      "title": "Inhaltseinstellungen"
+    },
+    "banButton": {
+      "title": "Schaltfläche 'Bild verbannen'",
+      "subtitle": "Zeigt die 'Verbannen'‑Schaltfläche"
+    },
+    "manageBanned": {
+      "title": "Verbotene Bilder verwalten",
+      "subtitle": "Gesperrte Bilder bearbeiten"
+    },
+    "activityManagement": {
+      "title": "Aktivitätsverwaltung"
+    },
+    "data": {
+      "title": "Datenverwaltung"
+    },
+    "reset": {
+      "title": "Fortschritt zurücksetzen",
+      "subtitle": "Löscht alle Daten von {name}",
+      "confirm": "Möchtest du wirklich den gesamten Fortschritt für {name} zurücksetzen? Dies kann nicht rückgängig gemacht werden."
+    },
+    "about": {
+      "title": "Über"
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "subtitle": "Datennutzung und deine Rechte",
+      "read": "Lesen"
+    },
+    "backToSettingsAria": "[DE-TRANSLATION-NEEDED]"
+  },
+  "achievements": {
+    "title": "Erfolge",
+    "subtitle": "Erhalte ein Abzeichen, wenn du eine Aktivität 3‑mal perfekt abschließt!",
+    "viewReportAria": "Fortschrittsbericht ansehen",
+    "completed": "Abgeschlossen",
+    "categories": {
+      "letterSound": "Buchstaben und Laute",
+      "objects": "Gegenstände lernen",
+      "concept": "Konzepte lernen",
+      "reasoning": "Logik- und Denkspiele"
+    }
+  },
+  "common": {
+    "previous": "Zurück",
+    "next": "Weiter"
+  },
+  "letters": {
+    "groups": "Gruppen",
+    "letters": "Buchstaben"
+  },
+  "concepts": {
+    "basic": "Grundlegend",
+    "dimensional": "Dimensionen",
+    "tactile": "Taktile",
+    "state": "Zustand",
+    "quantity": "Menge",
+    "location": "Lage",
+    "time": "Zeit",
+    "activities": {
+      "yesNo": "Ja / Nein",
+      "colors": "Farben",
+      "shapes": "Formen",
+      "emotions": "Gefühle",
+      "parlakMat": "Glänzend / Matt",
+      "seffafOpak": "Transparent / Undurchsichtig",
+      "straightCurved": "Gerade / Gebogen",
+      "bigSmall": "Groß / Klein",
+      "longShort": "Lang / Kurz",
+      "thinThick": "Dünn / Dick",
+      "wideNarrow": "Breit / Schmal",
+      "heavyLight": "Schwer / Leicht",
+      "derinSig": "Tief / Flach",
+      "kalabalikTenha": "Überfüllt / Leer",
+      "hardSoft": "Hart / Weich",
+      "roughSmooth": "Rau / Glatt",
+      "dikenliPuruzsuz": "Stachelig / Glatt",
+      "kirisikDuzgun": "Faltig / Glatt",
+      "sivriKut": "Spitz / Stumpf",
+      "oldNew": "Alt / Neu",
+      "youngOld": "Jung / Alt",
+      "cleanDirty": "Sauber / Schmutzig",
+      "wetDry": "Nass / Trocken",
+      "openClosed": "Offen / Geschlossen",
+      "aliveLifeless": "Lebendig / Nicht lebendig",
+      "brokenIntact": "Kaputt / Ganz",
+      "messyClean": "Unordentlich / Ordentlich",
+      "tazeBayat": "Frisch / Altbacken",
+      "dugumCozuk": "Verknotet / Gelöst",
+      "hungryFull": "Hungrig / Satt",
+      "tembelCaliskan": "Faul / Fleißig",
+      "hotCold": "Heiß / Kalt",
+      "bitterSweet": "Bitter / Süß",
+      "tersDuz": "Kopfstehend / Aufrecht",
+      "fewMuch": "Wenig / Viel",
+      "halfQuarterWhole": "Ganz / Halb / Viertel",
+      "fullEmpty": "Voll / Leer",
+      "oddEven": "Ungerade / Gerade",
+      "onUnder": "Auf / Unter",
+      "belowAbove": "Unten / Oben",
+      "inFrontOfBehind": "Vorne / Hinten",
+      "insideOutside": "Innen / Außen",
+      "besideOpposite": "Neben / Gegenüber",
+      "between": "Zwischen",
+      "leftRight": "Links / Rechts",
+      "nearFar": "Nah / Fern",
+      "highLow": "Hoch / Niedrig",
+      "beforeAfter": "Vorher / Nachher",
+      "dayNight": "Tag / Nacht",
+      "fastSlow": "Schnell / Langsam",
+      "senses": "Unsere Sinne"
+    }
+  },
+  "completion": {
+    "heading": "Glückwunsch!",
+    "msg": {
+      "low": "Wie wäre es mit einem weiteren Versuch?",
+      "mid": "Das machst du super!",
+      "high": "Großartige Leistung!"
+    },
+    "restart": "Nochmal spielen",
+    "home": "Hauptmenü"
+  },
+  "story": {
+    "readStory": "Geschichte vorlesen"
+  },
+  "themes": {
+    "simple": "Einfach",
+    "balon": "Ballon",
+    "gunes": "Sonne",
+    "tilki": "Fuchs",
+    "ay": "Mond",
+    "geceorman": "Nachtwald",
+    "yagmur": "Regen",
+    "kus": "Vögel",
+    "tilki2": "Prärie‑Fuchs",
+    "kedi": "Katze",
+    "kar": "Schnee",
+    "gunbatimi": "Sonnenuntergang",
+    "ay2": "Halbmond",
+    "zurafa": "Giraffe",
+    "geometri": "Geometrisch"
+  },
+  "tabs": {
+    "activities": "Aktivitäten",
+    "communication": "Kommunikation",
+    "achievements": "Erfolge",
+    "settings": "Einstellungen"
+  },
+  "activityMgmt": {
+    "enableAll": "Alle aktivieren",
+    "enableAllHelp": "Alle Aktivitäten in dieser Kategorie ein-/ausschalten",
+    "title": "[DE-TRANSLATION-NEEDED]",
+    "objects": "[DE-TRANSLATION-NEEDED]",
+    "concepts": "[DE-TRANSLATION-NEEDED]",
+    "reasoning": "[DE-TRANSLATION-NEEDED]",
+    "fineMotor": "[DE-TRANSLATION-NEEDED]",
+    "lineTracing": "[DE-TRANSLATION-NEEDED]",
+    "shapeColoring": "[DE-TRANSLATION-NEEDED]",
+    "rhythmFollowing": "[DE-TRANSLATION-NEEDED]"
+  },
+  "settingsEx.backToSettingsAria": "Zurück zu den Einstellungen",
+  "letters.noWordsForGroup": "Keine Wörter für diese Gruppe gefunden.",
+  "letters.couldNotCreateForLetter": "Für den Buchstaben '{letter}' konnte diese Aktivität nicht erstellt werden.",
+  "letters.syllableRestarting": "Silben‑Aktivität wird neu gestartet...",
+  "objects.noTestForCategory": "Für diese Kategorie konnte kein Test erstellt werden.",
+  "objects.activityRestarting": "Objekt‑Aktivität wird neu gestartet...",
+  "categories.objectsIntl.noCuratedSet": "Für diese Kategorie gibt es noch kein kuratiertes Set.",
+  "app.noContentForActivity": "Für diese Aktivität wurden keine Inhalte gefunden.",
+  "app.noMoreImagesForActivity": "Es gibt keine weiteren Bilder für diese Aktivität.",
+  "app.noActivitySelected": "Keine Aktivität ausgewählt.",
+  "app.activityLoadError": "Beim Laden der Aktivität ist ein Fehler aufgetreten.",
+  "app.randomActivityRestarting": "Aktueller Zufalls‑Durchgang wird neu gestartet...",
+  "app.activityRestarting": "Aktivität wird neu gestartet...",
+  "activities": {
+    "letter": {
+      "syllabification": "Silbierung",
+      "grid": "Buchstabengitter",
+      "findSoundInImage": "Laut im Bild finden",
+      "embeddedStory": "Geschichtenzeit",
+      "soundPresence": "Ist der Laut vorhanden?",
+      "findTheLetter": "Finde den Buchstaben"
+    }
+  },
+  "objects": {
+    "categories": {
+      "hayvan": "Tiere",
+      "meyve": "Früchte",
+      "sebze": "Gemüse",
+      "yiyecek": "Lebensmittel",
+      "giysi": "Kleidung",
+      "vücut": "Körperteile",
+      "mutfak": "Küchenutensilien",
+      "ev": "Zuhause",
+      "ev_esya": "Haushaltsgegenstände",
+      "oyuncak": "Spielzeug",
+      "ulasim": "Transport",
+      "muzik_aleti": "Musikinstrumente",
+      "tamir_aleti": "Werkzeuge",
+      "eglence": "Unterhaltung",
+      "okul_esya": "Schulmaterialien",
+      "profession": "Berufe",
+      "insan": "Menschen",
+      "bitki": "Pflanzen",
+      "doğal yapı": "Natürliche Strukturen",
+      "doğal nesne": "Naturgegenstände",
+      "doğa olayı": "Naturereignisse",
+      "yer": "Orte",
+      "bina": "Gebäude",
+      "uzay": "Weltraum",
+      "meyveler": "Früchte",
+      "sebzeler": "Gemüse",
+      "icecekler": "Getränke",
+      "diger_yiyecekler": "Andere Lebensmittel",
+      "ev_esyalari": "Haushaltsgegenstände",
+      "oyuncaklar": "Spielzeug",
+      "giysiler_aksesuarlar": "Kleidung & Accessoires",
+      "okul_ofis": "Schule & Bürobedarf",
+      "mutfak_gerecleri": "Küchenutensilien",
+      "tasitlar": "Fahrzeuge",
+      "hayvanlar": "Tiere",
+      "bitkiler": "Pflanzen",
+      "vucudun_bolumleri": "Körperteile",
+      "meslekler": "Berufe",
+      "yerler_odalar": "Orte & Räume",
+      "doga_uzay": "Natürliche Strukturen & Weltraum",
+      "ev_yapi_insaat": "Haus & Bau",
+      "aletler": "Werkzeuge",
+      "muzik_aletleri": "Musikinstrumente"
+    }
+  },
+  "parentTips": {
+    "guide": "App‑Leitfaden",
+    "learnTogether": {
+      "title": "Gemeinsam lernen",
+      "text": "Macht die Aktivitäten gemeinsam. Wiederholt die Namen der Gegenstände und stellt Fragen dazu (\"Wo lebt dieses Tier?\", \"Wie schmeckt diese Frucht?\"). Das unterstützt die Sprachentwicklung und stärkt eure Bindung."
+    },
+    "profile": {
+      "title": "Profilverwaltung (Optional)",
+      "text": "Beim ersten Start erstellt die App automatisch ein \"Gast\"‑Profil. Wenn du mehrere Kinder getrennt verfolgen möchtest, kannst du in den Einstellungen neue Profile anlegen oder zwischen bestehenden wechseln."
+    },
+    "settings": {
+      "title": "Einstellungen entdecken",
+      "themed": {
+        "title": "Themen‑Oberfläche",
+        "text": "Ändere das Aussehen der App. Der 'Themen'‑Modus hat lebendige Hintergründe, der 'Einfache' Modus bietet eine sanftere Palette."
+      },
+      "fastMode": {
+        "title": "Schnellmodus",
+        "text": "Verkürzt Rückmeldungen und beschleunigt Übergänge zwischen Aktivitäten."
+      },
+      "ban": {
+        "title": "Bild verbannen",
+        "text": "Mag dein Kind ein Bild nicht, aktiviere in den Einstellungen \"Bild verbannen\" und nutze während der Aktivität die Verbannen‑Schaltfläche, um es zukünftig auszublenden."
+      }
+    },
+    "progress": {
+      "title": "Fortschritt verfolgen",
+      "achievements": {
+        "title": "Erfolge‑Tab",
+        "text": "Zeigt, in welchen Kategorien dein Kind sicher ist. Ein Abzeichen gibt es nach 3 perfekten Durchläufen derselben Aktivität!"
+      },
+      "report": {
+        "title": "Fortschrittsbericht",
+        "text": "Hebt die schwierigsten und die erfolgreichsten Aktivitäten deines Kindes hervor."
+      }
+    },
+    "communication": {
+      "title": "Kommunikationskarten",
+      "text": "Hilf deinem Kind, Bedürfnisse, Gefühle oder Wünsche mit den Kommunikationskarten auszudrücken."
+    },
+    "customize": {
+      "title": "Aktivitäten anpassen",
+      "text": "Nutze die Aktivitätsverwaltung in den Einstellungen, um bestimmte Fähigkeiten zu fokussieren oder vorübergehend Aktivitäten zu deaktivieren, für die dein Kind noch nicht bereit ist."
+    },
+    "randomMode": {
+      "title": "Zufallsmodus ausprobieren",
+      "text": "Zeigt eine gemischte Auswahl aller aktivierten Übungen aus verschiedenen Kategorien – spielerische Wiederholung inklusive."
+    },
+    "extra": {
+      "title": "Weitere Tipps",
+      "practice": {
+        "title": "Übungsmodus (Bald)",
+        "text": "Bald kannst du eine 'Übungssitzung' basierend auf den Bereichen starten, in denen dein Kind sich am schwersten tut."
+      }
+    }
+  },
+  "parentReport": {
+    "title": "Fortschrittsbericht",
+    "goBackAria": "Zurück",
+    "viewAchievementsAria": "Erfolge ansehen",
+    "mostChallenging": "Herausforderndste Bereiche (Zusammenfassung)",
+    "bestPerforming": "Beste Leistungsbereiche (Zusammenfassung)",
+    "recommendations": "Empfehlungen",
+    "fullReport": "Vollständiger Aktivitätsbericht",
+    "recentActivities": "Aktuelle Aktivitäten",
+    "successLabel": "Erfolg",
+    "errorLabel": "Fehler",
+    "attemptsLabel": "Versuche",
+    "noChallengesFound": "Keine bedeutenden Problemgebiete gefunden. Großartige Arbeit!",
+    "noSuccessDataYet": "Weitere Aktivitäten müssen abgeschlossen werden, um Erfolgsdaten zu sammeln.",
+    "noRecentActivities": "Noch keine Aktivitäten abgeschlossen.",
+    "recommendationFocusOn": "Sie können mit der Aktivität \"{activityName}\" beginnen, mit der Ihr Kind am meisten Schwierigkeiten hat.",
+    "recommendationModel": "Wenn Sie diese Aktivität erneut spielen, können Sie ein Vorbild sein und gemeinsam die richtigen Antworten finden.",
+    "recommendationReinforce": "Ihr Kind ist sehr erfolgreich bei \"{activityName}\"! Sie können ähnliche Aktivitäten versuchen, um das Vertrauen in diesem Bereich zu stärken.",
+    "recommendationGeneral": "Setzen Sie die Lernreise fort! Sie können ihnen helfen, neue Fähigkeiten zu erwerben, indem Sie Aktivitäten aus verschiedenen Kategorien ausprobieren."
+  },
+  "questions": {
+    "q_which_is_different": "Welches ist anders?",
+    "q_which_is_big": "Welches ist groß?",
+    "q_which_is_small": "Welches ist klein?",
+    "q_which_is_higher": "Welches ist höher?",
+    "q_which_is_lower": "Welches ist niedriger?",
+    "q_which_is_left": "Welches schaut nach links?",
+    "q_which_is_right": "Welches schaut nach rechts?",
+    "q_which_is_on": "Welches ist oben?",
+    "q_which_is_under": "Welches ist unten?",
+    "q_which_is_few": "Welches hat wenige?",
+    "q_which_is_many": "Welches hat viele?",
+    "q_which_is_odd": "Welches ist ungerade?",
+    "q_which_is_even": "Welches ist gerade?",
+    "q_which_is_color": "Welches ist {color}?",
+    "q_which_is_shape": "Welches ist {shape}?",
+    "q_which_is_object": "Welches ist das Objekt?",
+    "q_which_is_shiny": "Welches ist glänzend?",
+    "q_which_is_matte": "Welches ist matt?",
+    "q_which_is_transparent": "Welches ist durchsichtig?",
+    "q_which_is_opaque": "Welches ist undurchsichtig?",
+    "q_which_is_straight": "Welches ist gerade?",
+    "q_which_is_curved": "Welches ist gebogen?",
+    "q_which_is_sparse": "Welches ist leer?",
+    "q_which_is_pointed": "Welches ist spitz?",
+    "q_which_is_blunt": "Welches ist stumpf?",
+    "q_which_is_thick": "Welches ist dick?",
+    "q_which_is_thin": "Welches ist dünn?",
+    "q_which_is_wide": "Welches ist breit?",
+    "q_which_is_narrow": "Welches ist schmal?",
+    "q_which_is_hard": "Welches ist hart?",
+    "q_which_is_soft": "Welches ist weich?",
+    "q_which_is_rough": "Welches ist rau?",
+    "q_which_is_smooth": "Welches ist glatt?",
+    "q_which_is_heavy": "Welches ist schwer?",
+    "q_which_is_light": "Welches ist leicht?",
+    "q_which_is_hot": "Welches ist heiß?",
+    "q_which_is_cold": "Welches ist kalt?",
+    "q_which_is_wet": "Welches ist nass?",
+    "q_which_is_dry": "Welches ist trocken?",
+    "q_which_is_open": "Welches ist offen?",
+    "q_which_is_closed": "Welches ist geschlossen?",
+    "q_which_is_hungry": "Welches ist hungrig?",
+    "q_which_is_full": "Welches ist satt?",
+    "q_which_is_crowded": "Welches ist überfüllt?",
+    "q_which_is_messy": "Welches ist unordentlich?",
+    "q_which_is_tidy": "Welches ist ordentlich?",
+    "q_which_is_noisy": "Welches ist laut?",
+    "q_which_is_quiet": "Welches ist leise?",
+    "q_which_is_old": "Welches ist alt?",
+    "q_which_is_new": "Welches ist neu?",
+    "q_which_is_young": "Welches ist jung?",
+    "q_which_is_lazy": "Welches ist faul?",
+    "q_which_is_hardworking": "Welches ist fleißig?",
+    "q_which_is_fresh": "Welches ist frisch?",
+    "q_which_is_stale": "Welches ist abgestanden?",
+    "q_which_is_upright": "Welches ist aufrecht?",
+    "q_which_is_alive": "Welches ist lebendig?",
+    "q_which_is_lifeless": "Welches ist leblos?",
+    "q_which_is_bitter": "Welches ist bitter?",
+    "q_which_is_sweet": "Welches ist süß?",
+    "q_which_is_sour": "Welches ist sauer?",
+    "q_which_is_thorny": "Welches ist dornig?",
+    "q_which_is_knotted": "Welches ist verknotet?",
+    "q_which_is_untied": "Welches ist aufgeknüpft?",
+    "q_which_is_long": "Welches ist lang?",
+    "q_which_is_short": "Welches ist kurz?",
+    "q_which_is_wrinkled": "Welches ist faltig?",
+    "q_which_is_broken": "Welches ist kaputt?",
+    "q_which_is_intact": "Welches ist ganz?",
+    "q_which_is_clean": "Welches ist sauber?",
+    "q_which_is_dirty": "Welches ist schmutzig?",
+    "q_which_is_above": "Welches ist oben?",
+    "q_which_is_below": "Welches ist unten?",
+    "q_which_are_beside": "Welche sind nebeneinander?",
+    "q_which_are_opposite": "Welche sind gegenüber?",
+    "q_which_is_in_front": "Welches ist vorne?",
+    "q_which_is_behind": "Welches ist hinten?",
+    "q_which_is_inside": "Welches ist innen?",
+    "q_which_is_outside": "Welches ist außen?",
+    "q_which_is_between": "Welches ist zwischen?",
+    "q_which_is_near": "Welches ist nah?",
+    "q_which_is_far": "Welches ist fern?",
+    "q_which_is_deep": "Welches ist tief?",
+    "q_which_is_shallow": "Welches ist flach?",
+    "q_which_faces_left": "Welches schaut nach links?",
+    "q_which_faces_right": "Welches schaut nach rechts?",
+    "q_which_is_before": "Welches ist vorher?",
+    "q_which_is_after": "Welches ist nachher?",
+    "q_which_is_day": "Welches ist Tag?",
+    "q_which_is_night": "Welches ist Nacht?",
+    "q_which_is_fast": "Welches ist schnell?",
+    "q_which_is_slow": "Welches ist langsam?",
+    "q_does_this_have_sound": "Macht das ein Geräusch?",
+    "q_what_after_socks": "Was ziehen wir nach den Socken an?",
+    "q_where_use_pillow": "Wo benutzen wir das Kissen?",
+    "q_what_eat_soup_with": "Womit essen wir die Suppe?",
+    "q_what_color_picture_with": "Womit malen wir das Bild aus?",
+    "q_what_write_paper_with": "Womit schreiben wir auf Papier?",
+    "q_what_brush_teeth_with": "Womit putzen wir unsere Zähne?",
+    "q_what_hammer_nail_with": "Womit hämmern wir den Nagel?",
+    "q_what_open_door_with": "Womit öffnen wir die Tür?",
+    "q_what_eat_pasta_with": "Womit essen wir die Nudeln?",
+    "q_where_put_money": "Wo legen wir das Geld hin?",
+    "q_put_ball_in_box": "Lege den Ball in die Kiste.",
+    "q_put_book_on_table": "Lege das Buch auf den Tisch.",
+    "q_put_car_left_of_house": "Stelle das Auto links vom Haus.",
+    "q_put_apple_right_of_basket": "Lege den Apfel rechts vom Korb.",
+    "q_put_shoe_under_bed": "Stelle den Schuh unter das Bett."
+  },
+  "rhythmFollowing": {
+    "instruction": "Sieh dir zuerst den Rhythmus an und tippe/drücke dann in gleicher Weise.",
+    "fail": "Versuch's nochmal!",
+    "watch": "Schau dir zuerst den Rhythmus an…",
+    "go": "Du bist dran!"
+  },
+  "lineTracing": {
+    "instruction": "Folge der Linie mit deinem Finger. Bleib auf der Linie!"
+  },
+  "consent": {
+    "title": "[DE-TRANSLATION-NEEDED]",
+    "body": "[DE-TRANSLATION-NEEDED]",
+    "accept": "[DE-TRANSLATION-NEEDED]",
+    "viewPolicy": "[DE-TRANSLATION-NEEDED]"
+  }
+}

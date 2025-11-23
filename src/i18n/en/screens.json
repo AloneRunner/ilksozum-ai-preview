@@ -1,0 +1,723 @@
+{
+  "app": {
+    "name": "Autism Games for Kids: ABA",
+    "description": "Interactive educational cards teaching words, concepts and sounds for children with autism.",
+    "printPreview": "Print Preview",
+    "savePdf": "Save PDF",
+    "print": "Print",
+    "back": "Go back",
+    "developing": "Under development",
+    "pdfSavedInfo": "PDF saved. Check your Documents folder or use the share menu.",
+    "pdfSaveError": "An error occurred while saving the PDF. Please try again.",
+    "pdfCreateError": "An error occurred while creating the PDF. Please try again.",
+    "pdfJobName": "My First Words Cards",
+    "shareTitle": "PDF Saved",
+    "shareText": "The PDF file was saved. Would you like to share it?",
+    "shareDialogTitle": "Share PDF",
+    "noContentForActivity": "No content found for this activity.",
+    "noMoreImagesForActivity": "There are no more images to show for this activity.",
+    "noActivitySelected": "No activity selected.",
+    "activityLoadError": "An error occurred while loading the activity.",
+    "randomActivityRestarting": "Restarting current random activity...",
+    "activityRestarting": "Restarting activity..."
+  },
+  "choice": {
+    "readQuestion": "Speak the question",
+    "matchPrompt": "Which one matches this?",
+    "label": "Label",
+    "hint": "Hint",
+    "showLabel": "Show labels",
+    "hideLabel": "Hide labels",
+    "showHint": "Show hint",
+    "learnShapes": "Learn shapes",
+    "learnEmotions": "Learn emotions",
+    "hideHint": "Hide hint",
+    "banImageAria": "Do not show this image again",
+    "learnColors": "Learn colors"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Turn on auto speak",
+    "autoSpeakOff": "Turn off auto speak"
+  },
+  "feedback": {
+    "correctPrefix": "Yes, this is",
+    "wrongPrefix": "No, this is",
+    "rightPrefix": "Correct, this is",
+    "sentence": {
+      "correct": "Yes, this {noun} is {adjective}.",
+      "wrong": "No, this {noun} is not {adjective}."
+    }
+  },
+  "settings": {
+    "language": "Language",
+    "languageSubtitle": "Interface and speech language",
+    "languageNote": "Letter activities are currently only available in Turkish.",
+    "languageAutoNote": "Note: Some translations were generated with AI and may contain errors. We apologize to any parents affected — please send feedback so we can fix them."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Objects",
+      "subtitle": "Curated object sets for non-Turkish languages",
+      "noCuratedSet": "No curated set for this category yet."
+    }
+  },
+  "menu": {
+    "hello": "Hello",
+    "appTitle": "Autism Games for Kids: ABA",
+    "experimentalTag": "Experimental",
+    "random": {
+      "title": "Random Mode",
+      "subtitle": "Play a mix of selected activities"
+    },
+    "programMode": {
+      "title": "Program Mode",
+      "subtitle": "Start a guided daily session"
+    },
+    "parentTips": {
+      "title": "Tips for Parents",
+      "subtitle": "Use the app more effectively"
+    },
+    "letterSound": {
+      "title": "Letters and Sounds",
+      "subtitle": "Learn letters and sounds, spell and read."
+    },
+    "objects": {
+      "title": "Let's Learn Objects",
+      "subtitle": "Learn animals, fruits and more."
+    },
+    "concepts": {
+      "title": "Concept Activities",
+      "subtitle": "Learn colors, shapes and opposite concepts."
+    },
+    "reasoning": {
+      "title": "Reasoning Games",
+      "subtitle": "Play memory, sudoku and logic games."
+    },
+    "fineMotor": {
+      "title": "Fine Motor",
+      "subtitle": "Line Tracing, Coloring, and more",
+      "developingNote": "Under development",
+      "backButton": "Back to Fine Motor Menu"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Fine Motor Skills"
+      },
+      "fineMotor": {
+        "lineTracing": "Line Tracing",
+        "shapeColoring": "Shape Coloring",
+        "rhythmFollowing": "Rhythm Following"
+      }
+    },
+    "fiveWOneH": {
+      "title": "5W1H",
+      "subtitle": "Who • What • Where • When • Why • How",
+      "developingNote": "Under development",
+      "category": {
+        "who": "Who?",
+        "what": "What?",
+        "where": "Where?",
+        "when": "When?",
+        "why": "Why?",
+        "how": "How?",
+        "mixed": "Mixed"
+      }
+    }
+    ,
+    "soundImitation": {
+      "title": "Sound Imitation Cards",
+      "subtitle": "Sound imitation cards for nonverbal children",
+      "badge": "New — Experimental Activity",
+      "imagesTitle": "Image Cards",
+      "imagesDesc": "View image cards; tap to enlarge and swipe through.",
+      "videosTitle": "Short Videos",
+      "videosTitleShort": "Short Videos (Experimental)",
+      "videosDesc": "Short videos — experimental. Videos may take space.",
+      "experimentalNoteTitle": "Experimental Note / Trial",
+      "experimentalNote": "The video section is experimental and may not be permanent. Videos can be large and may take space on your device; we'll shape this section based on feedback.",
+      "experimentalNoteEn": "The video section is experimental and may not be permanent. Videos can be large — we will decide based on your feedback.",
+      "feedbackRequest": "Please leave feedback (good or bad) in the app store reviews.",
+      "themeTextColors": {
+        "simple": "#ffffff",
+        "deneme": "#000000",
+        "balon": "#000000",
+        "gunes": "#000000",
+        "tilki": "#000000",
+        "ay": "#000000",
+        "geceorman": "#ffffff",
+        "yagmur": "#000000",
+        "kus": "#000000",
+        "tilki2": "#000000",
+        "kedi": "#000000",
+        "kar": "#ffffff",
+        "gunbatimi": "#000000",
+        "ay2": "#000000",
+        "zurafa": "#000000",
+        "geometri": "#000000",
+        "kozmik": "#ffffff",
+        "balloon": "#000000",
+        "sun": "#000000",
+        "fox": "#000000",
+        "moon": "#000000",
+        "nightForest": "#ffffff",
+        "rain": "#000000",
+        "birds": "#000000",
+        "prairieFox": "#000000",
+        "cat": "#000000",
+        "snow": "#ffffff",
+        "sunset": "#000000",
+        "crescent": "#000000",
+        "giraffe": "#000000",
+        "geometric": "#000000"
+      }
+    }
+  },
+  "common": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "tabs": {
+    "activities": "Activities",
+    "communication": "Expression Cards",
+    "achievements": "Reports",
+    "settings": "Settings"
+  },
+  "consent": {
+    "title": "Privacy Consent",
+    "body": "To continue using the app, please accept our Privacy Policy. We do not collect personal data; your progress and settings stay on your device. Non-personalized ads may be shown in the free version.",
+    "accept": "I Accept",
+    "viewPolicy": "Read Privacy Policy"
+  },
+  "themes": {
+    "simple": "Simple",
+    "deneme": "🎨 Test",
+    "balon": "Balloon",
+    "gunes": "Sun",
+    "tilki": "Fox",
+    "ay": "Moon",
+    "geceorman": "Night Forest",
+    "yagmur": "Rain",
+    "kus": "Birds",
+    "tilki2": "Prairie Fox",
+    "kedi": "Cat",
+    "kar": "Snow",
+    "gunbatimi": "Sunset",
+    "ay2": "Crescent",
+    "zurafa": "Giraffe",
+    "geometri": "Geometric",
+    "balloon": "Balloon",
+    "sun": "Sun",
+    "fox": "Fox",
+    "moon": "Moon",
+    "nightForest": "Night Forest",
+    "rain": "Rain",
+    "birds": "Birds",
+    "prairieFox": "Prairie Fox",
+    "cat": "Cat",
+    "snow": "Snow",
+    "sunset": "Sunset",
+    "crescent": "Crescent",
+    "giraffe": "Giraffe",
+    "geometric": "Geometric"
+  },
+  "completion": {
+    "heading": "Congratulations!",
+    "msg": {
+      "low": "How about trying again?",
+      "mid": "You're doing great!",
+      "high": "Awesome job!"
+    },
+    "restart": "Play Again",
+    "home": "Main Menu"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "subtitle": "Earn a badge by completing an activity perfectly 3 times!",
+    "viewReportAria": "View Progress Report",
+    "completed": "Completed",
+    "categories": {
+      "letterSound": "Letters and Sounds",
+      "objects": "Let's Learn Objects",
+      "concept": "Let's Learn Concepts",
+      "reasoning": "Reasoning Games",
+      "fiveWOneH": "5W1H",
+      "relativeComparison": "Relative Comparison"
+    }
+  },
+  "activities": {
+    "reasoning": {
+      "whatDoesntBelong": "Odd One Out",
+      "functionalMatching": "Functional Matching",
+      "causeEffect": "Cause & Effect",
+      "sequencingStories": "Sequencing",
+      "patternCompletion": "Pattern Completion",
+      "sudoku": "Sudoku",
+      "memoryCards": "Memory Cards",
+      "dragAndDropCounting": "Move Objects",
+      "dragAndDropPositioning": "Place the Ball",
+      "hangman": "Hangman"
+    },
+    "fineMotor": {
+      "lineTracing": "Line Tracing",
+      "shapeColoring": "Shape Coloring",
+      "rhythmFollowing": "Rhythm Following"
+    },
+    "fiveWOneH": {
+      "who": "5W1H - Who?",
+      "what": "5W1H - What?",
+      "where": "5W1H - Where?",
+      "when": "5W1H - When?",
+      "why": "5W1H - Why?",
+      "how": "5W1H - How?"
+    }
+  },
+  "settingsEx": {
+    "title": "Settings",
+    "premium": {
+      "title": "Premium Features",
+      "desc": "Remove ads, unlock themed UI (live backgrounds), view parent progress reports, and support development.",
+      "cta": "Go Premium & Support",
+      "mathQuestion": "Parent Gate:\n\nPlease solve this to continue:\n\n{num1} + {num2} = ?",
+      "wrongAnswer": "Wrong answer. Please try again.",
+      "confirmPurchase": "Confirm purchase?\n\nThis will be charged.",
+      "holdToPurchaseAria": "Hold for 2 seconds to purchase",
+      "monthly": "Monthly",
+      "lifetime": "Lifetime"
+    },
+    "profile": {
+      "title": "Profile",
+      "active": "Active Profile",
+      "manage": "Manage"
+    },
+    "achievements": {
+      "title": "Achievements",
+      "subtitle": "View badges",
+      "view": "View"
+    },
+    "theme": {
+      "title": "App Theme"
+    },
+    "general": {
+      "title": "General Settings"
+    },
+    "mute": {
+      "title": "Mute Mode",
+      "subtitle": "Turns off all sounds"
+    },
+    "autoSpeak": {
+      "title": "Auto Speak",
+      "subtitle": "Questions are read automatically"
+    },
+    "fastMode": {
+      "title": "Fast Mode",
+      "subtitle": "Speeds up transitions"
+    },
+    "content": {
+      "title": "Content Settings"
+    },
+    "banButton": {
+      "title": "Ban Image Button",
+      "subtitle": "Shows the 'Ban' button"
+    },
+    "manageBanned": {
+      "title": "Manage Banned Images",
+      "subtitle": "Edit your banned images"
+    },
+    "activityManagement": {
+      "title": "Activity Management"
+    },
+    "data": {
+      "title": "Data Management"
+    },
+    "reset": {
+      "title": "Reset Progress",
+      "subtitle": "Deletes all data of {name}",
+      "confirm": "Are you sure you want to reset all progress for {name}? This cannot be undone."
+    },
+    "about": {
+      "title": "About"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "Data usage and your rights",
+      "read": "Read"
+    },
+    "backToSettingsAria": "Go back to settings"
+  },
+  "parentReport": {
+    "title": "Progress Report",
+    "goBackAria": "Go back",
+    "group": "Group",
+    "viewAchievementsAria": "View Achievements",
+    "mostChallenging": "Most Challenging (Summary)",
+    "bestPerforming": "Best Performing Areas (Summary)",
+    "recommendations": "Recommendations",
+    "fullReport": "Full Activity Report",
+    "recentActivities": "Recent Activities",
+    "successLabel": "Success",
+    "errorLabel": "Error",
+    "attemptsLabel": "attempts",
+    "noChallengesFound": "No significant challenge areas found. Great job!",
+    "noSuccessDataYet": "More activities need to be completed to collect success data.",
+    "noRecentActivities": "No activities completed yet.",
+    "recommendationFocusOn": "You can start by focusing on the \"{activityName}\" activity that your child struggles with most.",
+    "recommendationModel": "When playing this activity again, you can be a role model and find the correct answers together.",
+    "recommendationReinforce": "Your child is very successful in \"{activityName}\"! You can try similar activities to reinforce their confidence in this area.",
+    "recommendationGeneral": "Continue the learning journey! You can help them acquire new skills by trying activities from different categories."
+  },
+  "programReport": {
+    "title": "Program Mode Progress",
+    "currentUnit": "Current Unit",
+    "unlockedUnits": "Unlocked Units",
+    "progress": "Progress",
+    "completed": "You've completed all units! An amazing achievement!",
+    "advanced": "You are at an advanced level! Continuing with unit {unit}.",
+    "progressing": "You are progressing well! Working on unit {unit}.",
+    "beginning": "You are in the beginning stage. Continue with unit {unit}!",
+    "notStarted": "Plan has not been started yet. You will see the progress here once you start the program mode.",
+    "paceHint": "You can advance up to 3 units per day. This is the recommended pace for solid learning."
+  },
+  "activityMgmt": {
+    "enableAll": "Enable All",
+    "enableAllHelp": "Turn on/off all activities in this category",
+    "title": "Activity Management",
+    "objects": "Let's Learn Objects",
+    "concepts": "Concept Activities",
+    "reasoning": "Reasoning Games",
+    "fineMotor": "Fine Motor Skills",
+    "lineTracing": "Line Tracing",
+    "shapeColoring": "Shape Coloring",
+    "rhythmFollowing": "Rhythm Following"
+  },
+  "parentTips": {
+    "guide": "App Guide",
+    "learnTogether": {
+      "title": "Learn Together",
+      "text": "Do activities with your child. Repeat the names of objects and ask questions about them (\"Where does this animal live?\", \"What does this fruit taste like?\"). This supports language development and strengthens your bond."
+    },
+    "profile": {
+      "title": "Profile Management (Optional)",
+      "text": "On first launch, the app automatically creates a \"Guest\" profile. If you want to track multiple children separately, you can create new profiles from the Settings menu or switch between existing profiles."
+    },
+    "settings": {
+      "title": "Explore Settings",
+      "themed": {
+        "title": "Themed UI",
+        "text": "Change the look of the app. 'Themed' mode has lively backgrounds, while 'Simple' mode offers a softer palette."
+      },
+      "fastMode": {
+        "title": "Fast Mode",
+        "text": "Shortens feedback and speeds transitions between activities."
+      },
+      "ban": {
+        "title": "Ban Image",
+        "text": "If your child dislikes an image, enable \"Ban Image\" in Settings and use the ban button during activities to hide it later."
+      }
+    },
+    "progress": {
+      "title": "Track Progress",
+      "achievements": {
+        "title": "Achievements Tab",
+        "text": "Shows which categories your child has mastered. Earn a badge by completing an activity perfectly 3 times!"
+      },
+      "report": {
+        "title": "Progress Report",
+        "text": "Highlights the most challenging and most successful activities for your child."
+      }
+    },
+    "communication": {
+      "title": "Communication Cards",
+      "text": "Help your child express needs, feelings, or requests using the Communication Cards section."
+    },
+    "customize": {
+      "title": "Customize Activities",
+      "text": "Use Activity Management in Settings to focus on specific skills or temporarily disable activities your child is not ready for."
+    },
+    "programMode": {
+      "title": "About Program Mode",
+      "text": "Program Mode provides short, expert-designed daily sessions. Each session includes warmup, new content and reinforcement — model answers with your child and use the Joker Pass to temporarily unlock activities if needed."
+    },
+    "randomMode": {
+      "title": "Try Random Mode",
+      "text": "Presents a shuffled mix of all enabled exercises from different categories to reinforce learning in a fun way."
+    },
+    "extra": {
+      "title": "Extra Tips",
+      "practice": {
+        "title": "Reinforcement / Practice Mode",
+        "text": "Start focused practice on the activities your child struggles with most. This mode repeats weaker tasks without advancing unit progression, so your child gets extra practice."
+      }
+    }
+  },
+  "programMode": {
+    "menuTitle": "Program Mode",
+    "menuSubtitle": "Start a guided daily session",
+    "title": "Program Mode",
+    "subtitle": "Develop skills through 10 units with expert planning",
+    "devWarningTitle": "Experimental: Program Mode",
+    "devWarningDesc": "This mode is still under development. Unit advancement may occasionally behave unexpectedly. Please share any issues or feedback.",
+    "betaTag": "Experimental",
+    "forParents": "Short note for parents",
+    "unitShort": "Unit",
+    "unitProgress": "Unit Progress",
+    "start": "Start Program Mode",
+    "badge": "Program Mode",
+    "completed": "Completed",
+    "dailyLimitReached": "Daily progress limit reached",
+    "dailyLimitMessage": "You can advance up to 3 units per day. A new unit will unlock tomorrow!",
+    "dailyLimitNote": "Daily unit advancement limit (3) reached. Continue with reinforcement today.",
+    "dailyLimitRemaining": "Daily advancement: {used}/3",
+    "minutesAbbrev": "min",
+    "todaySession": "Today's Program",
+    "alreadyDone": "Done today",
+    "warmup": "Warmup",
+    "newContent": "New Content",
+    "reinforcement": "Reinforcement",
+    "noReinforcementToday": "No reinforcement today (no weak activities found).",
+    "tabs": {
+      "today": "Today",
+      "progress": "Progress",
+      "units": "Units"
+    },
+    "allComplete": "Congratulations!",
+    "allCompleteDesc": "All activities completed!",
+    "noActivities": "All activities completed!",
+    "sessionRulesTitle": "Session Rules",
+    "unitDetails": "Unit Details",
+    "unlockHint": "Unlocks when previous unit reaches 80%",
+    "activityCountLabel": "{count} activities",
+    "jokerActive": "Joker Pass Active",
+    "progress": {
+      "activity": "Activity {current}/{total}",
+      "round": "Round {current}/{total}"
+    },
+    "explainer": {
+      "point1": "Provides a short, focused flow from concrete to abstract for your child.",
+      "point2": "Progresses through a 10-unit structure. Each unit contains specific concepts.",
+      "point3": "Content is dynamically selected based on mastery: warmup, new content, and reinforcement.",
+      "point4": "You can advance up to 3 units per day. This upper cap prevents rushing while allowing visible progress early on.",
+      "point5": "Parents can temporarily unlock activities using the Joker Pass; they can also choose 'Ignore for progression' so the activity does not block unit completion while the pass is active."
+    },
+    "sessionRules": {
+      "title": "Program Mode Rules",
+      "warmup": "Warmup: 1-2 activities you've mastered",
+      "newContent": "New Content: 2-3 newly unlocked activities",
+      "reinforcement": "Reinforcement: 1-2 activities close to mastery",
+      "dailyLimit": "Daily limit: Up to 3 unit advancements per day",
+      "jokerInfo": "Joker Pass: Parents can temporarily unlock activities. Use 'Ignore for progression' to make the activity not count toward unit completion while the override is active. Active limits: 3 for non-premium, 15 for premium."
+    },
+    "rules": {
+      "count": "Activities per session:",
+      "activityWord": "activities",
+      "warmupWord": "warmup",
+      "newWord": "new content",
+      "count": "Activities per session: 8 activities (1 warmup, 7 new content, 0 reinforcement)",
+      "activityWord": "activity",
+      "warmupWord": "warmup",
+      "newWord": "new content",
+      "reinforcementWord": "reinforcement",
+      "reinforcementProgress": "Reinforcement and progress:",
+      "reinforcementProgressDesc": "Reinforcement sessions now count as program attempts; these attempts contribute to the unit's progress calculation. Reinforcement candidates can include activities with zero success, and parents can manually add or remove candidates.",
+      "reinforcementScope": "Reinforcement scope:",
+      "reinforcementScopeDesc": "Reinforcement candidates can be manually selected from activities in all unlocked units; success percentage is the average of the last 6 attempts. (Use the \"Clear Manual Selections\" button to clear manual selections.)",
+      "selectionDesc": "Warmup (1 mastered) → New content (focus unit, prioritise never attempted) → Reinforcement (0–2 weakest from previous units)",
+      "coverageFirst": "Coverage-first:",
+      "coverageFirstDesc": "If the focus unit still has unattempted content, New Content +1 and Reinforcement -1. Ensures initial exposure to every skill.",
+      "failure": "On failure:",
+      "failureDesc": "Activity completes, score is recorded. If not mastered, it returns in future days.",
+      "unlocking": "Unit unlock condition:",
+      "unlockingDesc": "Every activity in the unit must be attempted at least once and average success ≥ 80% (Free + Program attempts combined).",
+      "mastery": "Mastery rules:",
+      "widePool": "Wide pool",
+      "widePoolDesc": "(Colors, Shapes, etc.): 80% success in last 5 attempts",
+      "narrowPool": "Narrow pool",
+      "narrowPoolDesc": "(5W1H, Similar/Different, etc.): 2 perfect sessions (100%)",
+      "daily": "Daily limit:",
+      "dailyDesc": "Up to 3 unit advancements per day (recommended cap to prevent rushing)",
+      "dailyPremium": "Premium:",
+      "dailyPremiumDesc": "No daily advancement cap; unlocked units can be played freely.",
+      "joker": "Joker Pass:",
+      "jokerDesc": "Parents can temporarily unlock a locked activity with success below 80%. If 'Ignore for progression' is selected when creating the override, the activity will not count towards unit completion for the duration of the override (it is treated as covered/perfect for display and calculations). Limits: 3 for non-premium, 15 for premium.",
+      "progressDisplay": "Displayed %:",
+      "progressDisplayDesc": "Unit percentage matches the blended success shown in the parent report (Free + Program totals).",
+      "progressFormula": "Early progress formula:",
+      "progressFormulaDesc": "40% Coverage + 30% Accuracy + 30% Mastery (partial mastery = window fill × success). Example growth: 76 → 82 → 88 → 94 → 100."
+    },
+    "unitNames": {
+      "1": "Hello World",
+      "2": "Physical World",
+      "3": "Memory & Attention",
+      "4": "Attributes I",
+      "5": "Attributes II",
+      "6": "Patterns & Relations",
+      "7": "Relative Concepts",
+      "8": "Cause-Effect & Sequencing",
+      "9": "Inquiry & Analysis",
+      "10": "Mastery"
+    },
+    "activityNames": {
+      "hayvanlar": "Animals",
+      "meyveler": "Fruits",
+      "tasitlar": "Vehicles",
+      "oyuncaklar": "Toys",
+      "vucudun_bolumleri": "Body Parts",
+      "giysiler_aksesuarlar": "Clothes & Accessories",
+      "ev_esyalari": "Household Items",
+      "mutfak_gerecleri": "Kitchen Items",
+      "icecekler": "Drinks",
+      "sebzeler": "Vegetables",
+      "diger_yiyecekler": "Other Foods",
+      "bitkiler": "Plants",
+      "aile_uyeleri": "Family Members",
+      "meslekler": "Professions",
+      "mekanlar_odalar": "Places & Rooms",
+      "aletler": "Tools",
+      "muzik_aletleri": "Musical Instruments",
+      "okul_ofis_gerecleri": "School & Office Items",
+      "dogal_yapilar_uzay": "Natural Structures & Space",
+      "FiveWOneH_Who": "5W1H - Who?",
+      "FiveWOneH_What": "5W1H - What?",
+      "FiveWOneH_Where": "5W1H - Where?",
+      "FiveWOneH_When": "5W1H - When?",
+      "FiveWOneH_Why": "5W1H - Why?",
+      "FiveWOneH_How": "5W1H - How?",
+      "Colors": "Colors",
+      "Shapes": "Shapes",
+      "LineTracing": "Line Tracing",
+      "BigSmall": "Big / Small",
+      "InsideOutside": "Inside / Outside",
+      "OnUnder": "On / Under",
+      "ShapeColoring": "Shape Coloring",
+      "MemoryCards": "Memory Cards",
+      "WhatDoesntBelong": "Odd One Out",
+      "FullEmpty": "Full / Empty",
+      "LongShort": "Long / Short",
+      "ThinThick": "Thin / Thick",
+      "WideNarrow": "Wide / Narrow",
+      "FewMuch": "Few / Many",
+      "OpenClosed": "Open / Closed",
+      "WetDry": "Wet / Dry",
+      "CleanDirty": "Clean / Dirty",
+      "HotCold": "Hot / Cold",
+      "HardSoft": "Hard / Soft",
+      "Emotions": "Emotions",
+      "DayNight": "Day / Night",
+      "DikenliPuruzsuz": "Spiky / Smooth",
+      "DugumCozuk": "Knot / Untie",
+      "PatternCompletion": "Pattern Completion",
+      "FunctionalMatching": "Functional Matching",
+      "RhythmFollowing": "Rhythm Following",
+      "BrokenIntact": "Broken / Intact",
+      "RoughSmooth": "Rough / Smooth",
+      "HeavyLight": "Heavy / Light",
+      "BitterSweet": "Bitter / Sweet",
+      "RelativeBigSmall": "Relative Big / Small",
+      "RelativeLongShort": "Relative Long / Short",
+      "RelativeThinThick": "Relative Thin / Thick",
+      "RelativeWideNarrow": "Relative Wide / Narrow",
+      "RelativeFewMuch": "Relative Few / Many",
+      "BeforeAfter": "Before / After",
+      "BelowAbove": "Below / Above",
+      "BesideOpposite": "Beside / Opposite",
+      "InFrontOfBehind": "In Front Of / Behind",
+      "NearFar": "Near / Far",
+      "HighLow": "High / Low",
+      "YesNo": "Yes / No",
+      "TazeBayat": "Fresh / Stale",
+      "KirisikDuzgun": "Wrinkled / Smooth",
+      "SivriKut": "Sharp / Dull",
+      "ParlakMat": "Shiny / Matte",
+      "OldNew": "Old / New",
+      "CauseEffect": "Cause & Effect",
+      "SequencingStories": "Story Sequencing",
+      "DragAndDropCounting": "Drag & Drop Counting",
+      "DragAndDropPositioning": "Drag & Drop Positioning",
+      "HalfQuarterWhole": "Whole / Half / Quarter",
+      "MessyClean": "Messy / Clean",
+      "StraightCurved": "Straight / Curved",
+      "Sudoku": "Visual Sudoku",
+      "AliveLifeless": "Living / Nonliving",
+      "Between": "Between",
+      "OddEven": "Odd / Even",
+      "RelativeNearFar": "Relative Near / Far",
+      "RelativeHighLow": "Relative High / Low",
+      "DerinSig": "Deep / Shallow",
+      "KalabalikTenha": "Crowded / Sparse",
+      "HungryFull": "Hungry / Full",
+      "YoungOld": "Young / Old",
+      "LeftRight": "Left / Right",
+      "Senses": "Our Senses",
+      "TembelCaliskan": "Lazy / Hardworking",
+      "SeffafOpak": "Transparent / Opaque",
+      "FastSlow": "Fast / Slow",
+      "FindTheSoundInImage": "Find the Sound",
+      "FindTheLetter": "Find the Letter",
+      "FindTheLetterInGrid": "Letter Grid",
+      "SoundPresence": "Sound Presence",
+      "Syllabification": "Syllables",
+      "EmbeddedStory": "Embedded Story"
+    },
+    "planPreview": {
+      "title": "Today's Flow",
+      "thisSession": "In this session, in order:",
+      "ifGood": "If it goes well, next session:"
+    }
+  },
+  "developmentNotes": {
+    "title": "Update Information",
+    "subtitle": "Our app continues to grow! Thank you for your patience.",
+    "thisUpdate": {
+      "title": "In This Update",
+      "items": [
+        "Fixed a bug in Program Mode that caused some existing users' progress to reset to Unit 1. We apologize for the issue — as a Teacher's Day gift, affected legacy users have been granted free Premium access until November 30, 2025. Additionally, current or past Premium users have been given an extra 1 month of Premium."
+      ],
+      "_tempNotes": [
+        "NOTE: The following items are temporary notes — they will be removed from i18n files in the next update."
+      ]
+    },
+    "programMode": {
+      "menuTitle": "Program Mode",
+      "menuSubtitle": "Start a guided daily session",
+      "units": "Units",
+      "unitsCount": "{count} Units"
+    },
+    "thisUpdateAddendum": {
+      "smallVisuals": "In Big/Small concept pairs, images of genuinely small items were slightly reduced in size so they don't confuse the child."
+    },
+    "developerMessage": {
+      "short": "Note: I test and refine this app with my 6-year-old child who has autism; your feedback is welcome.",
+      "long": "Note: I am developing this app by testing it with my 6-year-old son with autism. I also consider topics covered at school and teacher feedback. Please send feedback if you have any suggestions or observations."
+    },
+    "modes": {
+      "title": "Mode Improvements",
+      "programMode": "Program mode will be enhanced",
+      "reinforcementMode": "Reinforcement mode will be added",
+      "angerMode": "Gentle guidance mode: when excessive repetition is detected, feedback will gradually and calmly become firmer"
+    },
+    "content": {
+      "title": "Content and Activity Expansions",
+      "newObjects": "New objects will be added",
+      "objectCategories": "Object categories will be divided into subcategories",
+      "activityAudio": "Activity narrations will be made more explanatory",
+      "letterActivities": "Letter activities will be improved",
+      "letterDrawing": "Letter drawing exercises will be added",
+      "freeGames": "Free games like hangman will be added",
+      "fineMotor": "Fine motor and brain games will be improved"
+    },
+    "languages": {
+      "title": "Language Structure and Multilingual Support",
+      "existingReview": "Existing foreign languages will be reviewed",
+      "newLanguages": "New languages will be added",
+      "learningActivities": "Multilingual structure will be transformed into foreign language learning activities"
+    },
+    "themes": {
+      "title": "Theme and Visual Adjustments",
+      "redesign": "Themes will be redesigned"
+    },
+    "reports": {
+      "title": "Reporting and Feedback System",
+      "improvedReports": "Report level will be improved",
+      "detailedFeedback": "Not just activity success, but also specific objects/concepts that were challenging will be indicated"
+    }
+  }
+}

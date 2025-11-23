@@ -1,0 +1,805 @@
+{
+  "app": {
+    "back": "Ga Terug"
+  },
+  "reasoning": {
+    "title": "Logische Spellen",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "Welke Hoort Er Niet Bij?",
+        "subtitle": "Vind wat niet in de groep past"
+      },
+      "functionalMatching": {
+        "title": "Functioneel Koppelen",
+        "subtitle": "Koppel items op basis van hun functie"
+      },
+      "causeEffect": {
+        "title": "Oorzaak en Gevolg",
+        "subtitle": "Vind relaties tussen gebeurtenissen"
+      },
+      "sequencingStories": {
+        "title": "Verhaal Volgorde",
+        "subtitle": "Zet het verhaal in de juiste volgorde"
+      },
+      "patternCompletion": {
+        "title": "Patroon Voltooien",
+        "subtitle": "Voorspel de volgende vorm"
+      },
+      "sudoku": {
+        "title": "Plaatjes Sudoku",
+        "subtitle": "Maak het ontbrekende stuk compleet"
+      },
+      "memoryCards": {
+        "title": "Geheugenkaarten",
+        "subtitle": "Vind de bijpassende kaarten",
+        "instruction": "Onthoud de posities en vind de bijpassende paren.",
+        "remainingLabel": "Resterende vergelijkingen",
+        "memorizeTitle": "Onthoud!",
+        "playTitle": "Vind de Combinatie"
+      },
+      "dragAndDropCounting": {
+        "title": "Objecten Verplaatsen",
+        "subtitle": "Verplaats het gevraagde aantal items"
+      },
+      "dragAndDropPositioning": {
+        "title": "Plaats het Object",
+        "subtitle": "Plaats het item op de juiste plek",
+        "boxLabel": "DOOS"
+      },
+      "hangman": {
+        "title": "Galgje",
+        "subtitle": "Raad het woord"
+      }
+    },
+    "causeEffect": {
+      "rounds": {
+        "1": {
+          "question": "Wat doen we als het regent?"
+        },
+        "2": {
+          "question": "Waarom smelt ijs?"
+        },
+        "3": {
+          "question": "Wat wordt een zaadje?"
+        },
+        "4": {
+          "question": "Hoe maken we onze handen schoon?"
+        },
+        "5": {
+          "question": "Wat gebeurt er als je dit laat vallen?"
+        },
+        "6": {
+          "question": "Wat zorgt ervoor dat een vuur brandt?"
+        },
+        "7": {
+          "question": "Wat gebeurt er als je een vaas breekt met een hamer?"
+        },
+        "8": {
+          "question": "Wat dragen we als het sneeuwt?"
+        },
+        "9": {
+          "question": "Wat doet een baby als hij honger heeft?"
+        },
+        "10": {
+          "question": "Hoe maken we een hemd glad?"
+        },
+        "11": {
+          "question": "Wat doen we als de nacht valt?"
+        },
+        "12": {
+          "question": "Hoe groeit een bloem?"
+        },
+        "13": {
+          "question": "Wat gebeurt er als je een boek leest?"
+        },
+        "14": {
+          "question": "Wat gebeurt er als je een ballon opblaast?"
+        },
+        "15": {
+          "question": "Wat gebeurt er als deeg wordt gebakken?"
+        }
+      }
+    }
+  },
+  "fiveWOneH": {
+    "instructions": "Selecteer een categorie door op een item te klikken",
+    "category": {
+      "who": "Wie?",
+      "what": "Wat?",
+      "where": "Waar?",
+      "when": "Wanneer?",
+      "why": "Waarom?",
+      "how": "Hoe?",
+      "mixed": "Gemengd"
+    },
+    "q_who_to_when_sick": {
+      "question": "Naar wie gaan we als we ziek worden?",
+      "correct": "Ja! We gaan naar de dokter als we ziek zijn.",
+      "wrong": "Nee, daar gaan we niet heen als we ziek zijn."
+    },
+    "q_who_to_when_fire": {
+      "question": "Wie bellen we als er brand is?",
+      "correct": "Correct! We bellen de brandweer bij brand.",
+      "wrong": "Nee, bij brand moeten we de brandweer bellen."
+    },
+    "q_who_teaches_at_school": {
+      "question": "Wie geeft ons les op school?",
+      "correct": "Correct! De leraar geeft les.",
+      "wrong": "Nee, op school geeft de leraar les."
+    },
+    "q_who_brings_letter": {
+      "question": "Wie brengt de brief?",
+      "correct": "Correct! De postbode brengt de brief.",
+      "wrong": "Nee, de postbode brengt de brief."
+    },
+    "q_who_flies_plane": {
+      "question": "Wie bestuurt het vliegtuig?",
+      "correct": "Ja! Een piloot bestuurt het vliegtuig.",
+      "wrong": "Nee, zij besturen het vliegtuig niet."
+    },
+    "q_who_cuts_hair": {
+      "question": "Naar wie gaan we voor een knipbeurt?",
+      "correct": "Correct! Een kapper knipt ons haar.",
+      "wrong": "Nee, zij knippen ons haar niet."
+    },
+    "q_who_cooks_food": {
+      "question": "Wie kookt het eten?",
+      "correct": "Ja! Een kok bereidt het eten.",
+      "wrong": "Nee, een kok bereidt het eten."
+    },
+    "q_who_provides_milk": {
+      "question": "Wie voorziet ons van melk?",
+      "correct": "Ja! Een koe geeft melk.",
+      "wrong": "Nee, het wordt meestal geleverd door een koe."
+    },
+    "q_who_makes_honey": {
+      "question": "Wie maakt honing?",
+      "correct": "Ja! Een bij maakt honing.",
+      "wrong": "Nee, een bij maakt honing."
+    },
+    "q_who_reads_bedtime_stories": {
+      "question": "Wie leest ons verhaaltjes voor het slapengaan voor?",
+      "correct": "Ja! Onze moeder leest ons verhaaltjes voor.",
+      "wrong": "Nee, zij niet."
+    },
+    "q_who_do_we_play_with": {
+      "question": "Met wie spelen we?",
+      "correct": "Ja! We spelen met onze vriend.",
+      "wrong": "Nee, niet met hen."
+    },
+    "q_who_is_sad_about_broken_toy": {
+      "question": "Wie is verdrietig om het kapotte speelgoed?",
+      "correct": "Ja! Het kind met het kapotte speelgoed is verdrietig.",
+      "wrong": "Nee, zij niet."
+    },
+    "q_who_is_happy_to_see_food": {
+      "question": "Wie is blij om eten te zien?",
+      "correct": "Ja! De hongerige baby is blij om eten te zien.",
+      "wrong": "Nee, zij niet."
+    },
+    "q_who_is_playing_with_ball": {
+      "question": "Wie speelt er met de bal?",
+      "correct": "Ja! Dit kind speelt met een bal.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_who_is_driving_car": {
+      "question": "Wie bestuurt de auto?",
+      "correct": "Ja! Zijn vader bestuurt de auto.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_who_plows_field_and_grows_vegetables": {
+      "question": "Wie ploegt het veld en verbouwt groenten?",
+      "correct": "Ja! De boer ploegt het veld en verbouwt groenten en fruit.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_who_goes_to_space_in_rocket": {
+      "question": "Wie gaat er in een raket de ruimte in?",
+      "correct": "Ja! De astronaut gaat de ruimte in.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_who_wears_crown_and_lives_in_palace": {
+      "question": "Wie draagt een kroon en woont in een paleis?",
+      "correct": "Ja! De koning woont in het paleis en draagt een kroon.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_who_gives_first_aid": {
+      "question": "Wie geeft eerste hulp?",
+      "correct": "Ja! De verpleegster geeft eerste hulp.",
+      "wrong": "Nee, zij niet."
+    },
+    "q_who_studies_and_learns_at_school": {
+      "question": "Wie studeert en leert op school?",
+      "correct": "Ja! De leerling studeert op school.",
+      "wrong": "Nee, hij niet."
+    },
+    "q_what_brush_teeth_with": {
+      "question": "Als we onze tanden poetsen, wat doen we dan op de tandenborstel?",
+      "correct": "Ja! We doen tandpasta op de tandenborstel als we onze tanden poetsen.",
+      "wrong": "Nee, dat doen we niet op de tandenborstel."
+    },
+    "q_what_use_for_soup": {
+      "question": "Wat gebruiken we om soep te eten?",
+      "correct": "Correct! We gebruiken een lepel om soep te eten.",
+      "wrong": "Nee, dat gebruiken we niet voor soep."
+    },
+    "q_what_erase_with": {
+      "question": "Waarmee wissen we iets wat we hebben geschreven?",
+      "correct": "Ja! We gebruiken een gum om te wissen.",
+      "wrong": "Nee, daarmee wissen we niet."
+    },
+    "q_what_dry_after_bath": {
+      "question": "Waarmee drogen we ons af na een bad?",
+      "correct": "Correct! We drogen ons af met een handdoek na een bad.",
+      "wrong": "Nee, daarmee drogen we ons niet af."
+    },
+    "q_what_chickens_give_us_for_breakfast": {
+      "question": "Wat geven kippen ons dat we als ontbijt eten?",
+      "correct": "Ja! Kippen geven ons eieren.",
+      "wrong": "Nee, dat geven ze niet."
+    },
+    "q_what_wash_hands_with": {
+      "question": "Waarmee wassen we onze handen?",
+      "correct": "Ja! We wassen onze handen met zeep.",
+      "wrong": "Nee, daarmee wassen we onze handen niet."
+    },
+    "q_what_use_to_paint": {
+      "question": "Wat gebruiken we om te schilderen?",
+      "correct": "Ja! We gebruiken kleurpotloden om te schilderen.",
+      "wrong": "Nee, dat gebruiken we niet om te schilderen."
+    },
+    "q_what_use_to_tie_hair": {
+      "question": "Wat gebruiken we om ons haar vast te binden?",
+      "correct": "Ja! We gebruiken een haarklem om het haar vast te binden.",
+      "wrong": "Nee, dat is niet correct."
+    },
+    "q_what_put_under_head_when_sleeping": {
+      "question": "Wat leggen we onder ons hoofd als we slapen?",
+      "correct": "Ja! We leggen een kussen onder ons hoofd.",
+      "wrong": "Nee, dat leggen we niet onder ons hoofd."
+    },
+    "q_what_wear_on_feet_when_going_out": {
+      "question": "Wat dragen we aan onze voeten als we naar buiten gaan?",
+      "correct": "Ja! We dragen schoenen.",
+      "wrong": "Nee, dat dragen we niet."
+    },
+    "q_what_people_who_cant_see_far_wear": {
+      "question": "Wat dragen mensen die niet ver kunnen zien?",
+      "correct": "Ja! Ze dragen een bril.",
+      "wrong": "Nee, dat dragen ze niet."
+    },
+    "q_what_put_on_birthday_cake_and_blow": {
+      "question": "Wat zetten we op een verjaardagstaart en blazen we uit?",
+      "correct": "Ja! We zetten er kaarsjes op en blazen die uit.",
+      "wrong": "Nee, dat zetten we er niet op."
+    },
+    "q_what_squeeze_on_salad_for_sour_taste": {
+      "question": "Wat persen we op een salade voor een zure smaak?",
+      "correct": "Ja! We persen citroen uit.",
+      "wrong": "Nee, dat persen we niet uit."
+    },
+    "q_what_use_to_hammer_nail_on_wall": {
+      "question": "Wat gebruiken we om een spijker in de muur te slaan?",
+      "correct": "Ja! We gebruiken een hamer.",
+      "wrong": "Nee, dat gebruiken we niet."
+    },
+    "q_what_burn_to_get_warm": {
+      "question": "Wat verbranden we om warm te worden?",
+      "correct": "Ja! We verbranden hout.",
+      "wrong": "Nee, dat verbranden we niet."
+    },
+    "q_what_put_stuff_in_when_going_to_school": {
+      "question": "Waar stoppen we onze spullen in als we naar school gaan?",
+      "correct": "Ja! We stoppen ze in de schooltas.",
+      "wrong": "Nee, daar stoppen we ze niet in."
+    },
+    "q_what_is_crispy_snack_made_of_potatoes": {
+      "question": "Wat is de knapperige snack gemaakt van aardappelen?",
+      "correct": "Ja! Chips zijn gemaakt van aardappelen.",
+      "wrong": "Nee, dat niet."
+    },
+    "q_what_drink_water_with": {
+      "question": "Waarmee drinken we water?",
+      "correct": "Ja! We drinken water met een glas.",
+      "wrong": "Nee, daarmee drinken we geen water."
+    },
+    "q_what_stick_on_letter_to_mail": {
+      "question": "Wat plakken we op een brief om hem te versturen?",
+      "correct": "Ja! We plakken er een postzegel op.",
+      "wrong": "Nee, dat plakken we er niet op."
+    },
+    "q_what_babies_drink_milk_with": {
+      "question": "Waarmee drinken baby's melk?",
+      "correct": "Ja! Baby's drinken melk met een fles.",
+      "wrong": "Nee, daarmee drinken ze niet."
+    },
+    "q_what_use_to_fix_messy_hair": {
+      "question": "Wat gebruiken we om warrig haar in model te brengen?",
+      "correct": "Ja! We gebruiken een kam.",
+      "wrong": "Nee, dat gebruiken we niet."
+    },
+    "q_what_spread_on_bread_for_breakfast": {
+      "question": "Wat smeren we op brood voor het ontbijt?",
+      "correct": "Ja! We smeren boter.",
+      "wrong": "Nee, dat smeren we niet."
+    },
+    "q_where_doctors_work": {
+      "question": "Waar werken artsen?",
+      "correct": "Ja! Artsen werken in het ziekenhuis.",
+      "wrong": "Nee, daar werken ze niet."
+    },
+    "q_where_go_to_swing": {
+      "question": "Waar gaan we heen om te schommelen?",
+      "correct": "Ja! We gaan naar de speeltuin.",
+      "wrong": "Nee, daar gaan we niet heen."
+    },
+    "q_where_sleep_at_night": {
+      "question": "Waar slapen we 's nachts?",
+      "correct": "Ja! We slapen in bed.",
+      "wrong": "Nee, daar slapen we niet."
+    },
+    "q_where_fish_live": {
+      "question": "Waar leven vissen?",
+      "correct": "Ja! Vissen leven in de zee.",
+      "wrong": "Nee, daar leven ze niet."
+    },
+    "q_where_teachers_teach": {
+      "question": "Waar geven leraren les?",
+      "correct": "Ja! Leraren geven les op school.",
+      "wrong": "Nee, daar geven ze geen les."
+    },
+    "q_where_planes_fly": {
+      "question": "Waar vliegen vliegtuigen?",
+      "correct": "Ja! Vliegtuigen vliegen in de lucht.",
+      "wrong": "Nee, daar vliegen ze niet."
+    },
+    "q_where_ships_sail": {
+      "question": "Waar varen schepen?",
+      "correct": "Ja! Schepen varen op zee.",
+      "wrong": "Nee, daar varen ze niet."
+    },
+    "q_where_cars_go": {
+      "question": "Waar rijden auto's?",
+      "correct": "Ja! Auto's rijden op de weg.",
+      "wrong": "Nee, daar rijden ze niet."
+    },
+    "q_where_eat_out_with_family": {
+      "question": "Waar kunnen we met het gezin uit eten?",
+      "correct": "Ja! We kunnen naar een restaurant gaan.",
+      "wrong": "Nee, daar gaan we niet heen."
+    },
+    "q_where_buy_food_for_home": {
+      "question": "Waar kopen we eten voor thuis?",
+      "correct": "Ja! We gaan naar de markt.",
+      "wrong": "Nee, daar gaan we niet heen."
+    },
+    "q_where_is_place_with_lots_of_books": {
+      "question": "Waar is de plek met veel boeken?",
+      "correct": "Ja! Het is de bibliotheek.",
+      "wrong": "Nee, niet daar."
+    },
+    "q_where_camels_usually_live": {
+      "question": "Waar leven kamelen meestal?",
+      "correct": "Ja! Kamelen leven in de woestijn.",
+      "wrong": "Nee, daar leven ze niet."
+    },
+    "q_where_bears_usually_live": {
+      "question": "Waar leven beren meestal?",
+      "correct": "Ja! Beren leven in het bos.",
+      "wrong": "Nee, daar leven ze niet."
+    },
+    "q_where_put_clean_clothes": {
+      "question": "Waar leggen we schone kleren?",
+      "correct": "Ja! We leggen ze in de kledingkast.",
+      "wrong": "Nee, daar leggen we ze niet."
+    },
+    "q_where_go_to_sunbathe_and_swim_in_summer": {
+      "question": "Waar gaan we in de zomer zonnen en zwemmen?",
+      "correct": "Ja! We gaan naar het strand.",
+      "wrong": "Nee, daar gaan we niet heen."
+    },
+    "q_where_birds_lay_eggs": {
+      "question": "Waar leggen vogels eieren?",
+      "correct": "Ja! Ze leggen ze in een vogelnest.",
+      "wrong": "Nee, daar leggen ze ze niet."
+    },
+    "q_where_cook_cooks": {
+      "question": "Waar kookt een kok?",
+      "correct": "Ja! De kok kookt in het restaurant.",
+      "wrong": "Nee, daar kookt hij niet."
+    },
+    "q_where_set_up_tent_for_camping": {
+      "question": "Waar zetten we een tent op om te kamperen?",
+      "correct": "Ja! We kamperen in het bos.",
+      "wrong": "Nee, daar kamperen we niet."
+    },
+    "q_when_use_umbrella": {
+      "question": "Wanneer gebruiken we een paraplu?",
+      "correct": "Ja! We gebruiken een paraplu als het regent.",
+      "wrong": "Nee, dan gebruiken we geen paraplu."
+    },
+    "q_when_make_snowman": {
+      "question": "Wanneer maken we een sneeuwpop?",
+      "correct": "Correct! We maken een sneeuwpop als het sneeuwt.",
+      "wrong": "Nee, dan maken we geen sneeuwpop."
+    },
+    "q_when_see_owls": {
+      "question": "Wanneer zien we meestal uilen?",
+      "correct": "Correct! We zien uilen 's nachts.",
+      "wrong": "Nee, uilen worden meestal 's nachts gezien."
+    },
+    "q_when_see_stars_in_sky": {
+      "question": "Wanneer zien we sterren aan de hemel?",
+      "correct": "Ja! We zien ze 's nachts.",
+      "wrong": "Nee, dan zien we ze niet."
+    },
+    "q_when_roosters_crow": {
+      "question": "Wanneer kraaien hanen?",
+      "correct": "Ja! Ze kraaien 's ochtends.",
+      "wrong": "Nee, dan kraaien ze niet."
+    },
+    "q_when_wear_beanie_when_cold": {
+      "question": "Wanneer dragen we een muts als het koud is?",
+      "correct": "Ja! We dragen een muts als het koud is.",
+      "wrong": "Nee, dan dragen we geen muts."
+    },
+    "q_when_usually_go_to_beach": {
+      "question": "Wanneer gaan we meestal naar het strand?",
+      "correct": "Ja! We gaan als het zonnig is.",
+      "wrong": "Nee, dan gaan we niet."
+    },
+    "q_when_blow_out_candles_on_cake": {
+      "question": "Wanneer blazen we kaarsjes op een taart uit?",
+      "correct": "Ja! We blazen ze uit op onze verjaardag.",
+      "wrong": "Nee, dan blazen we ze niet uit."
+    },
+    "q_when_eat": {
+      "question": "Wanneer eten we?",
+      "correct": "Ja! We eten als we honger hebben.",
+      "wrong": "Nee, dan eten we niet."
+    },
+    "q_when_sleep": {
+      "question": "Wanneer slapen we?",
+      "correct": "Ja! We slapen als we moe zijn.",
+      "wrong": "Nee, dan slapen we niet."
+    },
+    "q_when_bears_hibernate": {
+      "question": "Wanneer houden beren een winterslaap?",
+      "correct": "Correct! Ze houden een winterslaap in de winter.",
+      "wrong": "Nee, dan houden ze geen winterslaap."
+    },
+    "q_when_usually_go_to_bed": {
+      "question": "Wanneer gaan we meestal naar bed?",
+      "correct": "Ja! We gaan 's nachts naar bed.",
+      "wrong": "Nee, dan gaan we niet."
+    },
+    "q_when_see_sun_in_sky": {
+      "question": "Wanneer zien we de zon aan de hemel?",
+      "correct": "Ja! We zien hem overdag.",
+      "wrong": "Nee, dan zien we hem niet."
+    },
+    "q_when_turn_on_light_in_room": {
+      "question": "Wanneer doen we het licht in een kamer aan?",
+      "correct": "Ja! We doen het 's nachts of als het donker is aan.",
+      "wrong": "Nee, dan doen we het niet aan."
+    },
+    "q_when_wear_gloves_when_hands_cold": {
+      "question": "Wanneer dragen we handschoenen als onze handen koud zijn?",
+      "correct": "Ja! We dragen ze als het sneeuwt.",
+      "wrong": "Nee, dan dragen we ze niet."
+    },
+    "q_when_usually_wear_shorts": {
+      "question": "Wanneer dragen we meestal een korte broek?",
+      "correct": "Ja! We dragen die als het warm of zonnig is.",
+      "wrong": "Nee, dan dragen we die niet."
+    },
+    "q_when_wash_hands": {
+      "question": "Wanneer wassen we onze handen?",
+      "correct": "Ja! We wassen ze als ze vies zijn.",
+      "wrong": "Nee, dan wassen we ze niet."
+    },
+    "q_why_ice_cream_melted": {
+      "question": "Waarom is het ijs gesmolten?",
+      "correct": "Ja! Het kan gesmolten zijn door de zon.",
+      "wrong": "Nee, daardoor is het niet gesmolten."
+    },
+    "q_why_hair_is_wet": {
+      "question": "Waarom is dit haar nat?",
+      "correct": "Ja! Het is nat van een douche.",
+      "wrong": "Nee, daardoor is het niet nat."
+    },
+    "q_why_child_is_cold": {
+      "question": "Waarom heeft het kind het koud?",
+      "correct": "Ja! Hij heeft het misschien koud omdat het sneeuwt.",
+      "wrong": "Nee, daardoor heeft hij het niet koud."
+    },
+    "q_why_child_is_crying": {
+      "question": "Waarom huilt het kind?",
+      "correct": "Ja! Hij huilt misschien omdat hij pijn heeft.",
+      "wrong": "Nee, daardoor huilt hij niet."
+    },
+    "q_why_child_holds_umbrella": {
+      "question": "Waarom houdt het kind een paraplu vast?",
+      "correct": "Ja! Hij houdt een paraplu vast omdat het regent.",
+      "wrong": "Nee, om die reden houdt hij hem niet vast."
+    },
+    "q_why_wrinkled_clothes_became_smooth": {
+      "question": "Waarom zijn de gekreukte kleren glad geworden?",
+      "correct": "Ja! Ze zijn glad geworden omdat ze gestreken zijn.",
+      "wrong": "Nee, niet daardoor."
+    },
+    "q_why_hands_get_dirty": {
+      "question": "Waarom worden handen vies?",
+      "correct": "Ja! Ze worden vies als we spelen.",
+      "wrong": "Nee, daarvan worden ze niet vies."
+    },
+    "q_why_child_is_tired": {
+      "question": "Waarom is het kind moe?",
+      "correct": "Ja! Hij is misschien moe omdat hij op de fiets heeft gereden.",
+      "wrong": "Nee, daarvan is hij niet moe."
+    },
+    "q_why_child_is_lying_down": {
+      "question": "Waarom ligt het kind?",
+      "correct": "Ja! Hij ligt misschien omdat hij koorts heeft.",
+      "wrong": "Nee, om die reden ligt hij niet."
+    },
+    "q_why_vase_is_broken": {
+      "question": "Waarom is de vaas gebroken?",
+      "correct": "Ja! Hij kan gebroken zijn tijdens het spelen met een bal.",
+      "wrong": "Nee, daardoor is hij niet gebroken."
+    },
+    "q_why_room_is_bright": {
+      "question": "Waarom is de kamer licht?",
+      "correct": "Ja! Het is licht omdat de lamp aan is.",
+      "wrong": "Nee, daardoor is het niet licht."
+    },
+    "q_why_floor_is_wet": {
+      "question": "Waarom is de vloer nat?",
+      "correct": "Ja! Het kan nat zijn omdat het regent.",
+      "wrong": "Nee, daardoor is het niet nat."
+    },
+    "q_why_room_is_dark": {
+      "question": "Waarom is de kamer donker?",
+      "correct": "Ja! Het is donker omdat het nacht is.",
+      "wrong": "Nee, daardoor is het niet donker."
+    },
+    "q_why_child_is_happy": {
+      "question": "Waarom is het kind blij?",
+      "correct": "Ja! Hij is misschien blij omdat hij een cadeau heeft gekregen.",
+      "wrong": "Nee, daardoor is hij niet blij."
+    },
+    "q_why_dirty_dishes_are_clean": {
+      "question": "Waarom is de vuile vaat nu schoon?",
+      "correct": "Ja! Ze zijn schoongemaakt omdat ze in de vaatwasser zijn gewassen.",
+      "wrong": "Nee, daardoor zijn ze niet schoongemaakt."
+    },
+    "q_why_some_people_wear_glasses": {
+      "question": "Waarom dragen sommige mensen een bril?",
+      "correct": "Ja! Ze dragen die omdat ze niet ver kunnen zien.",
+      "wrong": "Nee, om die reden dragen ze die niet."
+    },
+    "q_how_go_to_school": {
+      "question": "Hoe gaan we naar school?",
+      "correct": "Ja! We gaan naar school met de schoolbus.",
+      "wrong": "Nee, zo gaan we meestal niet."
+    },
+    "q_how_open_door": {
+      "question": "Hoe openen we de deur?",
+      "correct": "Ja! We openen de deur met een sleutel.",
+      "wrong": "Nee, daarmee openen we de deur niet."
+    },
+    "q_how_baby_feels": {
+      "question": "Hoe voelt de baby zich?",
+      "correct": "Correct! De baby voelt zich verdrietig.",
+      "wrong": "Nee, de baby voelt zich niet zo."
+    },
+    "q_how_reach_high_place": {
+      "question": "Hoe bereiken we een hoge plek?",
+      "correct": "Ja! We gebruiken een ladder om die te bereiken.",
+      "wrong": "Nee, daarmee kunnen we die niet bereiken."
+    },
+    "q_how_travel_at_sea": {
+      "question": "Hoe reizen we op zee?",
+      "correct": "Correct! We reizen per schip op zee.",
+      "wrong": "Nee, daarmee reizen we meestal niet op zee."
+    },
+    "q_how_clean_room": {
+      "question": "Hoe maken we de kamer schoon?",
+      "correct": "Ja! We maken de kamer schoon met een emmer en schoonmaakspullen.",
+      "wrong": "Nee, daarmee maken we de kamer niet schoon."
+    },
+    "q_how_dry_hands_after_washing": {
+      "question": "Hoe drogen we onze handen na het wassen?",
+      "correct": "Ja! We drogen ze met een handdoek.",
+      "wrong": "Nee, we drogen handen met een handdoek."
+    },
+    "q_how_child_feels": {
+      "question": "Hoe voelt het kind zich?",
+      "correct": "Correct! Het kind voelt zich blij.",
+      "wrong": "Nee, het kind voelt zich niet zo."
+    },
+    "q_how_eat_pasta": {
+      "question": "Hoe eten we pasta?",
+      "correct": "Ja! We eten pasta met een vork.",
+      "wrong": "Nee, daarmee eten we niet."
+    },
+    "q_how_comb_hair": {
+      "question": "Hoe kammen we ons haar?",
+      "correct": "Ja! We kammen ons haar met een kam.",
+      "wrong": "Nee, daarmee kammen we niet."
+    },
+    "q_how_cut_paper": {
+      "question": "Hoe knippen we papier?",
+      "correct": "Ja! We knippen papier met een schaar.",
+      "wrong": "Nee, daarmee knippen we niet."
+    },
+    "q_how_measure_height": {
+      "question": "Hoe meten we onze lengte?",
+      "correct": "Ja! We meten onze lengte met een liniaal.",
+      "wrong": "Nee, daarmee meten we niet."
+    },
+    "q_how_talk_to_someone_far_away": {
+      "question": "Hoe praten we met iemand die ver weg is?",
+      "correct": "Ja! We praten met een smartphone.",
+      "wrong": "Nee, daarmee praten we niet."
+    },
+    "q_how_light_a_dark_room": {
+      "question": "Hoe verlichten we een donkere kamer?",
+      "correct": "Ja! We verlichten die met een lamp.",
+      "wrong": "Nee, daarmee verlichten we die niet."
+    },
+    "q_how_cook_food": {
+      "question": "Hoe koken we eten?",
+      "correct": "Ja! We koken het in de oven.",
+      "wrong": "Nee, daarin koken we het niet."
+    },
+    "q_how_rabbit_moves": {
+      "question": "Hoe beweegt een konijn?",
+      "correct": "Ja! Het konijn beweegt snel.",
+      "wrong": "Nee, zo beweegt het niet."
+    }
+  },
+  "fineMotor": {
+    "activities": {
+      "lineTracing": {
+        "title": "Lijn Volgen",
+        "subtitle": "Volg het pad met je vinger"
+      },
+      "coloring": {
+        "title": "Vormen Inkleuren",
+        "subtitle": "Tik om de vormen in te kleuren"
+      },
+      "puzzle": {
+        "title": "Eenvoudige Puzzel",
+        "subtitle": "Sleep de stukjes om de afbeelding compleet te maken"
+      },
+      "rhythm": {
+        "title": "Ritme Volgen",
+        "subtitle": "Kijk en herhaal het ritme"
+      }
+    }
+  },
+  "experimental": {
+    "menuTitle": "Experimentele Conceptuele Activiteiten",
+    "relativeComparison": {
+      "title": "Relatieve Vergelijking",
+      "menuSubtitle": "Selecteer een vergelijkingsactiviteit.",
+      "instruction": "Vergelijk de twee open kaarten en beantwoord de vraag.",
+      "remainingLabel": "Resterende vergelijkingen",
+      "images": {
+        "950": "Kleinste",
+        "951": "Voorbeeld 951",
+        "952": "Voorbeeld 952",
+        "953": "Grootste",
+        "954": "Breedste",
+        "955": "Voorbeeld 955",
+        "956": "Voorbeeld 956",
+        "957": "Smalste",
+        "958": "Dunste",
+        "959": "Voorbeeld 959",
+        "960": "Voorbeeld 960",
+        "961": "Dikste",
+        "962": "Minste",
+        "963": "Voorbeeld 963",
+        "964": "Voorbeeld 964",
+        "965": "Meeste",
+        "966": "Kortste",
+        "967": "Voorbeeld 967",
+        "968": "Voorbeeld 968",
+        "969": "Langste",
+        "970": "Dichtstbijzijnde",
+        "971": "Voorbeeld 971",
+        "972": "Voorbeeld 972",
+        "973": "Verste",
+        "974": "Laagste",
+        "975": "Voorbeeld 975",
+        "976": "Voorbeeld 976",
+        "977": "Hoogste"
+      }
+    }
+  },
+  "lineTracing": {
+    "instruction": "Volg de lijn met je vinger. Blijf op de lijn!"
+  },
+  "rhythmFollowing": {
+    "instruction": "Kijk eerst naar het ritme, en tik/houd dan op dezelfde manier.",
+    "fail": "Probeer opnieuw!",
+    "watch": "Kijk eerst naar het ritme…",
+    "go": "Jouw beurt!"
+  },
+  "simplePuzzle": {
+    "comingSoon": "Deze activiteit wordt binnenkort toegevoegd."
+  },
+  "games": {
+    "hangman": {
+      "pickLetter": "Kies een letter",
+      "remainingLives": "Resterende Levens",
+      "category": "Categorie",
+      "newGame": "Nieuw Spel",
+      "youWinTitle": "Gefeliciteerd!",
+      "youWinDesc": "Je hebt het woord gevonden!",
+      "youLoseTitle": "Je hebt verloren",
+      "wordLabel": "Woord",
+      "speak": {
+        "win": "Gefeliciteerd! Je hebt het woord gevonden!",
+        "wordWas": "Het woord was"
+      }
+    },
+    "objectCollector": {
+      "title": "Objectenverzamelaar",
+      "subtitle": "Verzamel de juiste objecten in de mand",
+      "instructions": "← → pijltjestoetsen of muis/vinger om de mand te bewegen",
+      "youWin": "Gefeliciteerd!",
+      "gameOver": "Spel Voorbij",
+      "finalScore": "Score",
+      "collectFruits": "Verzamel alleen fruit!",
+      "collectAnimals": "Verzamel alleen dieren!",
+      "collectVehicles": "Verzamel alleen voertuigen!",
+      "collectRed": "Verzamel alleen de rode!",
+      "collectFood": "Verzamel alleen eten!",
+      "collectSchoolItems": "Verzamel alleen schoolspullen!",
+      "collectToys": "Verzamel alleen speelgoed!",
+      "collectLargeAnimals": "Verzamel alleen grote dieren!"
+    },
+    "emotionPuppet": {
+      "title": "Emotiepop",
+      "subtitle": "Combineer gezichtsdelen",
+      "instruction": "Maak een {emotion} gezicht!",
+      "facePreview": "Gezichtsvoorbeeld",
+      "targetEmotion": "Doel",
+      "selectEyebrows": "Selecteer Wenkbrauwen",
+      "selectEyes": "Selecteer Ogen",
+      "selectMouth": "Selecteer Mond",
+      "checkButton": "Controleren",
+      "emotions": {
+        "happy": "blij",
+        "sad": "verdrietig",
+        "angry": "boos",
+        "surprised": "verrast"
+      },
+      "feedback": {
+        "correct": "Geweldig! Je hebt een {emotion} gezicht gemaakt!",
+        "incorrect": "Probeer opnieuw!"
+      },
+      "parts": {
+        "eyes": {
+          "happy": "Blije Ogen",
+          "sad": "Verdrietige Ogen",
+          "angry": "Boze Ogen",
+          "surprised": "Verraste Ogen"
+        },
+        "mouth": {
+          "happy": "Lachende Mond",
+          "sad": "Verdrietige Mond",
+          "angry": "Boze Mond",
+          "surprised": "Verraste Mond"
+        },
+        "eyebrows": {
+          "happy": "Blije Wenkbrauwen",
+          "sad": "Verdrietige Wenkbrauwen",
+          "angry": "Boze Wenkbrauwen",
+          "surprised": "Verraste Wenkbrauwen"
+        }
+      }
+    }
+  }
+}

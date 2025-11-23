@@ -1,0 +1,22 @@
+Duplicate/Template Check Report
+Generated: 2025-10-24T17:18:15.200Z
+
+Locale: az.json
+  * untranslated: choice.hint => (same as TR)
+  * untranslated: settings.language => (same as TR)
+  Summary: repeated=0, untranslated=2, badPunct=0
+
+Locale: de.json
+  * untranslated: settingsEx.profile.title => (same as TR)
+  Summary: repeated=0, untranslated=1, badPunct=0
+
+Locale: en.json
+  Summary: repeated=0, untranslated=0, badPunct=0
+
+Locale: fr.json
+  * repeated-word: menu.random.subtitle => Jouer un mélange d'activités sélectionnées
+  * untranslated: settingsEx.profile.title => (same as TR)
+  Summary: repeated=1, untranslated=1, badPunct=0
+
+Locale: nl.json
+  Summary: repeated=0, untranslated=0, badPunct=0

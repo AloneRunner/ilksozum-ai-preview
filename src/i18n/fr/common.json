@@ -1,0 +1,184 @@
+{
+  "app": {
+    "name": "Jeux pour Autisme : Maternelle",
+    "description": "Cartes éducatives interactives enseignant les mots, les concepts et les sons aux enfants autistes.",
+    "printPreview": "Aperçu avant impression",
+    "savePdf": "Enregistrer en PDF",
+    "print": "Imprimer",
+    "back": "Retour",
+    "developing": "En cours de développement",
+    "pdfSavedInfo": "PDF enregistré. Vérifiez votre dossier Documents ou utilisez le menu de partage.",
+    "pdfSaveError": "Une erreur est survenue lors de l'enregistrement du PDF. Veuillez réessayer.",
+    "pdfCreateError": "Une erreur est survenue lors de la création du PDF. Veuillez réessayer.",
+    "pdfJobName": "Cartes Mes Premiers Mots",
+    "shareTitle": "PDF enregistré",
+    "shareText": "Le fichier PDF a été enregistré. Voulez-vous le partager ?",
+    "shareDialogTitle": "Partager le PDF",
+    "noContentForActivity": "Aucun contenu trouvé pour cette activité.",
+    "noMoreImagesForActivity": "Il n'y a plus d'images à afficher pour cette activité.",
+    "noActivitySelected": "Aucune activité sélectionnée.",
+    "activityLoadError": "Une erreur est survenue lors du chargement de l'activité.",
+    "randomActivityRestarting": "Redémarrage de l'activité aléatoire en cours...",
+    "activityRestarting": "Redémarrage de l'activité..."
+  },
+  "choice": {
+    "readQuestion": "Énoncer la question",
+    "matchPrompt": "Lequel correspond à ceci ?",
+    "label": "Étiquette",
+    "hint": "Indice",
+    "showLabel": "Afficher les étiquettes",
+    "hideLabel": "Masquer les étiquettes",
+    "showHint": "Afficher l'indice",
+    "learnShapes": "Apprendre les formes",
+    "learnEmotions": "Apprendre les émotions",
+    "hideHint": "Masquer l'indice",
+    "banImageAria": "Ne plus afficher cette image",
+    "learnColors": "Apprendre les couleurs"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Activer la lecture automatique",
+    "autoSpeakOff": "Désactiver la lecture automatique"
+  },
+  "feedback": {
+    "correctPrefix": "Oui, c'est",
+    "wrongPrefix": "Non, c'est",
+    "rightPrefix": "Correct, c'est",
+    "sentence": {
+      "correct": "Oui, ce {noun} est {adjective}.",
+      "wrong": "Non, ce {noun} n'est pas {adjective}."
+    }
+  },
+  "settings": {
+    "language": "Langue",
+    "languageSubtitle": "Langue de l'interface et de la parole",
+    "languageNote": "Les activités sur les lettres sont disponibles pour le Français (Bêta). Des erreurs peuvent survenir.",
+    "languageAutoNote": "Note : Certaines traductions ont été générées par IA et peuvent contenir des erreurs. Nous nous excusons auprès des parents concernés — veuillez envoyer vos commentaires pour que nous puissions les corriger."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Objets",
+      "subtitle": "Ensembles d'objets sélectionnés pour les langues non turques",
+      "noCuratedSet": "Pas encore d'ensemble sélectionné pour cette catégorie."
+    }
+  },
+  "menu": {
+    "hello": "Bonjour",
+    "appTitle": "Jeux pour Autisme : Maternelle",
+    "experimentalTag": "Expérimental",
+    "random": {
+      "title": "Mode Aléatoire",
+      "subtitle": "Jouer un mélange d'activités sélectionnées"
+    },
+    "programMode": {
+      "title": "Mode Programme",
+      "subtitle": "Démarrer une session quotidienne guidée"
+    },
+    "parentTips": {
+      "title": "Conseils aux parents",
+      "subtitle": "Utiliser l'application plus efficacement"
+    },
+    "letterSound": {
+      "title": "Lettres et Sons",
+      "subtitle": "Apprendre les lettres et les sons, épeler et lire."
+    },
+    "objects": {
+      "title": "Découvrons les Objets",
+      "subtitle": "Apprendre les animaux, les fruits et plus encore."
+    },
+    "concepts": {
+      "title": "Activités sur les Concepts",
+      "subtitle": "Apprendre les couleurs, les formes et les contraires."
+    },
+    "reasoning": {
+      "title": "Jeux de Logique",
+      "subtitle": "Jouer à des jeux de mémoire, de sudoku et de logique."
+    },
+    "fineMotor": {
+      "title": "Motricité Fine",
+      "subtitle": "Traçage de lignes, Coloriage, et plus",
+      "developingNote": "En cours de développement",
+      "backButton": "Retour au menu Motricité Fine"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Motricité Fine"
+      },
+      "fineMotor": {
+        "lineTracing": "Traçage de Lignes",
+        "shapeColoring": "Coloriage de Formes",
+        "rhythmFollowing": "Suivi de Rythme"
+      }
+    },
+    "fiveWOneH": {
+      "title": "QQOQCCP",
+      "subtitle": "Qui • Quoi • Où • Quand • Pourquoi • Comment",
+      "developingNote": "En cours de développement",
+      "category": {
+        "who": "Qui ?",
+        "what": "Quoi ?",
+        "where": "Où ?",
+        "when": "Quand ?",
+        "why": "Pourquoi ?",
+        "how": "Comment ?",
+        "mixed": "Mélangé"
+      }
+    }
+  },
+  "common": {
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "tabs": {
+    "activities": "Activités",
+    "communication": "Cartes d'expression",
+    "achievements": "Rapports",
+    "settings": "Paramètres"
+  },
+  "consent": {
+    "title": "Consentement à la confidentialité",
+    "body": "Pour continuer à utiliser l'application, veuillez accepter notre Politique de confidentialité. Nous ne collectons pas de données personnelles ; vos progrès et paramètres restent sur votre appareil. Des publicités non personnalisées peuvent être affichées dans la version gratuite.",
+    "accept": "J'accepte",
+    "viewPolicy": "Lire la Politique de confidentialité"
+  },
+  "themes": {
+    "simple": "Simple",
+    "balon": "Ballon",
+    "gunes": "Soleil",
+    "tilki": "Renard",
+    "ay": "Lune",
+    "geceorman": "Forêt Nocturne",
+    "yagmur": "Pluie",
+    "kus": "Oiseaux",
+    "tilki2": "Renard des Prairies",
+    "kedi": "Chat",
+    "kar": "Neige",
+    "gunbatimi": "Coucher de soleil",
+    "ay2": "Croissant",
+    "zurafa": "Girafe",
+    "geometri": "Géométrique",
+    "balloon": "Ballon",
+    "sun": "Soleil",
+    "fox": "Renard",
+    "moon": "Lune",
+    "nightForest": "Forêt Nocturne",
+    "rain": "Pluie",
+    "birds": "Oiseaux",
+    "prairieFox": "Renard des Prairies",
+    "cat": "Chat",
+    "snow": "Neige",
+    "sunset": "Coucher de soleil",
+    "crescent": "Croissant",
+    "giraffe": "Girafe",
+    "geometric": "Géométrique"
+  },
+  "completion": {
+    "heading": "Félicitations !",
+    "msg": {
+      "low": "Que dirais-tu d'essayer encore ?",
+      "mid": "Tu te débrouilles très bien !",
+      "high": "Super travail !"
+    },
+    "restart": "Rejouer",
+    "home": "Menu Principal"
+  }
+}

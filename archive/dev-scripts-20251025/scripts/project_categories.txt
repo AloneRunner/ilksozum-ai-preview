@@ -1,0 +1,41 @@
+bina
+bitki
+Canlılar / Bitkiler
+Canlılar / Hayvanlar
+Canlılar / Meslekler
+Canlılar / Vücudun Bölümleri
+doğal yapı
+eşyalar ve nesneler / aletler
+Eşyalar ve Nesneler / Aletler
+Eşyalar ve Nesneler / Ev Eşyaları
+Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+Eşyalar ve Nesneler / Okul ve Ofis Eşyaları
+Eşyalar ve Nesneler / Oyuncaklar
+Eşyalar ve Nesneler / Taşıtlar
+giysi
+hayvan
+insan
+Mekanlar, Binalar ve Doğa / Binalar ve Yapılar
+Mekanlar, Binalar ve Doğa / Doğa ve Uzay
+Mekanlar, Binalar ve Doğa / Yerler ve Odalar
+meyve
+mutfak
+nesne
+none
+oyuncak
+sebze
+Soyut Kavramlar / Duygular
+Soyut Kavramlar / Eylemler (Fiiller)
+taşıt
+uzay
+vücut
+yiyecek
+Yiyecekler ve İçecekler / Diğer Yiyecekler
+Yiyecekler ve İçecekler / Et Ürünleri
+Yiyecekler ve İçecekler / İçecekler
+Yiyecekler ve İçecekler / Meyveler
+Yiyecekler ve İçecekler / Sebzeler
+Yiyecekler ve İçecekler / Süt Ürünleri
+Yiyecekler ve İçecekler / Tahıllar
+Yiyecekler ve İçecekler / Yemekler
+Eşyalar ve Nesneler / Diğer Eşyalar

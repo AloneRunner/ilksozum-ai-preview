@@ -1,0 +1,184 @@
+{
+  "app": {
+    "name": "İlk Sözüm: Autizm və Məktəbəqədər",
+    "description": "Autizmli uşaqlar üçün sözləri, konsepsiyaları və səsləri öyrədən interaktiv təhsil kartları.",
+    "printPreview": "Çap önizləməsi",
+    "savePdf": "PDF-i yadda saxla",
+    "print": "Çap et",
+    "back": "Geri qayıt",
+    "developing": "Hazırlanır",
+    "pdfSavedInfo": "PDF saxlanıldı. Sənədlər qovluğunu yoxlayın və ya Paylaş menyusundan istifadə edin.",
+    "pdfSaveError": "PDF saxlanılarkən xəta baş verdi. Yenidən cəhd edin.",
+    "pdfCreateError": "PDF yaradılarkən xəta baş verdi. Yenidən cəhd edin.",
+    "pdfJobName": "İlk Sözlər Kartları",
+    "shareTitle": "PDF saxlanıldı",
+    "shareText": "PDF faylı saxlanıldı. Paylaşmaq istəyirsiniz?",
+    "shareDialogTitle": "PDF-i paylaş",
+    "noContentForActivity": "Bu fəaliyyət üçün məzmun tapılmadı.",
+    "noMoreImagesForActivity": "Bu fəaliyyət üçün göstəriləcək başqa şəkil qalmadı.",
+    "noActivitySelected": "Fəaliyyət seçilməyib.",
+    "activityLoadError": "Fəaliyyət yüklənərkən xəta baş verdi.",
+    "randomActivityRestarting": "Cari təsadüfi fəaliyyət yenidən başladılır...",
+    "activityRestarting": "Fəaliyyət yenidən başladılır..."
+  },
+  "choice": {
+    "readQuestion": "Sualı səsləndir",
+    "matchPrompt": "Hansısı buna uyğundur?",
+    "label": "Yarlıq",
+    "hint": "İşarə",
+    "showLabel": "Yarlıqları göstər",
+    "hideLabel": "Yarlıqları gizlət",
+    "showHint": "İşarəni göstər",
+    "learnShapes": "Formaları öyrən",
+    "learnEmotions": "Hissləri öyrən",
+    "hideHint": "İşarəni gizlət",
+    "banImageAria": "Bu şəkli bir daha göstərmə",
+    "learnColors": "Rəngləri öyrən"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Avtomatik səsləndirməni aç",
+    "autoSpeakOff": "Avtomatik səsləndirməni bağla"
+  },
+  "feedback": {
+    "correctPrefix": "Bəli, bu",
+    "wrongPrefix": "Xeyr, bu",
+    "rightPrefix": "Düzdür, bu",
+    "sentence": {
+      "correct": "Bəli, {noun} {adjective}dir.",
+      "wrong": "Xeyr, {noun} {adjective} deyil."
+    }
+  },
+  "settings": {
+    "language": "Dil",
+    "languageSubtitle": "İnterfeys və səs dili",
+    "languageNote": "Hərf fəaliyyətləri Azərbaycan dili üçün Beta mərhələsində açılıb. Səhvlər ola bilər.",
+    "languageAutoNote": "Qeyd: Bəzi tərcümələr süni intellektlə yaradılıb və səhvlər ola bilər. Təsirlənmiş valideynlərdən üzr istəyirik — tərcümələri düzəltmək üçün rəy göndərin."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Əşyalar",
+      "subtitle": "Türk dilindən başqa dillər üçün seçilmiş əşya dəstləri",
+      "noCuratedSet": "Bu kateqoriya üçün hələ seçilmiş dəst yoxdur."
+    }
+  },
+  "menu": {
+    "hello": "Salam",
+    "appTitle": "İlk Sözüm: Təhsil Kartları",
+    "experimentalTag": "Eksperimental",
+    "random": {
+      "title": "Təsadüfi Rejim",
+      "subtitle": "Seçilmiş fəaliyyətlərdən qarışıq oyna"
+    },
+    "programMode": {
+      "title": "Proqram Rejimi",
+      "subtitle": "Ekspert planı ilə gündəlik sessiya başladın"
+    },
+    "parentTips": {
+      "title": "Valideynlər üçün Məsləhətlər",
+      "subtitle": "Tətbiqdən daha səmərəli istifadə edin"
+    },
+    "letterSound": {
+      "title": "Hərflər və Səslər",
+      "subtitle": "Hərfləri və səsləri öyrən, hecala və oxu."
+    },
+    "objects": {
+      "title": "Əşyaları Öyrənək",
+      "subtitle": "Heyvanları, meyvələri və daha çoxunu öyrən."
+    },
+    "concepts": {
+      "title": "Anlayış Fəaliyyətləri",
+      "subtitle": "Rəngləri, formaları və əks anlayışları öyrən."
+    },
+    "reasoning": {
+      "title": "Məntiq Oyunları",
+      "subtitle": "Yaddaş, sudoku və məntiq oyunları oyna."
+    },
+    "fineMotor": {
+      "title": "İncə Motorika",
+      "subtitle": "Xətt İzləmə, Rəngləmə və daha çoxu",
+      "developingNote": "Hazırlanır",
+      "backButton": "İncə Motorika Menyusuna qayıt"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "İncə Motorika Bacarıqları"
+      },
+      "fineMotor": {
+        "lineTracing": "Xətt İzləmə",
+        "shapeColoring": "Forma Rəngləmə",
+        "rhythmFollowing": "Ritm İzləmə"
+      }
+    },
+    "fiveWOneH": {
+      "title": "5W1H",
+      "subtitle": "Kim • Nə • Harada • Nə vaxt • Niyə • Necə",
+      "developingNote": "Hazırlanır",
+      "category": {
+        "who": "Kim?",
+        "what": "Nə?",
+        "where": "Harada?",
+        "when": "Nə vaxt?",
+        "why": "Niyə?",
+        "how": "Necə?",
+        "mixed": "Qarışıq"
+      }
+    }
+  },
+  "common": {
+    "previous": "Əvvəlki",
+    "next": "Növbəti"
+  },
+  "tabs": {
+    "activities": "Fəaliyyətlər",
+    "communication": "İfadə Kartları",
+    "achievements": "Hesabatlar",
+    "settings": "Parametrlər"
+  },
+  "consent": {
+    "title": "Məxfilik Razılığı",
+    "body": "Tətbiqdən istifadə etməyə davam etmək üçün Məxfilik Siyasətimizi qəbul etməlisiniz. Şəxsi məlumatları toplamırıq; tərəqqiniz və parametrləriniz cihazınızda qalır. Pulsuz versiyada fərdiləşdirilməmiş reklamlar göstərilə bilər.",
+    "accept": "Qəbul edirəm",
+    "viewPolicy": "Məxfilik Siyasətini Oxu"
+  },
+  "themes": {
+    "simple": "Sadə",
+    "balon": "Şar",
+    "gunes": "Günəş",
+    "tilki": "Tülkü",
+    "ay": "Ay",
+    "geceorman": "Gecə Meşəsi",
+    "yagmur": "Yağış",
+    "kus": "Quşlar",
+    "tilki2": "Çöl Tülküsü",
+    "kedi": "Pişik",
+    "kar": "Qar",
+    "gunbatimi": "Gün Batımı",
+    "ay2": "Aypara",
+    "zurafa": "Zürafə",
+    "geometri": "Həndəsi",
+    "balloon": "Şar",
+    "sun": "Günəş",
+    "fox": "Tülkü",
+    "moon": "Ay",
+    "nightForest": "Gecə Meşəsi",
+    "rain": "Yağış",
+    "birds": "Quşlar",
+    "prairieFox": "Çöl Tülküsü",
+    "cat": "Pişik",
+    "snow": "Qar",
+    "sunset": "Gün Batımı",
+    "crescent": "Aypara",
+    "giraffe": "Zürafə",
+    "geometric": "Həndəsi"
+  },
+  "completion": {
+    "heading": "Təbriklər!",
+    "msg": {
+      "low": "Yenidən cəhd etməyə nə deyirsən?",
+      "mid": "Çox yaxşı gedirsən!",
+      "high": "Əla iş gördün!"
+    },
+    "restart": "Yenidən Oyna",
+    "home": "Əsas Menyu"
+  }
+}

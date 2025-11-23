@@ -1,0 +1,184 @@
+{
+  "app": {
+    "name": "Autismus Lernspiele: Vorschule",
+    "description": "Interaktive Lernkarten zum Lehren von Wörtern, Konzepten und Lauten für Kinder mit Autismus.",
+    "printPreview": "Druckvorschau",
+    "savePdf": "PDF speichern",
+    "print": "Drucken",
+    "back": "Zurück",
+    "developing": "In Entwicklung",
+    "pdfSavedInfo": "PDF gespeichert. Öffne deinen Ordner Dokumente oder nutze das Teilen-Menü.",
+    "pdfSaveError": "Beim Speichern der PDF ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "pdfCreateError": "Beim Erstellen der PDF ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "pdfJobName": "Erste-Wörter-Karten",
+    "shareTitle": "PDF gespeichert",
+    "shareText": "Die PDF-Datei wurde gespeichert. Möchtest du sie teilen?",
+    "shareDialogTitle": "PDF teilen",
+    "noContentForActivity": "Für diese Aktivität wurden keine Inhalte gefunden.",
+    "noMoreImagesForActivity": "Es gibt keine weiteren Bilder für diese Aktivität.",
+    "noActivitySelected": "Keine Aktivität ausgewählt.",
+    "activityLoadError": "Beim Laden der Aktivität ist ein Fehler aufgetreten.",
+    "randomActivityRestarting": "Aktueller Zufalls-Durchgang wird neu gestartet...",
+    "activityRestarting": "Aktivität wird neu gestartet..."
+  },
+  "choice": {
+    "readQuestion": "Frage vorlesen",
+    "matchPrompt": "Welche passt hierzu?",
+    "label": "Beschriftung",
+    "hint": "Hinweis",
+    "showLabel": "Beschriftungen anzeigen",
+    "hideLabel": "Beschriftungen ausblenden",
+    "showHint": "Hinweis anzeigen",
+    "learnShapes": "Formen lernen",
+    "learnEmotions": "Gefühle lernen",
+    "hideHint": "Hinweis ausblenden",
+    "banImageAria": "Dieses Bild nicht mehr anzeigen",
+    "learnColors": "Farben lernen"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Automatisches Vorlesen einschalten",
+    "autoSpeakOff": "Automatisches Vorlesen ausschalten"
+  },
+  "feedback": {
+    "correctPrefix": "Ja, das ist",
+    "wrongPrefix": "Nein, das ist",
+    "rightPrefix": "Richtig, das ist",
+    "sentence": {
+      "correct": "Ja, das {noun} ist {adjective}.",
+      "wrong": "Nein, das {noun} ist {adjective}."
+    }
+  },
+  "settings": {
+    "language": "Sprache",
+    "languageSubtitle": "Sprache der Oberfläche und Sprachausgabe",
+    "languageNote": "Buchstaben-Aktivitäten sind für Deutsch (Beta) verfügbar. Es kann Fehler geben.",
+    "languageAutoNote": "Hinweis: Einige Übersetzungen wurden mit Hilfe von KI erstellt und können Fehler enthalten. Wir entschuldigen uns bei betroffenen Eltern – bitte senden Sie Rückmeldungen, damit wir Korrekturen vornehmen können."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Gegenstände",
+      "subtitle": "Kuratiertes Gegenstands-Set für nicht-türkische Sprachen",
+      "noCuratedSet": "Für diese Kategorie gibt es noch kein kuratiertes Set."
+    }
+  },
+  "menu": {
+    "hello": "Hallo",
+    "appTitle": "Autismus Lernspiele: Vorschule",
+    "experimentalTag": "Experimentell",
+    "random": {
+      "title": "Zufallsmodus",
+      "subtitle": "Mischung aus ausgewählten Aktivitäten spielen"
+    },
+    "programMode": {
+      "title": "Programmmodus",
+      "subtitle": "Starte eine geführte tägliche Sitzung"
+    },
+    "parentTips": {
+      "title": "Tipps für Eltern",
+      "subtitle": "App effektiver nutzen"
+    },
+    "letterSound": {
+      "title": "Buchstaben und Laute",
+      "subtitle": "Buchstaben und Laute lernen, buchstabieren und lesen."
+    },
+    "objects": {
+      "title": "Gegenstände lernen",
+      "subtitle": "Tiere, Früchte und mehr lernen."
+    },
+    "concepts": {
+      "title": "Konzepte lernen",
+      "subtitle": "Farben, Formen und Gegensatzpaare lernen."
+    },
+    "reasoning": {
+      "title": "Logik- und Denkspiele",
+      "subtitle": "Memo, Sudoku und Logikspiele spielen."
+    },
+    "fineMotor": {
+      "title": "Feinmotorik",
+      "subtitle": "Linien nachzeichnen, Malen und mehr",
+      "developingNote": "In Entwicklung",
+      "backButton": "Zurück zum Feinmotorik-Menü"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Feinmotorik"
+      },
+      "fineMotor": {
+        "lineTracing": "Linien Nachzeichnen",
+        "shapeColoring": "Formen Ausmalen",
+        "rhythmFollowing": "Rhythmus Nachahmen"
+      }
+    },
+    "fiveWOneH": {
+      "title": "W-Fragen",
+      "subtitle": "Wer • Was • Wo • Wann • Warum • Wie",
+      "developingNote": "In Entwicklung",
+      "category": {
+        "who": "Wer?",
+        "what": "Was?",
+        "where": "Wo?",
+        "when": "Wann?",
+        "why": "Warum?",
+        "how": "Wie?",
+        "mixed": "Gemischt"
+      }
+    }
+  },
+  "common": {
+    "previous": "Zurück",
+    "next": "Weiter"
+  },
+  "tabs": {
+    "activities": "Aktivitäten",
+    "communication": "Ausdruckskarten",
+    "achievements": "Berichte",
+    "settings": "Einstellungen"
+  },
+  "consent": {
+    "title": "Datenschutzeinwilligung",
+    "body": "Um die App weiterhin nutzen zu können, akzeptiere bitte unsere Datenschutzerklärung. Wir sammeln keine personenbezogenen Daten; dein Fortschritt und deine Einstellungen bleiben auf deinem Gerät. In der kostenlosen Version können nicht personalisierte Anzeigen geschaltet werden.",
+    "accept": "Ich stimme zu",
+    "viewPolicy": "Datenschutzerklärung lesen"
+  },
+  "themes": {
+    "simple": "Einfach",
+    "balon": "Ballon",
+    "gunes": "Sonne",
+    "tilki": "Fuchs",
+    "ay": "Mond",
+    "geceorman": "Nachtwald",
+    "yagmur": "Regen",
+    "kus": "Vögel",
+    "tilki2": "Prärie-Fuchs",
+    "kedi": "Katze",
+    "kar": "Schnee",
+    "gunbatimi": "Sonnenuntergang",
+    "ay2": "Halbmond",
+    "zurafa": "Giraffe",
+    "geometri": "Geometrisch",
+    "balloon": "Ballon",
+    "sun": "Sonne",
+    "fox": "Fuchs",
+    "moon": "Mond",
+    "nightForest": "Nachtwald",
+    "rain": "Regen",
+    "birds": "Vögel",
+    "prairieFox": "Prärie-Fuchs",
+    "cat": "Katze",
+    "snow": "Schnee",
+    "sunset": "Sonnenuntergang",
+    "crescent": "Halbmond",
+    "giraffe": "Giraffe",
+    "geometric": "Geometrisch"
+  },
+  "completion": {
+    "heading": "Glückwunsch!",
+    "msg": {
+      "low": "Wie wäre es mit einem weiteren Versuch?",
+      "mid": "Das machst du super!",
+      "high": "Großartige Leistung!"
+    },
+    "restart": "Nochmal spielen",
+    "home": "Hauptmenü"
+  }
+}

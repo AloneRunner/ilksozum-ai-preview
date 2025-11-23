@@ -1,0 +1,805 @@
+{
+  "app": {
+    "back": "Zurück"
+  },
+  "reasoning": {
+    "title": "Denksportspiele",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "Was passt nicht?",
+        "subtitle": "Finde das Element, das nicht zur Gruppe gehört"
+      },
+      "functionalMatching": {
+        "title": "Funktionales Zuordnen",
+        "subtitle": "Ordne Gegenstände ihren Funktionen zu"
+      },
+      "causeEffect": {
+        "title": "Ursache - Wirkung",
+        "subtitle": "Verbinde Ereignisse mit ihren Folgen"
+      },
+      "sequencingStories": {
+        "title": "Geschichten Reihenfolge",
+        "subtitle": "Setze die Geschichte in die richtige Reihenfolge"
+      },
+      "patternCompletion": {
+        "title": "Muster vervollständigen",
+        "subtitle": "Errate die nächste Form"
+      },
+      "sudoku": {
+        "title": "Visuelles Sudoku",
+        "subtitle": "Vervollständige das fehlende Teil"
+      },
+      "memoryCards": {
+        "title": "Memory-Karten",
+        "subtitle": "Finde die passenden Karten",
+        "instruction": "Merke dir die Positionen der Karten und finde die Paare.",
+        "remainingLabel": "Verbleibende Paare",
+        "memorizeTitle": "Schau gut hin!",
+        "playTitle": "Finde das Paar"
+      },
+      "dragAndDropCounting": {
+        "title": "Objekte ziehen und zählen",
+        "subtitle": "Verschiebe die geforderte Anzahl von Gegenständen"
+      },
+      "dragAndDropPositioning": {
+        "title": "Platziere das Objekt",
+        "subtitle": "Setze das Objekt an die richtige Stelle",
+        "boxLabel": "KISTE"
+      },
+      "hangman": {
+        "title": "Galgenmännchen",
+        "subtitle": "Errate das Wort"
+      }
+    },
+    "causeEffect": {
+      "rounds": {
+        "1": {
+          "question": "Was machen wir, wenn es regnet?"
+        },
+        "2": {
+          "question": "Warum schmilzt Eiscreme?"
+        },
+        "3": {
+          "question": "Was passiert, wenn wir einen Samen pflanzen?"
+        },
+        "4": {
+          "question": "Wie reinigen wir unsere Hände?"
+        },
+        "5": {
+          "question": "Was passiert, wenn du das fallen lässt?"
+        },
+        "6": {
+          "question": "Wie brennt Feuer?"
+        },
+        "7": {
+          "question": "Was passiert, wenn du mit einem Hammer gegen eine Vase schlägst?"
+        },
+        "8": {
+          "question": "Was ziehen wir an, wenn es schneit?"
+        },
+        "9": {
+          "question": "Was macht ein Baby, wenn es hungrig ist?"
+        },
+        "10": {
+          "question": "Wie wird ein zerknittertes Hemd glatt?"
+        },
+        "11": {
+          "question": "Was machen wir, wenn es Nacht wird?"
+        },
+        "12": {
+          "question": "Wie wächst eine Blume?"
+        },
+        "13": {
+          "question": "Was passiert, wenn man ein Buch liest?"
+        },
+        "14": {
+          "question": "Was passiert, wenn man einen Ballon aufpustet?"
+        },
+        "15": {
+          "question": "Was passiert, wenn Teig im Ofen gebacken wird?"
+        }
+      }
+    }
+  },
+  "fiveWOneH": {
+    "instructions": "Tippe auf ein Objekt, um eine Kategorie auszuwählen",
+    "category": {
+      "who": "Wer?",
+      "what": "Was?",
+      "where": "Wo?",
+      "when": "Wann?",
+      "why": "Warum?",
+      "how": "Wie?",
+      "mixed": "Gemischt"
+    },
+    "q_who_to_when_sick": {
+      "question": "Zu wem gehen wir, wenn wir krank sind?",
+      "correct": "Ja! Wenn wir krank sind, gehen wir zum Arzt.",
+      "wrong": "Nein, wenn wir krank sind, gehen wir zum Arzt."
+    },
+    "q_who_to_when_fire": {
+      "question": "Wen rufen wir an, wenn es brennt?",
+      "correct": "Richtig! Wir rufen die Feuerwehr an, wenn es brennt.",
+      "wrong": "Nein, wir sollten die Feuerwehr rufen, wenn ein Feuer ausbricht."
+    },
+    "q_who_teaches_at_school": {
+      "question": "Wer unterrichtet uns in der Schule?",
+      "correct": "Richtig! Der Lehrer unterrichtet den Stoff.",
+      "wrong": "Nein, der Lehrer unterrichtet in der Schule."
+    },
+    "q_who_brings_letter": {
+      "question": "Wer bringt Briefe?",
+      "correct": "Richtig! Der Postbote bringt Briefe.",
+      "wrong": "Nein, der Postbote bringt die Briefe."
+    },
+    "q_who_flies_plane": {
+      "question": "Wer fliegt das Flugzeug?",
+      "correct": "Ja! Der Pilot fliegt das Flugzeug.",
+      "wrong": "Nein, der Pilot fliegt das Flugzeug."
+    },
+    "q_who_cuts_hair": {
+      "question": "Wen besuchen wir, um uns die Haare schneiden zu lassen?",
+      "correct": "Richtig! Friseur oder Barbier schneiden die Haare.",
+      "wrong": "Nein, der Friseur schneidet Haare."
+    },
+    "q_who_cooks_food": {
+      "question": "Wer kocht das Essen?",
+      "correct": "Ja! Der Koch kocht das Essen.",
+      "wrong": "Nein, der Koch bereitet das Essen zu."
+    },
+    "q_who_provides_milk": {
+      "question": "Welches Tier gibt Milch?",
+      "correct": "Ja! Kühe geben Milch.",
+      "wrong": "Nein, Milch kommt meist von Kühen."
+    },
+    "q_who_makes_honey": {
+      "question": "Welches Tier macht Honig?",
+      "correct": "Ja! Bienen machen Honig.",
+      "wrong": "Nein, Honig wird von Bienen hergestellt."
+    },
+    "q_who_reads_bedtime_stories": {
+      "question": "Wer liest uns abends Gutenachtgeschichten vor?",
+      "correct": "Ja! Unsere Mutter oder unser Vater liest vor.",
+      "wrong": "Nein, normalerweise liest Mama oder Papa vor."
+    },
+    "q_who_do_we_play_with": {
+      "question": "Mit wem spielen wir?",
+      "correct": "Ja! Wir spielen mit unseren Freunden.",
+      "wrong": "Nein, normalerweise spielen wir mit Freunden."
+    },
+    "q_who_is_sad_about_broken_toy": {
+      "question": "Wer ist traurig, weil sein Spielzeug kaputt ist?",
+      "correct": "Ja! Das Kind ist traurig, weil sein Spielzeug kaputt ist.",
+      "wrong": "Nein, das Kind mit dem kaputten Spielzeug ist traurig."
+    },
+    "q_who_is_happy_to_see_food": {
+      "question": "Wer freut sich, sein Essen zu sehen?",
+      "correct": "Ja! Ein hungriges Baby freut sich, das Essen zu sehen.",
+      "wrong": "Nein, ein hungriges Baby freut sich."
+    },
+    "q_who_is_playing_with_ball": {
+      "question": "Wer spielt mit dem Ball?",
+      "correct": "Ja! Das Kind spielt mit dem Ball.",
+      "wrong": "Nein, das Kind spielt mit dem Ball."
+    },
+    "q_who_is_driving_car": {
+      "question": "Wer fährt das Auto?",
+      "correct": "Ja! Papa fährt das Auto.",
+      "wrong": "Nein, die Person, die fährt, heißt Fahrer."
+    },
+    "q_who_plows_field_and_grows_vegetables": {
+      "question": "Wer pflügt das Feld und baut Gemüse und Obst an?",
+      "correct": "Ja! Der Bauer pflügt das Feld und baut die Ernten an.",
+      "wrong": "Nein, das macht der Bauer."
+    },
+    "q_who_goes_to_space_in_rocket": {
+      "question": "Wer fliegt mit einer Rakete ins All?",
+      "correct": "Ja! Ein Astronaut geht ins All.",
+      "wrong": "Nein, Astronauten fliegen ins All."
+    },
+    "q_who_wears_crown_and_lives_in_palace": {
+      "question": "Wer trägt in Märchen eine Krone und lebt im Palast?",
+      "correct": "Ja! Ein König lebt im Palast und trägt eine Krone.",
+      "wrong": "Nein, diese Person ist ein König."
+    },
+    "q_who_gives_first_aid": {
+      "question": "Wer leistet Erste Hilfe, wenn jemand verletzt ist?",
+      "correct": "Ja! Eine Krankenschwester oder ein Arzt leistet Erste Hilfe.",
+      "wrong": "Nein, medizinisches Personal leistet Erste Hilfe."
+    },
+    "q_who_studies_and_learns_at_school": {
+      "question": "Wer lernt und studiert in der Schule?",
+      "correct": "Ja! Ein Schüler lernt neue Dinge in der Schule.",
+      "wrong": "Nein, die Person, die in der Schule lernt, ist ein Schüler."
+    },
+    "q_what_brush_teeth_with": {
+      "question": "Womit putzen wir unsere Zähne?",
+      "correct": "Ja! Mit Zahnpasta und einer Zahnbürste.",
+      "wrong": "Nein, wir benutzen Zahnpasta, um die Zähne zu putzen."
+    },
+    "q_what_use_for_soup": {
+      "question": "Womit essen wir Suppe?",
+      "correct": "Richtig! Mit einem Löffel.",
+      "wrong": "Nein, wir benutzen einen Löffel für Suppe."
+    },
+    "q_what_erase_with": {
+      "question": "Womit radieren wir Fehler?",
+      "correct": "Ja! Mit einem Radiergummi.",
+      "wrong": "Nein, um zu radieren, benutzen wir einen Radiergummi."
+    },
+    "q_what_dry_after_bath": {
+      "question": "Womit trocknen wir uns nach dem Bad ab?",
+      "correct": "Richtig! Mit einem Handtuch.",
+      "wrong": "Nein, wir trocknen uns mit einem Handtuch ab."
+    },
+    "q_what_chickens_give_us_for_breakfast": {
+      "question": "Was geben uns Hühner, das wir zum Frühstück essen?",
+      "correct": "Ja! Eier.",
+      "wrong": "Nein, Hühner geben Eier."
+    },
+    "q_what_wash_hands_with": {
+      "question": "Womit waschen wir unsere Hände?",
+      "correct": "Ja! Mit Seife und Wasser.",
+      "wrong": "Nein, wir waschen unsere Hände mit Seife."
+    },
+    "q_what_use_to_paint": {
+      "question": "Womit malen wir Bilder?",
+      "correct": "Ja! Mit Farbe und einem Pinsel.",
+      "wrong": "Nein, wir verwenden Farbe, um zu malen."
+    },
+    "q_what_use_to_tie_hair": {
+      "question": "Womit binden wir unsere Haare zusammen?",
+      "correct": "Ja! Mit einer Haarspange oder einem Haargummi.",
+      "wrong": "Nein, wir binden die Haare mit einem Haargummi."
+    },
+    "q_what_put_under_head_when_sleeping": {
+      "question": "Was legen wir unter den Kopf beim Schlafen?",
+      "correct": "Ja! Ein Kopfkissen.",
+      "wrong": "Nein, wir benutzen ein Kissen beim Schlafen."
+    },
+    "q_what_wear_on_feet_when_going_out": {
+      "question": "Was ziehen wir an die Füße, wenn wir ausgehen?",
+      "correct": "Ja! Schuhe.",
+      "wrong": "Nein, beim Ausgehen tragen wir Schuhe."
+    },
+    "q_what_people_who_cant_see_far_wear": {
+      "question": "Was tragen Menschen, die nicht gut in die Ferne sehen?",
+      "correct": "Ja! Eine Brille.",
+      "wrong": "Nein, sie tragen Brillen, um besser zu sehen."
+    },
+    "q_what_put_on_birthday_cake_and_blow": {
+      "question": "Was setzen wir auf die Geburtstagstorte und pusten es aus?",
+      "correct": "Ja! Kerzen.",
+      "wrong": "Nein, wir setzen Kerzen auf die Torte."
+    },
+    "q_what_squeeze_on_salad_for_sour_taste": {
+      "question": "Was drücken wir auf den Salat, damit er sauer schmeckt?",
+      "correct": "Ja! Zitrone.",
+      "wrong": "Nein, wir drücken Zitrone auf den Salat."
+    },
+    "q_what_use_to_hammer_nail_on_wall": {
+      "question": "Womit schlagen wir einen Nagel in die Wand?",
+      "correct": "Ja! Mit einem Hammer.",
+      "wrong": "Nein, wir benutzen einen Hammer für Nägel."
+    },
+    "q_what_burn_to_get_warm": {
+      "question": "Was verbrennen wir, um warm zu werden?",
+      "correct": "Ja! Holz.",
+      "wrong": "Nein, wir verbrennen Holz, um uns zu wärmen."
+    },
+    "q_what_put_stuff_in_when_going_to_school": {
+      "question": "Worin packen wir unsere Sachen, wenn wir zur Schule gehen?",
+      "correct": "Ja! In eine Schultasche.",
+      "wrong": "Nein, wir packen Sachen in eine Tasche."
+    },
+    "q_what_is_crispy_snack_made_of_potatoes": {
+      "question": "Wie heißt der knusprige Snack aus Kartoffeln?",
+      "correct": "Ja! Kartoffelchips.",
+      "wrong": "Nein, das sind Kartoffelchips."
+    },
+    "q_what_drink_water_with": {
+      "question": "Womit trinken wir Wasser?",
+      "correct": "Ja! Mit einem Glas.",
+      "wrong": "Nein, wir benutzen ein Glas, um Wasser zu trinken."
+    },
+    "q_what_stick_on_letter_to_mail": {
+      "question": "Was kleben wir auf einen Brief, um ihn zu verschicken?",
+      "correct": "Ja! Eine Briefmarke.",
+      "wrong": "Nein, wir kleben eine Briefmarke auf den Brief."
+    },
+    "q_what_babies_drink_milk_with": {
+      "question": "Womit trinken Babys Milch?",
+      "correct": "Ja! Mit einer Flasche.",
+      "wrong": "Nein, Babys benutzen eine Flasche."
+    },
+    "q_what_use_to_fix_messy_hair": {
+      "question": "Womit richten wir zerzauste Haare?",
+      "correct": "Ja! Mit einem Kamm.",
+      "wrong": "Nein, wir kämmen die Haare mit einem Kamm."
+    },
+    "q_what_spread_on_bread_for_breakfast": {
+      "question": "Was streichen wir auf Brot zum Frühstück?",
+      "correct": "Ja! Butter oder Marmelade.",
+      "wrong": "Nein, wir können Butter aufs Brot streichen."
+    },
+    "q_where_doctors_work": {
+      "question": "Wo arbeiten Ärzte?",
+      "correct": "Ja! Im Krankenhaus.",
+      "wrong": "Nein, Ärzte arbeiten im Krankenhaus."
+    },
+    "q_where_go_to_swing": {
+      "question": "Wohin gehen wir, um zu schaukeln?",
+      "correct": "Ja! Zum Spielplatz/Park.",
+      "wrong": "Nein, wir gehen zum Park, um zu schaukeln."
+    },
+    "q_where_sleep_at_night": {
+      "question": "Wo schlafen wir nachts?",
+      "correct": "Ja! In unserem Bett.",
+      "wrong": "Nein, wir schlafen im Bett."
+    },
+    "q_where_fish_live": {
+      "question": "Wo leben Fische?",
+      "correct": "Ja! Im Wasser (Meer, See, Aquarium).",
+      "wrong": "Nein, Fische leben im Wasser."
+    },
+    "q_where_teachers_teach": {
+      "question": "Wo unterrichten Lehrer?",
+      "correct": "Ja! In der Schule.",
+      "wrong": "Nein, Lehrer arbeiten in der Schule."
+    },
+    "q_where_planes_fly": {
+      "question": "Wo fliegen Flugzeuge?",
+      "correct": "Ja! Am Himmel.",
+      "wrong": "Nein, Flugzeuge fliegen am Himmel."
+    },
+    "q_where_ships_sail": {
+      "question": "Wo fahren Schiffe?",
+      "correct": "Ja! Auf dem Meer.",
+      "wrong": "Nein, Schiffe fahren auf dem Meer."
+    },
+    "q_where_cars_go": {
+      "question": "Wohin fahren Autos?",
+      "correct": "Ja! Auf der Straße.",
+      "wrong": "Nein, Autos werden auf der Straße benutzt."
+    },
+    "q_where_eat_out_with_family": {
+      "question": "Wo essen wir mit der Familie außer Haus?",
+      "correct": "Ja! Im Restaurant.",
+      "wrong": "Nein, zum Essen außer Haus gehen wir ins Restaurant."
+    },
+    "q_where_buy_food_for_home": {
+      "question": "Wo kaufen wir Lebensmittel für zu Hause?",
+      "correct": "Ja! Im Supermarkt oder auf dem Markt.",
+      "wrong": "Nein, wir kaufen Lebensmittel im Supermarkt."
+    },
+    "q_where_is_place_with_lots_of_books": {
+      "question": "Wo gibt es viele Bücher?",
+      "correct": "Ja! In der Bibliothek.",
+      "wrong": "Nein, das ist die Bibliothek."
+    },
+    "q_where_camels_usually_live": {
+      "question": "Wo leben Kamele normalerweise?",
+      "correct": "Ja! In der Wüste.",
+      "wrong": "Nein, Kamele leben in der Wüste."
+    },
+    "q_where_bears_usually_live": {
+      "question": "Wo leben Bären normalerweise?",
+      "correct": "Ja! Im Wald.",
+      "wrong": "Nein, Bären leben im Wald."
+    },
+    "q_where_put_clean_clothes": {
+      "question": "Wohin legen wir unsere sauberen Kleider?",
+      "correct": "Ja! In den Schrank.",
+      "wrong": "Nein, saubere Kleidung kommt in den Schrank."
+    },
+    "q_where_go_to_sunbathe_and_swim_in_summer": {
+      "question": "Wohin gehen wir im Sommer, um zu sonnenbaden und zu schwimmen?",
+      "correct": "Ja! Zum Strand oder ins Schwimmbad.",
+      "wrong": "Nein, im Sommer gehen wir an den Strand."
+    },
+    "q_where_birds_lay_eggs": {
+      "question": "Wohin legen Vögel ihre Eier?",
+      "correct": "Ja! In ihre Nester.",
+      "wrong": "Nein, Vögel legen Eier in ihre Nester."
+    },
+    "q_where_cook_cooks": {
+      "question": "Wo kocht der Koch die Speisen?",
+      "correct": "Ja! In der Küche.",
+      "wrong": "Nein, Köche arbeiten in der Küche."
+    },
+    "q_where_set_up_tent_for_camping": {
+      "question": "Wo bauen wir unser Zelt zum Campen auf?",
+      "correct": "Ja! Im Wald oder auf einem Campingplatz.",
+      "wrong": "Nein, wir können im Wald campen."
+    },
+    "q_when_use_umbrella": {
+      "question": "Wann benutzen wir einen Regenschirm?",
+      "correct": "Ja! Wenn es regnet.",
+      "wrong": "Nein, wir benutzen einen Regenschirm bei Regen."
+    },
+    "q_when_make_snowman": {
+      "question": "Wann bauen wir einen Schneemann?",
+      "correct": "Richtig! Wenn es schneit.",
+      "wrong": "Nein, zum Schneemannbauen braucht man Schnee."
+    },
+    "q_when_see_owls": {
+      "question": "Wann sieht man Eulen meistens?",
+      "correct": "Richtig! In der Nacht.",
+      "wrong": "Nein, Eulen sind nachts aktiv."
+    },
+    "q_when_see_stars_in_sky": {
+      "question": "Wann sieht man Sterne am Himmel?",
+      "correct": "Ja! In der Nacht.",
+      "wrong": "Nein, Sterne sind nachts sichtbar."
+    },
+    "q_when_roosters_crow": {
+      "question": "Wann krähen Hähne normalerweise?",
+      "correct": "Ja! Am Morgen.",
+      "wrong": "Nein, Hähne krähen am Morgen."
+    },
+    "q_when_wear_beanie_when_cold": {
+      "question": "Wann tragen wir eine Mütze?",
+      "correct": "Richtig! Wenn es kalt ist oder im Winter.",
+      "wrong": "Nein, wir tragen Mützen bei Kälte."
+    },
+    "q_when_usually_go_to_beach": {
+      "question": "Wann gehen wir normalerweise an den Strand?",
+      "correct": "Ja! Im Sommer oder wenn das Wetter sonnig ist.",
+      "wrong": "Nein, man geht meistens im Sommer an den Strand."
+    },
+    "q_when_blow_out_candles_on_cake": {
+      "question": "Wann pusten wir die Kerzen auf dem Kuchen aus?",
+      "correct": "Ja! Bei unserem Geburtstag.",
+      "wrong": "Nein, die Kerzen pusten wir am Geburtstag aus."
+    },
+    "q_when_eat": {
+      "question": "Wann essen wir?",
+      "correct": "Ja! Wenn wir Hunger haben.",
+      "wrong": "Nein, wir essen, wenn wir hungrig sind."
+    },
+    "q_when_sleep": {
+      "question": "Wann schlafen wir?",
+      "correct": "Ja! Wenn wir müde oder schläfrig sind.",
+      "wrong": "Nein, normalerweise schlafen wir nachts."
+    },
+    "q_when_bears_hibernate": {
+      "question": "Wann halten Bären Winterschlaf?",
+      "correct": "Richtig! Im Winter.",
+      "wrong": "Nein, Bären schlafen im Winter."
+    },
+    "q_when_usually_go_to_bed": {
+      "question": "Wann gehen wir normalerweise zu Bett?",
+      "correct": "Ja! In der Nacht.",
+      "wrong": "Nein, man geht nachts ins Bett."
+    },
+    "q_when_see_sun_in_sky": {
+      "question": "Wann sieht man die Sonne am Himmel?",
+      "correct": "Ja! Am Tag.",
+      "wrong": "Nein, die Sonne sieht man tagsüber."
+    },
+    "q_when_turn_on_light_in_room": {
+      "question": "Wann schalten wir das Licht im Zimmer an?",
+      "correct": "Ja! Wenn es dunkel wird.",
+      "wrong": "Nein, wir schalten das Licht an, wenn es dunkel ist."
+    },
+    "q_when_wear_gloves_when_hands_cold": {
+      "question": "Wann tragen wir Handschuhe, wenn uns die Hände kalt sind?",
+      "correct": "Ja! Im Winter oder bei kaltem Wetter.",
+      "wrong": "Nein, bei Kälte tragen wir Handschuhe."
+    },
+    "q_when_usually_wear_shorts": {
+      "question": "Wann tragen wir normalerweise Shorts?",
+      "correct": "Ja! Im Sommer oder bei warmem Wetter.",
+      "wrong": "Nein, Shorts trägt man bei warmem Wetter."
+    },
+    "q_when_wash_hands": {
+      "question": "Wann waschen wir unsere Hände?",
+      "correct": "Ja! Wenn sie schmutzig sind oder vor dem Essen.",
+      "wrong": "Nein, wenn unsere Hände schmutzig sind, waschen wir sie."
+    },
+    "q_why_ice_cream_melted": {
+      "question": "Warum ist das Eis geschmolzen?",
+      "correct": "Ja! Weil es in der Wärme war.",
+      "wrong": "Nein, Wärme lässt das Eis schmelzen."
+    },
+    "q_why_hair_is_wet": {
+      "question": "Warum ist dieses Haar nass?",
+      "correct": "Ja! Weil es geduscht wurde oder nass wurde.",
+      "wrong": "Nein, das Haar ist nass, weil es mit Wasser in Berührung kam."
+    },
+    "q_why_child_is_cold": {
+      "question": "Warum friert das Kind?",
+      "correct": "Ja! Weil das Wetter kalt ist.",
+      "wrong": "Nein, kaltes Wetter macht uns kalt."
+    },
+    "q_why_child_is_crying": {
+      "question": "Warum weint dieses Kind?",
+      "correct": "Ja! Es weint vielleicht, weil es wehtut oder traurig ist.",
+      "wrong": "Nein, es könnte traurig oder verletzt sein."
+    },
+    "q_why_child_holds_umbrella": {
+      "question": "Warum hält das Kind einen Regenschirm?",
+      "correct": "Ja! Um sich vor dem Regen zu schützen.",
+      "wrong": "Nein, es hält einen Regenschirm, weil es regnet."
+    },
+    "q_why_wrinkled_clothes_became_smooth": {
+      "question": "Wie wurden die zerknitterten Kleidungsstücke glatt?",
+      "correct": "Ja! Sie wurden gebügelt.",
+      "wrong": "Nein, Bügeln glättet Falten."
+    },
+    "q_why_hands_get_dirty": {
+      "question": "Warum werden unsere Hände schmutzig?",
+      "correct": "Ja! Wenn wir etwas Schmutziges anfassen.",
+      "wrong": "Nein, beim Spielen werden unsere Hände schmutzig."
+    },
+    "q_why_child_is_tired": {
+      "question": "Warum ist dieses Kind müde?",
+      "correct": "Ja! Weil es viel gespielt hat.",
+      "wrong": "Nein, anstrengende Aktivität kann müde machen."
+    },
+    "q_why_child_is_lying_down": {
+      "question": "Warum liegt dieses Kind?",
+      "correct": "Ja! Es ruht sich aus, weil es krank oder müde sein könnte.",
+      "wrong": "Nein, es liegt vielleicht zur Erholung."
+    },
+    "q_why_vase_is_broken": {
+      "question": "Warum ist die Vase kaputt?",
+      "correct": "Ja! Sie ist vielleicht auf den Boden gefallen.",
+      "wrong": "Nein, sie wurde durch einen starken Schlag zerstört."
+    },
+    "q_why_room_is_bright": {
+      "question": "Warum ist das Zimmer hell?",
+      "correct": "Ja! Weil das Licht an ist.",
+      "wrong": "Nein, die Lampe erhellt das Zimmer."
+    },
+    "q_why_floor_is_wet": {
+      "question": "Warum ist der Boden nass?",
+      "correct": "Ja! Weil Wasser verschüttet wurde.",
+      "wrong": "Nein, der Boden ist nass, weil Wasser verschüttet wurde."
+    },
+    "q_why_room_is_dark": {
+      "question": "Warum ist das Zimmer dunkel?",
+      "correct": "Ja! Weil das Licht aus ist oder es Nacht ist.",
+      "wrong": "Nein, es ist dunkel, weil kein Licht brennt."
+    },
+    "q_why_child_is_happy": {
+      "question": "Warum ist das Kind glücklich?",
+      "correct": "Ja! Weil es ein Geschenk bekam oder etwas getan hat, das ihm gefällt.",
+      "wrong": "Nein, es ist glücklich, weil es etwas hat, das es möchte."
+    },
+    "q_why_dirty_dishes_are_clean": {
+      "question": "Wie wurden die schmutzigen Teller sauber?",
+      "correct": "Ja! Sie wurden gespült.",
+      "wrong": "Nein, Geschirr wird durch Spülen sauber."
+    },
+    "q_why_some_people_wear_glasses": {
+      "question": "Warum tragen manche Menschen eine Brille?",
+      "correct": "Ja! Um besser zu sehen.",
+      "wrong": "Nein, weil ihr Sehvermögen nicht so gut ist."
+    },
+    "q_how_go_to_school": {
+      "question": "Wie kommen wir zur Schule?",
+      "correct": "Ja! Mit dem Bus, Auto oder zu Fuß.",
+      "wrong": "Nein, normalerweise mit dem Schulbus."
+    },
+    "q_how_open_door": {
+      "question": "Wie öffnen wir die Tür?",
+      "correct": "Ja! Mit einem Schlüssel oder dem Türklinke.",
+      "wrong": "Nein, wir benutzen einen Schlüssel."
+    },
+    "q_how_baby_feels": {
+      "question": "Wie fühlt sich dieses Baby?",
+      "correct": "Richtig! Das Baby wirkt traurig.",
+      "wrong": "Nein, das Baby sieht traurig aus."
+    },
+    "q_how_reach_high_place": {
+      "question": "Wie erreicht man einen hohen Ort?",
+      "correct": "Ja! Mit einer Leiter oder einem Stuhl.",
+      "wrong": "Nein, man benutzt eine Leiter."
+    },
+    "q_how_travel_at_sea": {
+      "question": "Wie reisen wir auf dem Meer?",
+      "correct": "Richtig! Mit einem Schiff oder einer Fähre.",
+      "wrong": "Nein, wir fahren mit dem Schiff."
+    },
+    "q_how_clean_room": {
+      "question": "Wie reinigen wir das Zimmer?",
+      "correct": "Ja! Mit einem Staubsauger oder einem Tuch.",
+      "wrong": "Nein, mit Reinigungsmaterialien."
+    },
+    "q_how_dry_hands_after_washing": {
+      "question": "Wie trocknen wir unsere Hände nach dem Waschen?",
+      "correct": "Ja! Mit einem Handtuch.",
+      "wrong": "Nein, wir trocknen sie mit einem Handtuch."
+    },
+    "q_how_child_feels": {
+      "question": "Wie fühlt sich dieses Kind?",
+      "correct": "Richtig! Das Kind wirkt glücklich.",
+      "wrong": "Nein, das Kind ist glücklich."
+    },
+    "q_how_eat_pasta": {
+      "question": "Wie essen wir Pasta?",
+      "correct": "Ja! Mit einer Gabel.",
+      "wrong": "Nein, wir essen Pasta mit einer Gabel."
+    },
+    "q_how_comb_hair": {
+      "question": "Wie kämmen wir unsere Haare?",
+      "correct": "Ja! Mit einem Kamm.",
+      "wrong": "Nein, dafür benutzen wir einen Kamm."
+    },
+    "q_how_cut_paper": {
+      "question": "Wie schneiden wir Papier?",
+      "correct": "Ja! Mit einer Schere.",
+      "wrong": "Nein, mit einer Schere."
+    },
+    "q_how_measure_height": {
+      "question": "Wie messen wir unsere Größe?",
+      "correct": "Ja! Mit einem Maßband oder Lineal.",
+      "wrong": "Nein, mit einem Maßband."
+    },
+    "q_how_talk_to_someone_far_away": {
+      "question": "Wie sprechen wir mit jemandem weit weg?",
+      "correct": "Ja! Mit dem Telefon.",
+      "wrong": "Nein, wir telefonieren."
+    },
+    "q_how_light_a_dark_room": {
+      "question": "Wie erhellen wir einen dunklen Raum?",
+      "correct": "Ja! Indem wir das Licht einschalten.",
+      "wrong": "Nein, wir schalten die Lampe ein."
+    },
+    "q_how_cook_food": {
+      "question": "Wie kochen wir Essen?",
+      "correct": "Ja! Auf dem Herd oder im Ofen.",
+      "wrong": "Nein, im Ofen oder auf dem Herd."
+    },
+    "q_how_rabbit_moves": {
+      "question": "Wie bewegt sich ein Hase?",
+      "correct": "Ja! Es hoppelt.",
+      "wrong": "Nein, Hasen hüpfen."
+    }
+  },
+  "fineMotor": {
+    "activities": {
+      "lineTracing": {
+        "title": "Linien nachzeichnen",
+        "subtitle": "Folge dem Pfad mit deinem Finger"
+      },
+      "coloring": {
+        "title": "Formen ausmalen",
+        "subtitle": "Tippe, um Formen auszumalen"
+      },
+      "puzzle": {
+        "title": "Einfaches Puzzle",
+        "subtitle": "Ziehe Teile, um das Bild zu vervollständigen"
+      },
+      "rhythm": {
+        "title": "Rhythmus folgen",
+        "subtitle": "Beobachte und wiederhole den Rhythmus"
+      }
+    }
+  },
+  "experimental": {
+    "menuTitle": "Experimentelle Konzept-Aktivitäten",
+    "relativeComparison": {
+      "title": "Relative Vergleich",
+      "menuSubtitle": "Wähle eine Vergleichsaktivität.",
+      "instruction": "Vergleiche die beiden aufgedeckten Karten und beantworte die Frage.",
+      "remainingLabel": "Verbleibende Vergleiche",
+      "images": {
+        "950": "Kleinste",
+        "951": "Beispiel 951",
+        "952": "Beispiel 952",
+        "953": "Größte",
+        "954": "Breiteste",
+        "955": "Beispiel 955",
+        "956": "Beispiel 956",
+        "957": "Schmalste",
+        "958": "Dünnste",
+        "959": "Beispiel 959",
+        "960": "Beispiel 960",
+        "961": "Dickste",
+        "962": "Am wenigsten",
+        "963": "Beispiel 963",
+        "964": "Beispiel 964",
+        "965": "Am meisten",
+        "966": "Kürzeste",
+        "967": "Beispiel 967",
+        "968": "Beispiel 968",
+        "969": "Längste",
+        "970": "Nächste",
+        "971": "Beispiel 971",
+        "972": "Beispiel 972",
+        "973": "Am weitesten",
+        "974": "Niedrigste",
+        "975": "Beispiel 975",
+        "976": "Beispiel 976",
+        "977": "Höchste"
+      }
+    }
+  },
+  "lineTracing": {
+    "instruction": "Ziehe die Linie mit deinem Finger nach. Versuche auf der Linie zu bleiben!"
+  },
+  "rhythmFollowing": {
+    "instruction": "Sieh dir zuerst den Rhythmus an, tippe dann in derselben Weise, um ihn zu wiederholen.",
+    "fail": "Versuche es noch einmal!",
+    "watch": "Jetzt beobachten…",
+    "go": "Du bist dran!"
+  },
+  "simplePuzzle": {
+    "comingSoon": "Diese Aktivität kommt bald."
+  },
+  "games": {
+    "hangman": {
+      "pickLetter": "Wähle einen Buchstaben",
+      "remainingLives": "Verbleibende Leben",
+      "category": "Kategorie",
+      "newGame": "Neues Spiel",
+      "youWinTitle": "Glückwunsch!",
+      "youWinDesc": "Du hast das Wort gefunden!",
+      "youLoseTitle": "Du hast verloren",
+      "wordLabel": "Wort",
+      "speak": {
+        "win": "Glückwunsch! Du hast das Wort gefunden!",
+        "wordWas": "Das Wort war:"
+      }
+    },
+    "objectCollector": {
+      "title": "Objektsammler",
+      "subtitle": "Sammle die richtigen Gegenstände in den Korb",
+      "instructions": "Benutze die Pfeiltasten oder deinen Finger, um den Korb zu bewegen",
+      "youWin": "Glückwunsch!",
+      "gameOver": "Spiel Vorbei",
+      "finalScore": "Punktestand",
+      "collectFruits": "Sammle nur Früchte!",
+      "collectAnimals": "Sammle nur Tiere!",
+      "collectVehicles": "Sammle nur Fahrzeuge!",
+      "collectRed": "Sammle nur rote Gegenstände!",
+      "collectFood": "Sammle nur Lebensmittel!",
+      "collectSchoolItems": "Sammle nur Schulsachen!",
+      "collectToys": "Sammle nur Spielzeuge!",
+      "collectLargeAnimals": "Sammle nur große Tiere!"
+    },
+    "emotionPuppet": {
+      "title": "Gefühls-Puppe",
+      "subtitle": "Erstelle Gefühle durch Kombinieren von Gesichtsteilen",
+      "instruction": "Mache ein {emotion} Gesicht!",
+      "facePreview": "Gesicht Vorschau",
+      "targetEmotion": "Zielgefühl",
+      "selectEyebrows": "Augenbrauen wählen",
+      "selectEyes": "Augen wählen",
+      "selectMouth": "Mund wählen",
+      "checkButton": "Prüfen",
+      "emotions": {
+        "happy": "Glücklich",
+        "sad": "Traurig",
+        "angry": "Wütend",
+        "surprised": "Überrascht"
+      },
+      "feedback": {
+        "correct": "Toll! Du hast ein {emotion} Gesicht gemacht!",
+        "incorrect": "Wollen wir es noch einmal versuchen?"
+      },
+      "parts": {
+        "eyes": {
+          "happy": "Fröhliche Augen",
+          "sad": "Traurige Augen",
+          "angry": "Wütende Augen",
+          "surprised": "Überraschte Augen"
+        },
+        "mouth": {
+          "happy": "Lächelnder Mund",
+          "sad": "Trauriger Mund",
+          "angry": "Wütender Mund",
+          "surprised": "Überraschter Mund"
+        },
+        "eyebrows": {
+          "happy": "Normale Augenbrauen",
+          "sad": "Traurige Augenbrauen",
+          "angry": "Stirnrunzelnde Augenbrauen",
+          "surprised": "Gehobene Augenbrauen"
+        }
+      }
+    }
+  }
+}

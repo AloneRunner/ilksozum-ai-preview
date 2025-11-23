@@ -1,0 +1,807 @@
+{
+  "app": {
+    "printPreview": "Afdrukvoorbeeld",
+    "savePdf": "PDF opslaan",
+    "print": "Afdrukken",
+    "back": "Terug",
+    "developing": "In ontwikkeling",
+    "pdfSavedInfo": "PDF opgeslagen. Kijk in je map Documenten of gebruik het deelmenu.",
+    "pdfSaveError": "Er is een fout opgetreden bij het opslaan van de PDF. Probeer het opnieuw.",
+    "pdfCreateError": "Er is een fout opgetreden bij het maken van de PDF. Probeer het opnieuw.",
+    "pdfJobName": "Mijn Eerste Woorden-kaarten",
+    "shareTitle": "PDF opgeslagen",
+    "shareText": "Het PDF-bestand is opgeslagen. Wil je het delen?",
+    "shareDialogTitle": "PDF delen"
+  },
+  "choice": {
+    "readQuestion": "Vraag voorlezen",
+    "matchPrompt": "Welke past hierbij?",
+    "label": "Label",
+    "hint": "Tip",
+    "showLabel": "Labels tonen",
+    "hideLabel": "Labels verbergen",
+    "showHint": "Tip tonen",
+    "hideHint": "Tip verbergen",
+    "banImageAria": "Deze afbeelding niet meer tonen",
+    "learnColors": "Kleuren leren",
+    "learnShapes": "Vormen leren",
+    "learnEmotions": "Emoties leren"
+  },
+  "feedback": {
+    "correctPrefix": "Ja, dit is",
+    "wrongPrefix": "Nee, dit is",
+    "sentence": {
+      "correct": "Ja, de {noun} is {adjective}.",
+      "wrong": "Nee, de {noun} is niet {adjective}."
+    },
+    "rightPrefix": "[NL-TRANSLATION-NEEDED]"
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Objecten",
+      "subtitle": "Geselecteerde objectensets voor niet-Turkse talen"
+    }
+  },
+  "settings": {
+    "language": "Taal",
+    "languageSubtitle": "Taal van interface en spraak",
+    "languageNote": "Letteractiviteiten zijn voorlopig alleen in het Turks.",
+    "parentReport": {
+      "title": "Voortgangsrapport",
+      "goBackAria": "Terug",
+      "viewAchievementsAria": "Bekijk prestaties",
+      "mostChallenging": "Meest uitdagende gebieden (Samenvatting)",
+      "bestPerforming": "Beste prestaties (Samenvatting)",
+      "recommendations": "Aanbevelingen",
+      "fullReport": "Volledig activiteitenrapport",
+      "recentActivities": "Recente activiteiten",
+      "successLabel": "Succes",
+      "errorLabel": "Fout",
+      "attemptsLabel": "pogingen",
+      "noChallengesFound": "Geen grote uitdagingen gevonden. Goed gedaan!",
+      "noSuccessDataYet": "Er moeten meer activiteiten worden voltooid om succesgegevens te verzamelen.",
+      "noRecentActivities": "Nog geen activiteiten voltooid.",
+      "recommendationFocusOn": "Je kunt beginnen met focussen op de activiteit \"{activityName}\" waar je kind het meest moeite mee heeft.",
+      "recommendationModel": "Als je deze activiteit opnieuw speelt, kun je een voorbeeld zijn en samen de juiste antwoorden vinden.",
+      "recommendationReinforce": "Je kind is erg succesvol in \"{activityName}\"! Probeer soortgelijke activiteiten om het zelfvertrouwen in dit gebied te versterken.",
+      "recommendationGeneral": "Ga door met leren! Probeer activiteiten uit verschillende categorieën om nieuwe vaardigheden te ontwikkelen."
+    },
+    "autoSpeakOn": "Automatisch voorlezen inschakelen",
+    "autoSpeakOff": "Automatisch voorlezen uitschakelen"
+  },
+  "settingsEx": {
+    "title": "Instellingen",
+    "premium": {
+      "title": "Premiumfuncties",
+      "desc": "Verwijder alle advertenties, ontgrendel thema‑interface, bekijk voortgangsrapport en meer!",
+      "cta": "Neem Premium & Steun"
+    },
+    "profile": {
+      "title": "Profiel",
+      "active": "Actief profiel",
+      "manage": "Beheren"
+    },
+    "theme": {
+      "title": "App‑thema"
+    },
+    "general": {
+      "title": "Algemene instellingen"
+    },
+    "mute": {
+      "title": "Stille modus",
+      "subtitle": "Schakelt alle geluiden uit"
+    },
+    "autoSpeak": {
+      "title": "Automatisch voorlezen",
+      "subtitle": "Vragen worden automatisch voorgelezen"
+    },
+    "fastMode": {
+      "title": "Snelle modus",
+      "subtitle": "Versnelt overgangen"
+    },
+    "content": {
+      "title": "Inhoudsinstellingen"
+    },
+    "banButton": {
+      "title": "Knop 'Afbeelding verbannen'",
+      "subtitle": "Toont de knop 'Verbannen'"
+    },
+    "manageBanned": {
+      "title": "Verbannen afbeeldingen beheren",
+      "subtitle": "Je verbannen afbeeldingen bewerken"
+    },
+    "activityManagement": {
+      "title": "Activiteitenbeheer"
+    },
+    "data": {
+      "title": "Gegevensbeheer"
+    },
+    "reset": {
+      "title": "Voortgang resetten",
+      "subtitle": "Verwijdert alle gegevens van {name}",
+      "confirm": "Weet je zeker dat je alle voortgang voor {name} wilt resetten? Dit kan niet ongedaan worden gemaakt."
+    },
+    "about": {
+      "title": "Over"
+    },
+    "privacy": {
+      "title": "Privacybeleid",
+      "subtitle": "Gegevensgebruik en jouw rechten",
+      "read": "Lezen"
+    },
+    "backToSettingsAria": "[NL-TRANSLATION-NEEDED]"
+  },
+  "objects": {
+    "categories": {
+      "hayvan": "Dieren",
+      "meyve": "Fruit",
+      "sebze": "Groenten",
+      "yiyecek": "Voedsel",
+      "giysi": "Kleding",
+      "vücut": "Lichaamsdelen",
+      "mutfak": "Keukengerei",
+      "ev": "Huis",
+      "ev_esya": "Huishoudelijke artikelen",
+      "oyuncak": "Speelgoed",
+      "ulasim": "Vervoer",
+      "muzik_aleti": "Muziekinstrumenten",
+      "tamir_aleti": "Gereedschap",
+      "eglence": "Amusement",
+      "okul_esya": "Schoolspullen",
+      "profession": "Beroepen",
+      "insan": "Mensen",
+      "bitki": "Planten",
+      "doğal yapı": "Natuurlijke structuren",
+      "doğal nesne": "Natuurlijke objecten",
+      "doğa olayı": "Natuurlijke gebeurtenissen",
+      "yer": "Plaatsen",
+      "bina": "Gebouwen",
+      "uzay": "Ruimte"
+    }
+  },
+  "communication": {
+    "title": "Visuele Communicatiekaarten",
+    "subtitle": "Plaatjes-uitwisselingscommunicatiesysteem - druk je behoeften uit via afbeeldingen.",
+    "composeHint": "Tik op kaarten om een zin te maken.",
+    "printHint": "Tik op kaarten om ze aan de mand toe te voegen.",
+    "finishSelection": "Selectie voltooien",
+    "addToBasket": "Toevoegen aan mand",
+    "finishSelectionAria": "Kaartselectie voltooien",
+    "selectForPrintAria": "Selecteer kaarten om af te drukken",
+    "clearSentenceAria": "Zin wissen",
+    "speakSentenceAria": "Zin uitspreken",
+    "selectCardsForCategory": "Selecteer kaarten voor \"{title}\"",
+    "printSelectionHelp": "Selecteer kaarten om aan je mand toe te voegen.",
+    "printSelectionCount": "",
+    "removeFromBasket": "uit mand verwijderen",
+    "printBasketTitle": "Afdrukmandje",
+    "basketEmpty": "Je mand is leeg",
+    "basketEmptyHelp": "Ga terug naar categorieën om kaarten toe te voegen die je wilt afdrukken.",
+    "clear": "Leegmaken",
+    "clearBasketAria": "Mand leegmaken",
+    "printSelectedAria": "Geselecteerde kaarten afdrukken",
+    "printPoolLimitWarning": "Je mand is bijna vol of vol. Je kunt tot 9 kaarten toevoegen.",
+    "printPoolLimitTooMany": "Je kunt maximaal 9 kaarten selecteren om af te drukken. Verwijder er een paar.",
+    "categories": {
+      "ihtiyaclar": "Basisbehoeften",
+      "eylemler": "Acties",
+      "duygular": "Gevoelens",
+      "kisiler": "Mensen",
+      "yerler": "Plaatsen",
+      "esyalar": "Voorwerpen",
+      "hayvanlar": "Dieren",
+      "tasitlar": "Voertuigen"
+    },
+    "subcategories": {
+      "meyveler": "Fruit",
+      "sebzeler": "Groenten",
+      "ana-yemekler": "Hoofdgerechten",
+      "kahvaltiliklar": "Ontbijt",
+      "atistirmaliklar": "Snacks",
+      "icecekler": "Drankjes",
+      "saglik": "Gezondheid",
+      "tuvalet": "Toilet",
+      "temizlik": "Hygiëne",
+      "uyku": "Slapen",
+      "gunluk": "Dagelijkse routines",
+      "hareket": "Beweging en sport",
+      "sosyal": "Sociale interacties",
+      "sanatsal": "Artistiek en creatief",
+      "istekler": "Verzoeken",
+      "pozitif": "Positief",
+      "negatif": "Negatief",
+      "fiziksel": "Fysieke toestanden",
+      "aile": "Familieleden",
+      "okul_kisi": "Schoolomgeving",
+      "meslekler": "Beroepen",
+      "ev_yer": "Thuis",
+      "okul_yer": "School",
+      "dis_mekan": "Buiten",
+      "ev_esya": "Huishoudelijke artikelen",
+      "okul_esya": "Schoolspullen",
+      "kiyafetler": "Kleding",
+      "oyun_esya": "Speelgoed en hobbies",
+      "evcil": "Huisdieren",
+      "ciftlik": "Boerderijdieren",
+      "vahsi": "Wilde dieren",
+      "kara": "Landvoertuigen",
+      "hava": "Luchtvaartuigen",
+      "deniz": "Zeevoertuigen"
+    }
+  },
+  "menu": {
+    "hello": "Hallo",
+    "appTitle": "Mijn Eerste Woorden: Leerkaarten",
+    "random": {
+      "title": "Willekeurige modus",
+      "subtitle": "Speel een mix van geselecteerde activiteiten"
+    },
+    "parentTips": {
+      "title": "Tips voor ouders",
+      "subtitle": "Gebruik de app effectiever",
+      "guide": "App-gids",
+      "learnTogether": {
+        "title": "Samen leren",
+        "text": "Doe activiteiten samen met je kind. Herhaal de namen van objecten en stel er vragen over (\"Waar woont dit dier?\", \"Hoe smaakt dit fruit?\"). Dit ondersteunt de taalontwikkeling en versterkt jullie band."
+      },
+      "profile": {
+        "title": "Profielbeheer (optioneel)",
+        "text": "Bij de eerste start maakt de app automatisch een 'Gast'-profiel aan. Wil je meerdere kinderen apart volgen, dan kun je in het menu Instellingen nieuwe profielen aanmaken of wisselen tussen bestaande profielen."
+      },
+      "settings": {
+        "title": "Instellingen verkennen",
+        "themed": {
+          "title": "Thema-interface",
+          "text": "Verander het uiterlijk van de app. De modus 'Thema' heeft levendige achtergronden, terwijl 'Eenvoudig' een zachter kleurenpalet biedt."
+        },
+        "fastMode": {
+          "title": "Snelle modus",
+          "text": "Verkort feedback en versnelt overgangen tussen activiteiten."
+        },
+        "ban": {
+          "title": "Afbeelding verbannen",
+          "text": "Als je kind een afbeelding niet leuk vindt, schakel dan 'Afbeelding verbannen' in bij Instellingen en gebruik de ban-knop tijdens activiteiten om deze later te verbergen."
+        }
+      },
+      "progress": {
+        "title": "Voortgang bijhouden",
+        "achievements": {
+          "title": "Prestaties-tabblad",
+          "text": "Toont welke categorieën je kind beheerst. Verdien een badge door een activiteit 3 keer perfect te voltooien!"
+        },
+        "report": {
+          "title": "Voortgangsrapport",
+          "text": "Benadrukt de meest uitdagende en meest succesvolle activiteiten voor je kind."
+        }
+      },
+      "communication": {
+        "title": "Communicatiekaarten",
+        "text": "Help je kind behoeften, gevoelens of verzoeken te uiten via het onderdeel Communicatiekaarten."
+      },
+      "customize": {
+        "title": "Activiteiten aanpassen",
+        "text": "Gebruik Activiteitenbeheer in Instellingen om je te richten op specifieke vaardigheden of tijdelijk activiteiten uit te schakelen waarvoor je kind nog niet klaar is."
+      },
+      "randomMode": {
+        "title": "Probeer Willekeurige modus",
+        "text": "Biedt een willekeurige mix van alle ingeschakelde oefeningen uit verschillende categorieën om het leren op een leuke manier te versterken."
+      },
+      "extra": {
+        "title": "Extra tips",
+        "practice": {
+          "title": "Oefenmodus (binnenkort)",
+          "text": "Binnenkort kun je een 'Oefensessie' starten op basis van de activiteiten waar je kind het meest moeite mee heeft."
+        }
+      }
+    },
+    "letterSound": {
+      "title": "Letters en klanken",
+      "subtitle": "Leer letters en klanken, spellen en lezen."
+    },
+    "objects": {
+      "title": "Objecten leren",
+      "subtitle": "Leer dieren, fruit en meer."
+    },
+    "concepts": {
+      "title": "Conceptactiviteiten",
+      "subtitle": "Leer kleuren, vormen en tegenstellingen."
+    },
+    "fineMotor": {
+      "title": "Fijne motoriek",
+      "subtitle": "Lijnvolgen, kleuren en meer"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Fijne motoriek"
+      },
+      "fineMotor": {
+        "lineTracing": "Lijnvolgen",
+        "shapeColoring": "Vormen inkleuren",
+        "rhythmFollowing": "Ritme volgen"
+      }
+    },
+    "reasoning": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "subtitle": "[NL-TRANSLATION-NEEDED]"
+    }
+  },
+  "fineMotor": {
+    "activities": {
+      "lineTracing": {
+        "title": "Lijn Volgen",
+        "subtitle": "Volg het pad met je vinger"
+      },
+      "coloring": {
+        "title": "Kleuren",
+        "subtitle": "Kleur de tekeningen in"
+      },
+      "puzzle": {
+        "title": "Eenvoudige Puzzel",
+        "subtitle": "Maak de puzzel compleet"
+      },
+      "rhythm": {
+        "title": "Ritme Volgen",
+        "subtitle": "Herhaal het ritme"
+      }
+    }
+  },
+  "achievements": {
+    "title": "Prestaties",
+    "subtitle": "Verdien een badge door een activiteit 3 keer perfect te voltooien!",
+    "viewReportAria": "Bekijk voortgangsrapport",
+    "completed": "Voltooid",
+    "categories": {
+      "letterSound": "Letters en klanken",
+      "objects": "Objecten leren",
+      "concept": "Concepten leren",
+      "reasoning": "Logische spellen"
+    }
+  },
+  "reasoning": {
+    "title": "Logische spellen",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "Welke hoort er niet bij?",
+        "subtitle": "Vind het item dat niet past"
+      },
+      "functionalMatching": {
+        "title": "Functioneel matchen",
+        "subtitle": "Koppel items op functie"
+      },
+      "causeEffect": {
+        "title": "Oorzaak en gevolg",
+        "subtitle": "Vind relaties tussen gebeurtenissen"
+      },
+      "sequencingStories": {
+        "title": "Verhalenvolgorde",
+        "subtitle": "Zet het verhaal in de juiste volgorde"
+      },
+      "patternCompletion": {
+        "title": "Patroon voltooien",
+        "subtitle": "Voorspel de volgende vorm"
+      },
+      "sudoku": {
+        "title": "Afbeelding sudoku",
+        "subtitle": "Vul het ontbrekende stuk in"
+      },
+      "memoryCards": {
+        "title": "Geheugenkaarten",
+        "subtitle": "Vind de bijpassende kaarten",
+        "instruction": "[NL-TRANSLATION-NEEDED]",
+        "memorizeTitle": "[NL-TRANSLATION-NEEDED]",
+        "playTitle": "[NL-TRANSLATION-NEEDED]"
+      },
+      "dragAndDropCounting": {
+        "title": "Objecten verplaatsen",
+        "subtitle": "Verplaats het gevraagde aantal objecten"
+      },
+      "dragAndDropPositioning": {
+        "title": "Plaats de bal",
+        "subtitle": "Plaats het object op de juiste plek"
+      }
+    },
+    "memoryCards": {
+      "instruction": "Onthoud de posities en vind de bijpassende paren.",
+      "memorizeTitle": "Onthouden!",
+      "playTitle": "Vind het Paar"
+    }
+  },
+  "tabs": {
+    "activities": "Activiteiten",
+    "communication": "Communicatie",
+    "achievements": "Prestaties",
+    "settings": "Instellingen"
+  },
+  "common": {
+    "previous": "Vorige",
+    "next": "Volgende"
+  },
+  "letters": {
+    "groups": "Groepen",
+    "letters": "Letters"
+  },
+  "concepts": {
+    "basic": "Basis",
+    "dimensional": "Dimensioneel",
+    "tactile": "Tactiel",
+    "state": "Toestand",
+    "quantity": "Hoeveelheid",
+    "location": "Locatie",
+    "time": "Tijd",
+    "activities": {
+      "yesNo": "Ja / Nee",
+      "colors": "Kleuren",
+      "shapes": "Vormen",
+      "emotions": "Emoties",
+      "shinyMatte": "Glanzend / Mat",
+      "transparentOpaque": "Doorzichtig / Ondoorzichtig",
+      "straightCurved": "Recht / Gebogen",
+      "bigSmall": "Groot / Klein",
+      "longShort": "Lang / Kort",
+      "thinThick": "Dun / Dik",
+      "wideNarrow": "Breed / Smal",
+      "heavyLight": "Zwaar / Licht",
+      "deepShallow": "Diep / Ondiep",
+      "crowdedSparse": "Druk / Schaars",
+      "hardSoft": "Hard / Zacht",
+      "roughSmooth": "Ruw / Glad",
+      "thornySmooth": "Stekelig / Glad",
+      "wrinkledSmooth": "Gekreukt / Glad",
+      "pointedBlunt": "Scherp / Stomp",
+      "oldNew": "Oud / Nieuw",
+      "youngOld": "Jong / Oud",
+      "cleanDirty": "Schoon / Vies",
+      "wetDry": "Nat / Droog",
+      "openClosed": "Open / Gesloten",
+      "aliveLifeless": "Levend / Niet levend",
+      "brokenIntact": "Gebroken / Heel",
+      "messyTidy": "Rommelig / Netjes",
+      "freshStale": "Vers / Oud",
+      "knottedUntied": "Geknoopt / Losgeknoopt",
+      "hungryFull": "Hongerig / Verzadigd",
+      "lazyHardworking": "Lui / IJverig",
+      "hotCold": "Heet / Koud",
+      "bitterSweet": "Bitter / Zoet",
+      "upsideDownUpright": "Ondersteboven / Rechtop",
+      "fewMany": "Weinig / Veel",
+      "wholeHalfQuarter": "Heel / Half / Kwart",
+      "fullEmpty": "Vol / Leeg",
+      "oddEven": "Oneven / Even",
+      "onUnder": "Op / Onder",
+      "belowAbove": "Beneden / Boven",
+      "inFrontOfBehind": "Voor / Achter",
+      "insideOutside": "Binnen / Buiten",
+      "besideOpposite": "Naast / Tegenover",
+      "between": "Tussen",
+      "leftRight": "Links / Rechts",
+      "nearFar": "Dichtbij / Ver",
+      "highLow": "Hoog / Laag",
+      "beforeAfter": "Voor / Na",
+      "dayNight": "Dag / Nacht",
+      "fastSlow": "Snel / Traag",
+      "senses": "Onze zintuigen",
+      "parlakMat": "Glanzend / Mat",
+      "seffafOpak": "Doorzichtig / Ondoorzichtig",
+      "derinSig": "Diep / Ondiep",
+      "kalabalikTenha": "Druk / Schaars",
+      "dikenliPuruzsuz": "Stekelig / Glad",
+      "kirisikDuzgun": "Gekreukt / Glad",
+      "sivriKut": "Scherp / Stomp",
+      "tazeBayat": "Vers / Oud",
+      "dugumCozuk": "Geknoopt / Losgeknoopt",
+      "tembelCaliskan": "Lui / IJverig",
+      "tersDuz": "Ondersteboven / Rechtop",
+      "messyClean": "[NL-TRANSLATION-NEEDED]",
+      "fewMuch": "[NL-TRANSLATION-NEEDED]",
+      "halfQuarterWhole": "[NL-TRANSLATION-NEEDED]"
+    },
+    "subtitles": {
+      "approveReject": "Afbeelding goedkeuren of afwijzen",
+      "findColor": "Gevraagde kleur vinden",
+      "rightShape": "Juiste vorm kiezen",
+      "recognizeFaces": "Gezichtsuitdrukkingen herkennen",
+      "learnReflections": "Reflecties leren",
+      "understandTransparency": "Transparantie begrijpen",
+      "recognizeLines": "Lijnen herkennen",
+      "compareSizes": "Grootten vergelijken",
+      "tellLengths": "Lengtes onderscheiden",
+      "learnThickness": "Dikte leren",
+      "understandWidth": "Breedte begrijpen",
+      "compareWeights": "Gewichten vergelijken",
+      "measureDepths": "Dieptes meten",
+      "understandCrowding": "Drukte begrijpen",
+      "feelTextures": "Texturen voelen",
+      "knowSurfaces": "Oppervlakken kennen",
+      "plantAnimalTextures": "Plant- en diertexturen",
+      "surfaceConditions": "Oppervlaktetoestanden",
+      "identifyPoints": "Punten identificeren",
+      "indicatePositions": "Posities aangeven",
+      "understandHeights": "Hoogtes begrijpen",
+      "learnOrder": "Volgorde leren",
+      "indicatePlace": "Plaats aangeven",
+      "learnDirections": "Richtingen leren",
+      "findMiddle": "Degene in het midden vinden",
+      "tellDirections": "Richtingen onderscheiden",
+      "understandDistances": "Afstanden begrijpen",
+      "compareLevels": "Niveaus vergelijken",
+      "learnTimesOfDay": "Dagdelen leren",
+      "orderEvents": "Gebeurtenissen ordenen",
+      "compareSpeeds": "Snelheden vergelijken",
+      "compareQuantities": "Hoeveelheden vergelijken",
+      "learnParts": "Delen leren",
+      "knowContainerStates": "Containertoestanden kennen",
+      "groupNumbers": "Nummers groeperen",
+      "untangleConnections": "Verbindingen ontwarren",
+      "understandFullness": "Volheid begrijpen",
+      "understandBehaviors": "Gedragingen begrijpen",
+      "feelTemperatures": "Temperaturen voelen",
+      "learnTastes": "Smaken leren",
+      "findCorrectOne": "De juiste vinden"
+    }
+  },
+  "completion": {
+    "heading": "Gefeliciteerd!",
+    "msg": {
+      "low": "Nog een keer proberen?",
+      "mid": "Je doet het geweldig!",
+      "high": "Fantastisch gedaan!"
+    },
+    "restart": "Opnieuw spelen",
+    "home": "Hoofdmenu"
+  },
+  "story": {
+    "readStory": "Lees het verhaal voor"
+  },
+  "themes": {
+    "simple": "Eenvoudig",
+    "balon": "Ballon",
+    "gunes": "Zon",
+    "tilki": "Vos",
+    "ay": "Maan",
+    "geceorman": "Nachtbos",
+    "yagmur": "Regen",
+    "kus": "Vogels",
+    "tilki2": "Prairie Vos",
+    "kedi": "Kat",
+    "kar": "Sneeuw",
+    "gunbatimi": "Zonsondergang",
+    "ay2": "Halve maan",
+    "zurafa": "Giraf",
+    "geometri": "Geometrisch"
+  },
+  "activityMgmt": {
+    "enableAll": "Alles inschakelen",
+    "enableAllHelp": "Alle activiteiten in deze categorie in-/uitschakelen",
+    "title": "[NL-TRANSLATION-NEEDED]",
+    "objects": "[NL-TRANSLATION-NEEDED]",
+    "concepts": "[NL-TRANSLATION-NEEDED]",
+    "reasoning": "[NL-TRANSLATION-NEEDED]",
+    "fineMotor": "[NL-TRANSLATION-NEEDED]",
+    "lineTracing": "[NL-TRANSLATION-NEEDED]",
+    "shapeColoring": "[NL-TRANSLATION-NEEDED]",
+    "rhythmFollowing": "[NL-TRANSLATION-NEEDED]"
+  },
+  "settingsEx.backToSettingsAria": "Terug naar instellingen",
+  "consent": {
+    "title": "Toestemming voor privacy",
+    "body": "Om de app te blijven gebruiken, accepteer ons privacybeleid. We verzamelen geen persoonlijke gegevens; je voortgang en instellingen blijven op je apparaat. In de gratis versie kunnen niet-gepersonaliseerde advertenties worden getoond.",
+    "accept": "Ik accepteer",
+    "viewPolicy": "Privacybeleid lezen"
+  },
+  "letters.noWordsForGroup": "Geen woorden gevonden voor deze groep.",
+  "letters.couldNotCreateForLetter": "Kon deze activiteit niet maken voor de letter '{letter}'.",
+  "letters.syllableRestarting": "Lettergreepactiviteit opnieuw starten...",
+  "objects.noTestForCategory": "Kon geen test maken voor deze categorie.",
+  "objects.activityRestarting": "Objectactiviteit opnieuw starten...",
+  "categories.objectsIntl.noCuratedSet": "Nog geen samengestelde set voor deze categorie.",
+  "app.noContentForActivity": "Geen inhoud gevonden voor deze activiteit.",
+  "app.noMoreImagesForActivity": "Er zijn geen afbeeldingen meer om te tonen voor deze activiteit.",
+  "app.noActivitySelected": "Geen activiteit geselecteerd.",
+  "app.activityLoadError": "Er is een fout opgetreden bij het laden van de activiteit.",
+  "app.randomActivityRestarting": "Huidige willekeurige activiteit opnieuw starten...",
+  "app.activityRestarting": "Activiteit opnieuw starten...",
+  "questions": {
+    "q_which_is_different": "Welke is anders?",
+    "q_which_is_big": "Welke is groot?",
+    "q_which_is_small": "Welke is klein?",
+    "q_which_is_higher": "Welke is hoger?",
+    "q_which_is_lower": "Welke is lager?",
+    "q_which_is_left": "Welke kijkt naar links?",
+    "q_which_is_right": "Welke kijkt naar rechts?",
+    "q_which_is_on": "Welke is bovenop?",
+    "q_which_is_under": "Welke is eronder?",
+    "q_which_is_few": "Welke heeft er weinig?",
+    "q_which_is_many": "Welke heeft er veel?",
+    "q_which_is_odd": "Welke is oneven?",
+    "q_which_is_even": "Welke is even?",
+    "q_which_is_full": "Welke is vol?",
+    "q_which_is_empty": "Welke is leeg?",
+    "q_which_is_color": "Welke is {color}?",
+    "q_which_is_shape": "Welke is {shape}?",
+    "q_which_is_object": "Welke is het voorwerp?",
+    "q_which_is_shiny": "Welke is glanzend?",
+    "q_which_is_matte": "Welke is mat?",
+    "q_which_is_transparent": "Welke is doorzichtig?",
+    "q_which_is_opaque": "Welke is ondoorzichtig?",
+    "q_which_is_straight": "Welke is recht?",
+    "q_which_is_curved": "Welke is gebogen?",
+    "q_which_is_crowded": "Welke is druk?",
+    "q_which_is_sparse": "Welke is schaars?",
+    "q_which_is_pointed": "Welke is puntig?",
+    "q_which_is_blunt": "Welke is stomp?",
+    "q_which_is_thick": "Welke is dik?",
+    "q_which_is_thin": "Welke is dun?",
+    "q_which_is_wide": "Welke is breed?",
+    "q_which_is_narrow": "Welke is smal?",
+    "q_which_is_hard": "Welke is hard?",
+    "q_which_is_soft": "Welke is zacht?",
+    "q_which_is_rough": "Welke is ruw?",
+    "q_which_is_smooth": "Welke is glad?",
+    "q_which_is_heavy": "Welke is zwaar?",
+    "q_which_is_light": "Welke is licht?",
+    "q_which_is_hot": "Welke is heet?",
+    "q_which_is_cold": "Welke is koud?",
+    "q_which_is_wet": "Welke is nat?",
+    "q_which_is_dry": "Welke is droog?",
+    "q_which_is_open": "Welke is open?",
+    "q_which_is_closed": "Welke is gesloten?",
+    "q_which_is_hungry": "Welke heeft honger?",
+    "q_which_is_sated": "Welke is verzadigd?",
+    "q_which_is_messy": "Welke is rommelig?",
+    "q_which_is_tidy": "Welke is netjes?",
+    "q_which_is_noisy": "Welke is luidruchtig?",
+    "q_which_is_quiet": "Welke is stil?",
+    "q_which_is_old": "Welke is oud?",
+    "q_which_is_new": "Welke is nieuw?",
+    "q_which_is_young": "Welke is jong?",
+    "q_which_is_lazy": "Welke is lui?",
+    "q_which_is_hardworking": "Welke is hardwerkend?",
+    "q_which_is_fresh": "Welke is vers?",
+    "q_which_is_stale": "Welke is oud?",
+    "q_which_is_upright": "Welke is rechtop?",
+    "q_which_is_alive": "Welke is levend?",
+    "q_which_is_lifeless": "Welke is levenloos?",
+    "q_which_is_bitter": "Welke is bitter?",
+    "q_which_is_sweet": "Welke is zoet?",
+    "q_which_is_sour": "Welke is zuur?",
+    "q_which_is_thorny": "Welke is doornig?",
+    "q_which_is_knotted": "Welke is geknoopt?",
+    "q_which_is_untied": "Welke is losgeknoopt?",
+    "q_which_is_long": "Welke is lang?",
+    "q_which_is_short": "Welke is kort?",
+    "q_which_is_wrinkled": "Welke is gerimpeld?",
+    "q_which_is_broken": "Welke is kapot?",
+    "q_which_is_intact": "Welke is heel?",
+    "q_which_is_clean": "Welke is schoon?",
+    "q_which_is_dirty": "Welke is vies?",
+    "q_which_is_above": "Welke is boven?",
+    "q_which_is_below": "Welke is beneden?",
+    "q_which_are_beside": "Welke zijn naast elkaar?",
+    "q_which_are_opposite": "Welke zijn tegenover elkaar?",
+    "q_which_is_in_front": "Welke is voor?",
+    "q_which_is_behind": "Welke is achter?",
+    "q_which_is_inside": "Welke is binnen?",
+    "q_which_is_outside": "Welke is buiten?",
+    "q_which_is_between": "Welke is tussen?",
+    "q_which_is_near": "Welke is dichtbij?",
+    "q_which_is_far": "Welke is ver?",
+    "q_which_is_deep": "Welke is diep?",
+    "q_which_is_shallow": "Welke is ondiep?",
+    "q_which_faces_left": "Welke kijkt naar links?",
+    "q_which_faces_right": "Welke kijkt naar rechts?",
+    "q_which_is_before": "Welke is ervoor?",
+    "q_which_is_after": "Welke is erna?",
+    "q_which_is_day": "Welke is de dag?",
+    "q_which_is_night": "Welke is de nacht?",
+    "q_which_is_fast": "Welke is snel?",
+    "q_which_is_slow": "Welke is traag?",
+    "q_does_this_have_sound": "Maakt dit geluid?",
+    "q_what_after_socks": "Wat trekken we aan na de sokken?",
+    "q_where_use_pillow": "Waar gebruiken we het kussen?",
+    "q_what_eat_soup_with": "Waarmee eten we soep?",
+    "q_what_color_picture_with": "Waarmee kleuren we de tekening?",
+    "q_what_write_paper_with": "Waarmee schrijven we op papier?",
+    "q_what_brush_teeth_with": "Waarmee poetsen we onze tanden?",
+    "q_what_hammer_nail_with": "Waarmee slaan we de spijker erin?",
+    "q_what_open_door_with": "Waarmee openen we de deur?",
+    "q_what_eat_pasta_with": "Waarmee eten we pasta?",
+    "q_where_put_money": "Waar doen we het geld in?",
+    "q_put_ball_in_box": "Leg de bal in de doos.",
+    "q_put_book_on_table": "Leg het boek op tafel.",
+    "q_put_car_left_of_house": "Zet de auto links van het huis.",
+    "q_put_apple_right_of_basket": "Leg de appel rechts van de mand.",
+    "q_put_shoe_under_bed": "Zet de schoen onder het bed."
+  },
+  "parentReport": {
+    "title": "Voortgangsrapport",
+    "goBackAria": "Terug",
+    "viewAchievementsAria": "Bekijk prestaties",
+    "mostChallenging": "Meest uitdagende gebieden (Samenvatting)",
+    "bestPerforming": "Beste prestaties (Samenvatting)",
+    "recommendations": "Aanbevelingen",
+    "fullReport": "Volledig activiteitenrapport",
+    "recentActivities": "Recente activiteiten",
+    "successLabel": "Succes",
+    "errorLabel": "Fout",
+    "attemptsLabel": "pogingen",
+    "noChallengesFound": "Geen grote uitdagingen gevonden. Goed gedaan!",
+    "noSuccessDataYet": "Er moeten meer activiteiten worden voltooid om succesgegevens te verzamelen.",
+    "noRecentActivities": "Nog geen activiteiten voltooid.",
+    "recommendationFocusOn": "Je kunt beginnen met focussen op de activiteit \"{activityName}\" waar je kind het meest moeite mee heeft.",
+    "recommendationModel": "Als je deze activiteit opnieuw speelt, kun je een voorbeeld zijn en samen de juiste antwoorden vinden.",
+    "recommendationReinforce": "Je kind is erg succesvol in \"{activityName}\"! Probeer soortgelijke activiteiten om het zelfvertrouwen in dit gebied te versterken.",
+    "recommendationGeneral": "Ga door met leren! Probeer activiteiten uit verschillende categorieën om nieuwe vaardigheden te ontwikkelen."
+  },
+  "lineTracing": {
+    "instruction": "Volg de lijn met je vinger. Blijf op de lijn!"
+  },
+  "rhythmFollowing": {
+    "instruction": "Kijk eerst naar het ritme en tik/houd daarna op dezelfde manier vast.",
+    "fail": "Probeer het nog eens!",
+    "watch": "Kijk eerst naar het ritme…",
+    "go": "Jij bent aan de beurt!"
+  },
+  "simplePuzzle": {
+    "comingSoon": "Deze activiteit wordt binnenkort toegevoegd."
+  },
+  "accessibility": {
+    "autoSpeakOn": "[NL-TRANSLATION-NEEDED]",
+    "autoSpeakOff": "[NL-TRANSLATION-NEEDED]"
+  },
+  "parentTips": {
+    "guide": "[NL-TRANSLATION-NEEDED]",
+    "learnTogether": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "text": "[NL-TRANSLATION-NEEDED]"
+    },
+    "profile": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "text": "[NL-TRANSLATION-NEEDED]"
+    },
+    "settings": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "themed": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      },
+      "fastMode": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      },
+      "ban": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      }
+    },
+    "progress": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "achievements": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      },
+      "report": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      }
+    },
+    "communication": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "text": "[NL-TRANSLATION-NEEDED]"
+    },
+    "customize": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "text": "[NL-TRANSLATION-NEEDED]"
+    },
+    "randomMode": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "text": "[NL-TRANSLATION-NEEDED]"
+    },
+    "extra": {
+      "title": "[NL-TRANSLATION-NEEDED]",
+      "practice": {
+        "title": "[NL-TRANSLATION-NEEDED]",
+        "text": "[NL-TRANSLATION-NEEDED]"
+      }
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "app": {
+    "name": "Spelletjes voor Autisme: Peuters",
+    "description": "Interactieve educatieve kaarten die woorden, concepten en geluiden leren aan kinderen met autisme.",
+    "printPreview": "Afdrukvoorbeeld",
+    "savePdf": "PDF opslaan",
+    "print": "Afdrukken",
+    "back": "Terug",
+    "developing": "In ontwikkeling",
+    "pdfSavedInfo": "PDF opgeslagen. Controleer je map Documenten of gebruik het deelmenu.",
+    "pdfSaveError": "Er is een fout opgetreden bij het opslaan van de PDF. Probeer het opnieuw.",
+    "pdfCreateError": "Er is een fout opgetreden bij het maken van de PDF. Probeer het opnieuw.",
+    "pdfJobName": "Mijn Eerste Woorden Kaarten",
+    "shareTitle": "PDF Opgeslagen",
+    "shareText": "Het PDF-bestand is opgeslagen. Wil je het delen?",
+    "shareDialogTitle": "Deel PDF",
+    "noContentForActivity": "Geen inhoud gevonden voor deze activiteit.",
+    "noMoreImagesForActivity": "Er zijn geen afbeeldingen meer om te tonen voor deze activiteit.",
+    "noActivitySelected": "Geen activiteit geselecteerd.",
+    "activityLoadError": "Er is een fout opgetreden bij het laden van de activiteit.",
+    "randomActivityRestarting": "Huidige willekeurige activiteit opnieuw starten...",
+    "activityRestarting": "Activiteit opnieuw starten..."
+  },
+  "choice": {
+    "readQuestion": "Spreek de vraag uit",
+    "matchPrompt": "Welke past hierbij?",
+    "label": "Label",
+    "hint": "Hint",
+    "showLabel": "Toon labels",
+    "hideLabel": "Verberg labels",
+    "showHint": "Toon hint",
+    "learnShapes": "Vormen leren",
+    "learnEmotions": "Emoties leren",
+    "hideHint": "Verberg hint",
+    "banImageAria": "Toon deze afbeelding niet opnieuw",
+    "learnColors": "Kleuren leren"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Automatisch spreken inschakelen",
+    "autoSpeakOff": "Automatisch spreken uitschakelen"
+  },
+  "feedback": {
+    "correctPrefix": "Ja, dit is",
+    "wrongPrefix": "Nee, dit is",
+    "rightPrefix": "Correct, dit is",
+    "sentence": {
+      "correct": "Ja, deze {noun} is {adjective}.",
+      "wrong": "Nee, deze {noun} is {adjective}."
+    }
+  },
+  "settings": {
+    "language": "Taal",
+    "languageSubtitle": "Interface- en spraaktaal",
+    "languageNote": "Letteractiviteiten zijn beschikbaar voor Nederlands (Bèta). Fouten zijn mogelijk.",
+    "languageAutoNote": "Opmerking: Sommige vertalingen zijn gegenereerd met AI en kunnen fouten bevatten. Onze excuses aan getroffen ouders — stuur alstublieft feedback zodat we ze kunnen corrigeren."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Objecten",
+      "subtitle": "Geselecteerde objectsets voor niet-Turkse talen",
+      "noCuratedSet": "Nog geen geselecteerde set voor deze categorie."
+    }
+  },
+  "menu": {
+    "hello": "Hallo",
+    "appTitle": "Spelletjes voor Autisme: Peuters",
+    "experimentalTag": "Experimenteel",
+    "random": {
+      "title": "Willekeurige Modus",
+      "subtitle": "Speel een mix van geselecteerde activiteiten"
+    },
+    "programMode": {
+      "title": "Programma Modus",
+      "subtitle": "Start een begeleide dagelijkse sessie"
+    },
+    "parentTips": {
+      "title": "Tips voor Ouders",
+      "subtitle": "Gebruik de app effectiever"
+    },
+    "letterSound": {
+      "title": "Letters en Klanken",
+      "subtitle": "Leer letters en klanken, spellen en lezen."
+    },
+    "objects": {
+      "title": "Objecten Leren",
+      "subtitle": "Leer dieren, fruit en meer."
+    },
+    "concepts": {
+      "title": "Concept Activiteiten",
+      "subtitle": "Leer kleuren, vormen en tegenstellingen."
+    },
+    "reasoning": {
+      "title": "Denkspellen",
+      "subtitle": "Speel memory, sudoku en logicaspellen."
+    },
+    "fineMotor": {
+      "title": "Fijne Motoriek",
+      "subtitle": "Lijnen Volgen, Kleuren, en meer",
+      "developingNote": "In ontwikkeling",
+      "backButton": "Terug naar Fijne Motoriek Menu"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "Fijne Motoriek"
+      },
+      "fineMotor": {
+        "lineTracing": "Lijnen Volgen",
+        "shapeColoring": "Vormen Kleuren",
+        "rhythmFollowing": "Ritme Volgen"
+      }
+    },
+    "fiveWOneH": {
+      "title": "Wie / Wat / Waar",
+      "subtitle": "Wie • Wat • Waar • Wanneer • Waarom • Hoe",
+      "developingNote": "In ontwikkeling",
+      "category": {
+        "who": "Wie?",
+        "what": "Wat?",
+        "where": "Waar?",
+        "when": "Wanneer?",
+        "why": "Waarom?",
+        "how": "Hoe?",
+        "mixed": "Gemengd"
+      }
+    }
+  },
+  "common": {
+    "previous": "Vorige",
+    "next": "Volgende"
+  },
+  "tabs": {
+    "activities": "Activiteiten",
+    "communication": "Expressiekaarten",
+    "achievements": "Rapporten",
+    "settings": "Instellingen"
+  },
+  "consent": {
+    "title": "Privacytoestemming",
+    "body": "Om de app te blijven gebruiken, dient u ons Privacybeleid te accepteren. Wij verzamelen geen persoonlijke gegevens; uw voortgang en instellingen blijven op uw apparaat. In de gratis versie kunnen niet-gepersonaliseerde advertenties worden weergegeven.",
+    "accept": "Ik ga akkoord",
+    "viewPolicy": "Lees Privacybeleid"
+  },
+  "themes": {
+    "simple": "Eenvoudig",
+    "balon": "Ballon",
+    "gunes": "Zon",
+    "tilki": "Vos",
+    "ay": "Maan",
+    "geceorman": "Nachtbos",
+    "yagmur": "Regen",
+    "kus": "Vogels",
+    "tilki2": "Prairievos",
+    "kedi": "Kat",
+    "kar": "Sneeuw",
+    "gunbatimi": "Zonsondergang",
+    "ay2": "Halve maan",
+    "zurafa": "Giraf",
+    "geometri": "Geometrisch",
+    "balloon": "Ballon",
+    "sun": "Zon",
+    "fox": "Vos",
+    "moon": "Maan",
+    "nightForest": "Nachtbos",
+    "rain": "Regen",
+    "birds": "Vogels",
+    "prairieFox": "Prairievos",
+    "cat": "Kat",
+    "snow": "Sneeuw",
+    "sunset": "Zonsondergang",
+    "crescent": "Halve maan",
+    "giraffe": "Giraf",
+    "geometric": "Geometrisch"
+  },
+  "completion": {
+    "heading": "Gefeliciteerd!",
+    "msg": {
+      "low": "Nog een keer proberen?",
+      "mid": "Je doet het geweldig!",
+      "high": "Fantastisch gedaan!"
+    },
+    "restart": "Opnieuw spelen",
+    "home": "Hoofdmenu"
+  }
+}

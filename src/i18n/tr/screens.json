@@ -1,0 +1,721 @@
+{
+  "app": {
+    "name": "İlk Sözüm: Otizm & Okul Öncesi",
+    "description": "Çocuklar için kelimeleri, kavramları ve sesleri öğreten interaktif eğitici kartlar.",
+    "printPreview": "Yazdırma Önizlemesi",
+    "savePdf": "PDF Kaydet",
+    "print": "Yazdır",
+    "back": "Geri dön",
+    "developing": "Geliştiriliyor",
+    "pdfSavedInfo": "PDF kaydedildi. Cihazınızın Belgeler klasörünü kontrol edin veya paylaşım menüsünü kullanın.",
+    "pdfSaveError": "PDF kaydedilirken bir hata oluştu. Lütfen tekrar deneyin.",
+    "pdfCreateError": "PDF oluşturulurken bir hata oluştu. Lütfen tekrar deneyin.",
+    "pdfJobName": "İlk Sözüm: Otizm & Okul Öncesi",
+    "shareTitle": "PDF Kaydedildi",
+    "shareText": "PDF dosyası kaydedildi. Paylaşmak ister misiniz?",
+    "shareDialogTitle": "PDF Paylaş",
+    "noContentForActivity": "Bu etkinlik için içerik bulunamadı.",
+    "noMoreImagesForActivity": "Bu etkinlik için gösterilecek başka görsel kalmadı.",
+    "noActivitySelected": "Etkinlik seçimi bulunamadı.",
+    "activityLoadError": "Etkinlik yüklenirken bir hata oluştu.",
+    "randomActivityRestarting": "Mevcut rastgele etkinlik yeniden başlatılıyor...",
+    "activityRestarting": "Etkinlik yeniden başlatılıyor..."
+  },
+  "choice": {
+    "readQuestion": "Soruyu seslendir",
+    "matchPrompt": "Buna uygun olan hangisi?",
+    "label": "Etiket",
+    "hint": "İpucu",
+    "showLabel": "Etiketleri göster",
+    "hideLabel": "Etiketleri gizle",
+    "showHint": "İpucu göster",
+    "learnShapes": "Şekilleri öğren",
+    "learnEmotions": "Duyguları öğren",
+    "hideHint": "İpucunu gizle",
+    "banImageAria": "Bu görseli bir daha gösterme",
+    "learnColors": "Renkleri öğren"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Otomatik seslendirmeyi aç",
+    "autoSpeakOff": "Otomatik seslendirmeyi kapat"
+  },
+  "feedback": {
+    "correctPrefix": "Evet, bu",
+    "wrongPrefix": "Hayır, bu",
+    "rightPrefix": "Doğru, bu",
+    "sentence": {
+      "correct": "Evet, bu {adjective} {noun}.",
+      "wrong": "Hayır, bu {adjective} {noun} değil."
+    }
+  },
+  "settings": {
+    "language": "Dil",
+    "languageSubtitle": "Arayüz ve konuşma dili",
+    "languageNote": "Harf etkinlikleri şimdilik yalnızca Türkçe.",
+    "languageAutoNote": "Not: Bazı çeviriler yapay zeka yardımıyla oluşturuldu ve hatalar içerebilir. Yanlış görünen ifadeler için velilerden özür dileriz — geri bildiriminizle düzeltebiliriz."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Nesneler",
+      "subtitle": "Türkçe dışındaki diller için özenle hazırlanmış nesne setleri",
+      "noCuratedSet": "Bu kategori için henüz özel bir set yok."
+    }
+  },
+  "menu": {
+    "hello": "Merhaba",
+    "appTitle": "İlk Sözüm: Otizm & Okul Öncesi",
+    "experimentalTag": "Deneme",
+    "random": {
+      "title": "Rastgele Mod",
+      "subtitle": "Seçili etkinliklerden karışık oyna"
+    },
+    "programMode": {
+      "title": "Program Modu",
+      "subtitle": "Uzman planıyla günlük oturum başlat"
+    },
+    "parentTips": {
+      "title": "Ebeveynler İçin İpuçları",
+      "subtitle": "Uygulamayı daha verimli kullanın"
+    },
+    "letterSound": {
+      "title": "Harf ve Sesler",
+      "subtitle": "Harfleri ve sesleri öğren, hecele ve oku."
+    },
+    "objects": {
+      "title": "Nesneleri Tanıyalım",
+      "subtitle": "Hayvanları, meyveleri ve daha fazlasını öğren."
+    },
+    "concepts": {
+      "title": "Kavram Etkinlikleri",
+      "subtitle": "Renkleri, şekilleri ve zıt kavramları öğren."
+    },
+    "reasoning": {
+      "title": "Akıl Oyunları",
+      "subtitle": "Hafıza, sudoku ve mantık oyunları oyna."
+    },
+    "fineMotor": {
+      "title": "İnce Motor",
+      "subtitle": "Çizgi Takip, Boyama ve daha fazlası",
+      "developingNote": "Geliştiriliyor",
+      "backButton": "İnce Motor Menüsüne Dön"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "İnce Motor Beceriler"
+      },
+      "fineMotor": {
+        "lineTracing": "Çizgi Takip",
+        "shapeColoring": "Şekil Boyama",
+        "rhythmFollowing": "Ritim Takip"
+      }
+    },
+    "fiveWOneH": {
+      "title": "5N1K",
+      "subtitle": "Kim • Ne • Nerede • Ne Zaman • Neden • Nasıl",
+      "developingNote": "Geliştiriliyor",
+      "category": {
+        "who": "Kim?",
+        "what": "Ne?",
+        "where": "Nerede?",
+        "when": "Ne Zaman?",
+        "why": "Neden?",
+        "how": "Nasıl?",
+        "mixed": "Karışık"
+      }
+    }
+    ,
+    "soundImitation": {
+      "title": "Ses Taklit Kartları",
+      "subtitle": "Konuşamayan çocuklar için ses taklit kartları",
+      "badge": "Yeni — Deneme Etkinliği",
+      "imagesTitle": "Görsel Kartlar",
+      "imagesDesc": "Resim kartlarını görüntüle; küçük resimlerden büyüterek gezin.",
+      "videosTitle": "Kısa Videolar",
+      "videosTitleShort": "Kısa Videolar (Deneme)",
+      "videosDesc": "Kısa videolar — deneme sürümü. Videolar yer kaplayabilir.",
+      "experimentalNoteTitle": "Deneme Notu / Experimental",
+      "experimentalNote": "Videolu versiyon şu an deneme amaçlıdır ve kalıcı olmayabilir. Videolar büyük olabilir ve cihazınızda yer kaplayabilir; sizden gelen geri bildirimlere göre bu bölüm şekillendirilecektir.",
+      "experimentalNoteEn": "The video section is experimental and may not be permanent. Videos can be large — we will decide based on your feedback.",
+      "feedbackRequest": "Uygulama için iyi/kötü tüm eleştirilerinizi lütfen mağaza yorumlarına yazınız.",
+      "themeTextColors": {
+        "simple": "#ffffff",
+        "deneme": "#ffffff",
+        "balon": "#000000",
+        "gunes": "#000000",
+        "tilki": "#000000",
+        "ay": "#000000",
+        "geceorman": "#ffffff",
+        "yagmur": "#000000",
+        "kus": "#000000",
+        "tilki2": "#000000",
+        "kedi": "#000000",
+        "kar": "#ffffff",
+        "gunbatimi": "#000000",
+        "ay2": "#000000",
+        "zurafa": "#000000",
+        "geometri": "#000000",
+        "kozmik": "#ffffff",
+        "balloon": "#000000",
+        "sun": "#000000",
+        "fox": "#000000",
+        "moon": "#000000",
+        "nightForest": "#ffffff",
+        "rain": "#000000",
+        "birds": "#000000",
+        "prairieFox": "#000000",
+        "cat": "#000000",
+        "snow": "#ffffff",
+        "sunset": "#000000",
+        "crescent": "#000000",
+        "giraffe": "#000000",
+        "geometric": "#000000"
+      }
+    }
+  },
+  "common": {
+    "previous": "Önceki",
+    "next": "Sonraki"
+  },
+  "tabs": {
+    "activities": "Etkinlikler",
+    "communication": "İfade Kartları",
+    "achievements": "Raporlar",
+    "settings": "Ayarlar"
+  },
+  "consent": {
+    "title": "Gizlilik Sözleşmesi",
+    "body": "Uygulamayı kullanmaya devam etmek için Gizlilik Politikası'nı kabul etmeniz gerekir. Kişisel veriler toplamıyoruz; oyun ilerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır. Ücretsiz sürümde kişiselleştirilmemiş reklamlar gösterilebilir.",
+    "accept": "Kabul Ediyorum",
+    "viewPolicy": "Gizlilik Politikası'nı Oku"
+  },
+  "themes": {
+    "simple": "Sade",
+    "deneme": "🎨 Deneme (Geliştiriliyor)",
+    "balon": "Balon",
+    "gunes": "Güneş",
+    "tilki": "Tilki",
+    "ay": "Ay",
+    "geceorman": "Gece Ormanı",
+    "yagmur": "Yağmur",
+    "kus": "Kuşlar",
+    "tilki2": "Çayır Tilkisi",
+    "kedi": "Kedi",
+    "kar": "Kar",
+    "gunbatimi": "Gün Batımı",
+    "ay2": "Hilal",
+    "zurafa": "Zürafa",
+    "geometri": "Geometrik",
+    "kozmik": "Kozmik Küreler (Geliştiriliyor)",
+    "balloon": "Balon",
+    "sun": "Güneş",
+    "fox": "Tilki",
+    "moon": "Ay",
+    "nightForest": "Gece Ormanı",
+    "rain": "Yağmur",
+    "birds": "Kuşlar",
+    "prairieFox": "Çayır Tilkisi",
+    "cat": "Kedi",
+    "snow": "Kar",
+    "sunset": "Gün Batımı",
+    "crescent": "Hilal",
+    "giraffe": "Zürafa",
+    "geometric": "Geometrik"
+  },
+  "completion": {
+    "heading": "Tebrikler!",
+    "msg": {
+      "low": "Tekrar denemeye ne dersin?",
+      "mid": "Çok iyi gidiyorsun!",
+      "high": "Harika iş çıkardın!"
+    },
+    "restart": "Tekrar Oyna",
+    "home": "Ana Menü"
+  },
+  "achievements": {
+    "title": "Başarımlar",
+    "subtitle": "Bir etkinliği 3 kez hatasız tamamlayarak rozetini kazan!",
+    "viewReportAria": "Gelişim Raporunu Görüntüle",
+    "completed": "Tamamlandı",
+    "categories": {
+      "letterSound": "Harf ve Sesler",
+      "objects": "Nesneleri Tanıyalım",
+      "concept": "Kavramları Öğrenelim",
+      "reasoning": "Akıl Oyunları",
+      "fiveWOneH": "5N1K",
+      "relativeComparison": "Göreceli Karşılaştırma"
+    }
+  },
+  "activities": {
+    "reasoning": {
+      "whatDoesntBelong": "Hangisi Uymuyor?",
+      "functionalMatching": "İşlevsel Eşleştirme",
+      "causeEffect": "Sebep ve Sonuç",
+      "sequencingStories": "Sıralama",
+      "patternCompletion": "Örüntüyü Tamamla",
+      "sudoku": "Sudoku",
+      "memoryCards": "Hafıza Kartları",
+      "dragAndDropCounting": "Nesneleri Taşı",
+      "dragAndDropPositioning": "Topu Yerleştir",
+      "hangman": "Adam Asmaca"
+    },
+    "fineMotor": {
+      "lineTracing": "Çizgi Takip",
+      "shapeColoring": "Şekil Boyama",
+      "rhythmFollowing": "Ritim Takip"
+    },
+    "fiveWOneH": {
+      "who": "5N1K - Kim?",
+      "what": "5N1K - Ne?",
+      "where": "5N1K - Nerede?",
+      "when": "5N1K - Ne Zaman?",
+      "why": "5N1K - Neden?",
+      "how": "5N1K - Nasıl?"
+    }
+  },
+  "settingsEx": {
+    "title": "Ayarlar",
+    "premium": {
+      "title": "Premium Özellikler",
+      "desc": "Reklamları kaldırın, temalı arayüzü (canlı arka planlar) açın, veli gelişim raporlarını görüntüleyin ve gelişimimizi destekleyin.",
+      "cta": "Premium'a Geç & Destek Ol",
+      "mathQuestion": "Ebeveyn Onayı:\n\nDevam etmek için bu soruyu cevaplayın:\n\n{num1} + {num2} = ?",
+      "wrongAnswer": "Yanlış cevap. Lütfen tekrar deneyin.",
+      "confirmPurchase": "Satın almayı onaylıyor musunuz?\n\nBu işlem ücretlendirilecektir.",
+      "holdToPurchaseAria": "Satın almak için 2 saniye basılı tutun",
+      "monthly": "Aylık",
+      "lifetime": "Ömür Boyu"
+    },
+    "profile": {
+      "title": "Profil",
+      "active": "Aktif Profil",
+      "manage": "Yönet"
+    },
+    "achievements": {
+      "title": "Başarımlar",
+      "subtitle": "Rozetleri görüntüle",
+      "view": "Görüntüle"
+    },
+    "theme": {
+      "title": "Uygulama Teması"
+    },
+    "general": {
+      "title": "Genel Ayarlar"
+    },
+    "mute": {
+      "title": "Sessiz Mod",
+      "subtitle": "Tüm sesleri kapatır"
+    },
+    "autoSpeak": {
+      "title": "Otomatik Seslendirme",
+      "subtitle": "Sorular otomatik okunur"
+    },
+    "fastMode": {
+      "title": "Hızlı Mod",
+      "subtitle": "Geçişleri hızlandırır"
+    },
+    "content": {
+      "title": "İçerik Ayarları"
+    },
+    "banButton": {
+      "title": "Görsel Yasaklama",
+      "subtitle": "'Yasakla' düğmesini gösterir"
+    },
+    "manageBanned": {
+      "title": "Yasaklı Görselleri Yönet",
+      "subtitle": "Yasakladıklarınızı düzenleyin"
+    },
+    "activityManagement": {
+      "title": "Etkinlik Yönetimi"
+    },
+    "data": {
+      "title": "Veri Yönetimi"
+    },
+    "reset": {
+      "title": "İlerlemeyi Sıfırla",
+      "subtitle": "{name}'in tüm verilerini siler",
+      "confirm": "{name} için tüm ilerlemeyi sıfırlamak istediğinizden emin misiniz? Bu işlem geri alınamaz."
+    },
+    "about": {
+      "title": "Hakkında"
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "subtitle": "Veri kullanımı ve haklarınız",
+      "read": "Oku"
+    },
+    "backToSettingsAria": "Ayarlara dön"
+  },
+  "parentReport": {
+    "title": "Gelişim Raporu",
+    "goBackAria": "Geri dön",
+    "group": "Grup",
+    "viewAchievementsAria": "Başarıları Görüntüle",
+    "mostChallenging": "En Çok Zorlanılanlar (Özet)",
+    "bestPerforming": "En Başarılı Alanlar (Özet)",
+    "recommendations": "Öneriler",
+    "fullReport": "Tüm Etkinlik Raporu",
+    "recentActivities": "Son Aktiviteler",
+    "successLabel": "Başarı",
+    "errorLabel": "Hata",
+    "attemptsLabel": "deneme",
+    "noChallengesFound": "Belirgin bir zorluk alanı bulunamadı. Harika gidiyor!",
+    "noSuccessDataYet": "Başarı verileri toplamak için daha fazla etkinlik tamamlanmalı.",
+    "noRecentActivities": "Henüz bir etkinlik tamamlanmadı.",
+    "recommendationFocusOn": "Çocuğunuzun en çok zorlandığı \"{activityName}\" etkinliği üzerine odaklanarak başlayabilirsiniz.",
+    "recommendationModel": "Bu etkinliği tekrar oynarken ona model olabilir ve doğru cevapları birlikte bulabilirsiniz.",
+    "recommendationReinforce": "Çocuğunuz \"{activityName}\" konusunda çok başarılı! Bu alandaki özgüvenini pekiştirmek için benzer etkinlikleri deneyebilirsiniz.",
+    "recommendationGeneral": "Öğrenme yolculuğuna devam edin! Farklı kategorilerden etkinlikler deneyerek yeni beceriler kazanmasına yardımcı olabilirsiniz."
+  },
+  "programReport": {
+    "title": "Program Modu İlerlemesi",
+    "currentUnit": "Mevcut Ünite",
+    "unlockedUnits": "Açılan Üniteler",
+    "progress": "İlerleme",
+    "completed": "Tüm üniteleri tamamladınız! Harika bir başarı!",
+    "advanced": "İleri seviyedesiniz! {unit}. ünitede devam ediyorsunuz.",
+    "progressing": "Güzel ilerliyorsunuz! {unit}. ünitede çalışıyorsunuz.",
+    "beginning": "Başlangıç aşamasındasınız. {unit}. ünite ile devam edin!",
+    "notStarted": "Plan henüz başlatılmadı. Program modunu başlatınca burada ilerlemeyi göreceksiniz.",
+    "paceHint": "Günde en fazla 3 ünite ilerleyebilirsiniz. Bu, sağlam öğrenme için önerilen tempodur."
+  },
+  "activityMgmt": {
+    "enableAll": "Tümünü Etkinleştir",
+    "enableAllHelp": "Bu kategorideki tüm etkinlikleri aç/kapat",
+    "title": "Etkinlik Yönetimi",
+    "objects": "Nesneleri Tanıyalım",
+    "concepts": "Kavram Etkinlikleri",
+    "reasoning": "Akıl Oyunları",
+    "fineMotor": "İnce Motor Beceriler",
+    "lineTracing": "Çizgi Takip",
+    "shapeColoring": "Şekil Boyama",
+    "rhythmFollowing": "Ritim Takip"
+  },
+  "parentTips": {
+    "guide": "Uygulama Rehberi",
+    "learnTogether": {
+      "title": "Birlikte Öğrenin",
+      "text": "Etkinlikleri çocuğunuzla birlikte yapın. Nesnelerin isimlerini tekrar edin ve onlar hakkında sorular sorun (\"Bu hayvan nerede yaşar?\", \"Bu meyvenin tadı nasıldır?\"). Bu, dil gelişimini destekler ve bağınızı güçlendirir."
+    },
+    "profile": {
+      "title": "Profil Yönetimi (Opsiyonel)",
+      "text": "Uygulama ilk açılışta otomatik olarak \"Misafir\" profili oluşturur. Birden fazla çocuğu ayrı ayrı takip etmek isterseniz, Ayarlar menüsünden yeni profiller oluşturabilir veya mevcut profiller arasında geçiş yapabilirsiniz."
+    },
+    "settings": {
+      "title": "Ayarları Keşfedin",
+      "themed": {
+        "title": "Temalı Arayüz",
+        "text": "Uygulamanın görünümünü değiştirin. 'Temalı' mod hareketli arka planlara sahiptir, 'Sade' mod ise daha yumuşak bir palet sunar."
+      },
+      "fastMode": {
+        "title": "Hızlı Mod",
+        "text": "Geri bildirimleri kısaltır ve etkinlikler arasındaki geçişleri hızlandırır."
+      },
+      "ban": {
+        "title": "Görseli Yasakla",
+        "text": "Çocuğunuz bir görseli sevmiyorsa, Ayarlar'dan \"Görseli Yasakla\" seçeneğini etkinleştirip etkinliklerdeki yasakla düğmesini kullanarak o görseli daha sonra gizleyebilirsiniz."
+      }
+    },
+    "progress": {
+      "title": "İlerlemeyi Takip Edin",
+      "achievements": {
+        "title": "Başarımlar Sekmesi",
+        "text": "Çocuğunuzun hangi kategorilerde ustalaştığını gösterir. Bir etkinliği 3 kez mükemmel tamamlayarak rozet kazanın!"
+      },
+      "report": {
+        "title": "İlerleme Raporu",
+        "text": "Çocuğunuz için en zorlayıcı ve en başarılı etkinlikleri vurgular."
+      }
+    },
+    "communication": {
+      "title": "İletişim Kartları",
+      "text": "Çocuğunuzun ihtiyaçlarını, duygularını veya isteklerini ifade etmesine yardımcı olmak için İletişim Kartları bölümünü kullanın."
+    },
+    "customize": {
+      "title": "Etkinlikleri Özelleştirin",
+      "text": "Ayarlar'daki Etkinlik Yönetimi'ni kullanarak belirli becerilere odaklanın veya çocuğunuzun henüz hazır olmadığı etkinlikleri geçici olarak devre dışı bırakın."
+    },
+    "programMode": {
+      "title": "Program Modu Hakkında",
+      "text": "Program Modu, uzman planlı kısa günlük oturumlar sunar. Her oturum ısınma, yeni içerik ve pekiştirmeyi içerir — desteklemek için çocuğunuzla birlikte model olun ve gerekiyorsa Joker Hakkı ile aktiviteyi geçici olarak açın."
+    },
+    "randomMode": {
+      "title": "Rastgele Modu Deneyin",
+      "text": "Farklı kategorilerden tüm etkinleştirilmiş egzersizlerin karışık bir seçkisini sunar ve öğrenmeyi eğlenceli bir şekilde pekiştirir."
+    },
+    "extra": {
+      "title": "Ek İpuçları",
+      "practice": {
+        "title": "Pekiştirme Modu",
+        "text": "Çocuğunuzun en çok zorlandığı etkinliklerde odaklanmış alıştırma başlatın. Bu mod etkinlikleri tekrar eder ancak ünite ilerlemesini ilerletmez; daha fazla pratik sağlar."
+      }
+    }
+  },
+  "programMode": {
+    "menuTitle": "Program Modu",
+    "menuSubtitle": "Uzman planıyla günlük oturum başlat",
+    "title": "Program Modu",
+    "subtitle": "Uzman planıyla 10 ünitede beceri geliştirin.",
+    "devWarningTitle": "Deneysel: Program Modu",
+    "devWarningDesc": "Bu mod hâlâ geliştirme aşamasında. Ünite ilerleme davranışı zaman zaman beklenmedik olabilir. Karşılaştığınız sorunları veya geri bildirimleri bizimle paylaşın.",
+    "betaTag": "Deneysel",
+    "forParents": "Veliler için kısa açıklama",
+    "unitShort": "Ünite",
+    "unitProgress": "Ünite İlerlemesi",
+    "start": "Program Modunu Başlat",
+    "badge": "Program Modu",
+    "completed": "Tamamlandı",
+    "dailyLimitReached": "Günlük ilerleme limitine ulaştınız",
+    "dailyLimitMessage": "Günde en fazla 3 ünite ilerleyebilirsiniz. Yarın yeni bir ünite açılacak!",
+    "dailyLimitNote": "Günlük ünite ilerleme limitiniz (3) doldu. Bugün pekiştirme ve tekrarlarla devam edelim.",
+    "dailyLimitRemaining": "Günlük ilerleme hakkı: {used}/3",
+    "minutesAbbrev": "dk",
+    "todaySession": "Bugünün Programı",
+    "alreadyDone": "Bugün yapıldı",
+    "warmup": "Isınma",
+    "newContent": "Yeni İçerik",
+    "reinforcement": "Pekiştirme",
+    "noReinforcementToday": "Bugün pekiştirme yok (zayıf etkinlik bulunamadı).",
+    "tabs": {
+      "today": "Bugün",
+      "progress": "İlerleme",
+      "units": "Üniteler"
+    },
+    "allComplete": "Tebrikler!",
+    "allCompleteDesc": "Tüm aktiviteler tamamlandı!",
+    "noActivities": "Tüm etkinlikler tamamlandı!",
+    "sessionRulesTitle": "Oturum Kuralları",
+    "unitDetails": "Ünite Detayları",
+    "unlockHint": "Bir önceki üniteyi %80 tamamlayınca açılır",
+    "activityCountLabel": "{count} etkinlik",
+    "jokerActive": "Joker Hakkı Aktif",
+    "progress": {
+      "activity": "Etkinlik {current}/{total}",
+      "round": "Tur {current}/{total}"
+    },
+    "explainer": {
+      "point1": "Çocuğunuz için somuttan soyuta giden, kısa ve odaklı bir akış sunar.",
+      "point2": "10 üniteli bir yapı ile ilerler. Her ünite, belirli kavramları içerir.",
+      "point3": "Ustalaşma durumuna göre içerikler dinamik olarak seçilir: ısınma, yeni içerik ve pekiştirme.",
+      "point4": "Günde en fazla 3 ünite ilerleyebilirsiniz. Bu üst sınır, çok hızlı geçişi önler ve erken dönemde görünür ilerleme sağlar.",
+      "point5": "Ebeveynler Joker Hakkı ile etkinlikleri geçici olarak açabilir; ayrıca 'Bu etkinliği ünite ilerlemesinden sayma' seçeneğini işaretleyerek, override süresince etkinliğin ünite tamamlanmasını engellememesini sağlayabilirler."
+    },
+    "sessionRules": {
+      "title": "Program Modu Kuralları",
+      "warmup": "Isınma: Ustalaştığınız 1-2 aktivite",
+      "newContent": "Yeni İçerik: Kilidi açılmış 2-3 yeni aktivite",
+      "reinforcement": "Pekiştirme: Neredeyse ustalaştığınız 1-2 aktivite",
+      "dailyLimit": "Günlük limit: En fazla 3 ünite ilerleyebilirsiniz",
+      "jokerInfo": "Joker Hakkı: Ebeveynler etkinlikleri geçici olarak açabilir. 'Ünite ilerlemesinden sayma' seçeneği seçilirse, override süresince etkinlik ünite tamamlanmasında sayılmaz. Limitler: ücretsiz 3, premium 15."
+    },
+    "rules": {
+      "count": "Oturum başına etkinlik sayısı: 8 etkinlik(1 ısınma, 7 yeni içerik, 0 pekiştirme)",
+      "activityWord": "etkinlik",
+      "warmupWord": "ısınma",
+      "newWord": "yeni içerik",
+      "reinforcementWord": "pekiştirme",
+      "reinforcementProgress": "Pekiştirme ve ilerleme:",
+      "reinforcementProgressDesc": "Pekiştirme oturumları artık program denemesi olarak sayılır; bu denemeler ünitenin ilerleme hesabına katkı sağlar. Pekiştirme adayları sıfır başarı gösteren etkinlikleri de içerebilir ve ebeveynler manuel olarak aday ekleyip çıkarabilir.",
+      "reinforcementScope": "Pekiştirme kapsamı:",
+      "reinforcementScopeDesc": "Pekiştirme adayları tüm açılmış ünitelerdeki etkinliklerden manuel olarak seçilebilir; başarı yüzdesi son 6 denemenin ortalamasıdır. (Manuel seçimleri temizlemek için \"Manuel Seçimleri Temizle\" düğmesini kullanın.)",
+      "selection": "Seçim mantığı:",
+      "selectionDesc": "Isınma (1 ustalaşılmış) → Yeni içerik (odak ünite, hiç denenmemişe öncelik) → Pekiştirme (önceki ünitelerden 0–2 en zayıf)",
+      "coverageFirst": "Kapsam-öncelikli:",
+      "coverageFirstDesc": "Odak ünitede hâlâ hiç denenmemiş içerik varsa, Yeni İçerik +1 ve Pekiştirme -1. Böylece her beceriye ilk temas garanti edilir.",
+      "failure": "Başarısızlık durumu:",
+      "failureDesc": "Etkinlik tamamlanır, skor kaydedilir. Ustalaşılmadıysa sonraki günlerde tekrar gelir.",
+      "unlocking": "Ünite açma koşulu:",
+      "unlockingDesc": "Ünitedeki her etkinlik en az bir kez denenmiş olmalı ve ortalama başarı ≥ %80 olmalı (Serbest + Program denemelerinin toplamı).",
+      "mastery": "Ustalaşma kuralları:",
+      "widePool": "Geniş havuz",
+      "widePoolDesc": "(Renkler, Şekiller vb.): 5 denemede %80 başarı",
+      "narrowPool": "Dar havuz",
+      "narrowPoolDesc": "(5N1K, Benzer Farklı vb.): 2 mükemmel seans (%100)",
+      "daily": "Günlük limit:",
+      "dailyDesc": "Günde en fazla 3 ünite ilerleme hakkı (aşırı hızlı geçişi önlemek için önerilen üst sınır)",
+      "dailyPremium": "Premium:",
+      "dailyPremiumDesc": "Günlük ilerleme üst sınırı yok; açılmış üniteler serbestçe oynanabilir.",
+      "joker": "Joker Hakkı:",
+      "jokerDesc": "Ebeveynler %80'den düşük başarı gösteren kilitli bir etkinliği geçici olarak açabilir. Eğer 'ünite ilerlemesinden sayma' seçildiyse, override süresince etkinlik ünite ilerlemesi için sayılmayacak (gösterim ve hesaplamalarda kapalı/mükemmel gibi değerlendirilir). Limitler: ücretsiz 3, premium 15.",
+      "progressDisplay": "Gösterilen %:",
+      "progressDisplayDesc": "Ünite yüzdesi, veli raporunda gösterilen harmanlanmış başarıyı (Serbest + Program toplamları) yansıtır.",
+      "progressFormula": "Erken ilerleme formülü:",
+      "progressFormulaDesc": "%40 Kapsam + %30 Doğruluk + %30 Ustalık (kısmi ustalık = pencere dolumu × başarı). Örnek artış: 76 → 82 → 88 → 94 → 100."
+    },
+    "unitNames": {
+      "1": "Merhaba Dünya",
+      "2": "Fiziksel Dünya",
+      "3": "Bellek ve Dikkat",
+      "4": "Nitelikler I",
+      "5": "Nitelikler II",
+      "6": "Örüntüler ve İlişkiler",
+      "7": "Göreceli Kavramlar",
+      "8": "Neden-Sonuç ve Sıralama",
+      "9": "Sorgulama ve Analiz",
+      "10": "Ustalık"
+    },
+    "activityNames": {
+      "hayvanlar": "Hayvanlar",
+      "meyveler": "Meyveler",
+      "tasitlar": "Taşıtlar",
+      "oyuncaklar": "Oyuncaklar",
+      "vucudun_bolumleri": "Vücudun Bölümleri",
+      "giysiler_aksesuarlar": "Giysiler ve Aksesuarlar",
+      "ev_esyalari": "Ev Eşyaları",
+      "mutfak_gerecleri": "Mutfak Gereçleri",
+      "icecekler": "İçecekler",
+      "sebzeler": "Sebzeler",
+      "diger_yiyecekler": "Diğer Yiyecekler",
+      "bitkiler": "Bitkiler",
+      "aile_uyeleri": "Aile Üyeleri",
+      "meslekler": "Meslekler",
+      "mekanlar_odalar": "Mekânlar ve Odalar",
+      "aletler": "Aletler",
+      "muzik_aletleri": "Müzik Aletleri",
+      "okul_ofis_gerecleri": "Okul ve Ofis Gereçleri",
+      "dogal_yapilar_uzay": "Doğal Yapılar ve Uzay",
+      "FiveWOneH_Who": "5N1K - Kim?",
+      "FiveWOneH_What": "5N1K - Ne?",
+      "FiveWOneH_Where": "5N1K - Nerede?",
+      "FiveWOneH_When": "5N1K - Ne Zaman?",
+      "FiveWOneH_Why": "5N1K - Neden?",
+      "FiveWOneH_How": "5N1K - Nasıl?",
+      "Colors": "Renkler",
+      "Shapes": "Şekiller",
+      "LineTracing": "Çizgi Takip",
+      "BigSmall": "Büyük / Küçük",
+      "InsideOutside": "İçeride / Dışarıda",
+      "OnUnder": "Üstünde / Altında",
+      "ShapeColoring": "Şekil Boyama",
+      "MemoryCards": "Hafıza Kartları",
+      "WhatDoesntBelong": "Hangisi Farklı",
+      "FullEmpty": "Dolu / Boş",
+      "LongShort": "Uzun / Kısa",
+      "ThinThick": "İnce / Kalın",
+      "WideNarrow": "Geniş / Dar",
+      "FewMuch": "Az / Çok",
+      "OpenClosed": "Açık / Kapalı",
+      "WetDry": "Islak / Kuru",
+      "CleanDirty": "Temiz / Kirli",
+      "HotCold": "Sıcak / Soğuk",
+      "HardSoft": "Sert / Yumuşak",
+      "Emotions": "Duygular",
+      "DayNight": "Gündüz / Gece",
+      "DikenliPuruzsuz": "Dikenli / Pürüzsüz",
+      "DugumCozuk": "Düğüm / Çözük",
+      "PatternCompletion": "Örüntü Tamamlama",
+      "FunctionalMatching": "İşlevsel Eşleştirme",
+      "RhythmFollowing": "Ritim Takip",
+      "BrokenIntact": "Kırık / Sağlam",
+      "RoughSmooth": "Pürüzlü / Pürüzsüz",
+      "HeavyLight": "Ağır / Hafif",
+      "BitterSweet": "Acı / Tatlı",
+      "RelativeBigSmall": "Göreceli Büyük / Küçük",
+      "RelativeLongShort": "Göreceli Uzun / Kısa",
+      "RelativeThinThick": "Göreceli İnce / Kalın",
+      "RelativeWideNarrow": "Göreceli Geniş / Dar",
+      "RelativeFewMuch": "Göreceli Az / Çok",
+      "BeforeAfter": "Önce / Sonra",
+      "BelowAbove": "Aşağıda / Yukarıda",
+      "BesideOpposite": "Yanında / Karşısında",
+      "InFrontOfBehind": "Önünde / Arkasında",
+      "NearFar": "Yakın / Uzak",
+      "HighLow": "Yüksek / Alçak",
+      "YesNo": "Evet / Hayır",
+      "TazeBayat": "Taze / Bayat",
+      "KirisikDuzgun": "Kırışık / Düzgün",
+      "SivriKut": "Sivri / Küt",
+      "ParlakMat": "Parlak / Mat",
+      "OldNew": "Eski / Yeni",
+      "CauseEffect": "Neden - Sonuç",
+      "SequencingStories": "Olay Sıralama",
+      "DragAndDropCounting": "Sürükle-Bırak Sayma",
+      "DragAndDropPositioning": "Sürükle-Bırak Konumlandırma",
+      "HalfQuarterWhole": "Bütün / Yarım / Çeyrek",
+      "MessyClean": "Dağınık / Düzgün",
+      "StraightCurved": "Düz / Eğri",
+      "Sudoku": "Görsel Sudoku",
+      "AliveLifeless": "Canlı / Cansız",
+      "Between": "Arasında",
+      "OddEven": "Tek / Çift",
+      "RelativeNearFar": "Göreceli Yakın / Uzak",
+      "RelativeHighLow": "Göreceli Yüksek / Alçak",
+      "DerinSig": "Derin / Sığ",
+      "KalabalikTenha": "Kalabalık / Tenha",
+      "HungryFull": "Aç / Tok",
+      "YoungOld": "Genç / Yaşlı",
+      "LeftRight": "Sol / Sağ",
+      "Senses": "Duyularımız",
+      "TembelCaliskan": "Tembel / Çalışkan",
+      "SeffafOpak": "Şeffaf / Opak",
+      "FastSlow": "Hızlı / Yavaş",
+      "FindTheSoundInImage": "Görselde Sesi Bul",
+      "FindTheLetter": "Harfi Bul",
+      "FindTheLetterInGrid": "Harf Izgarası",
+      "SoundPresence": "Ses Var mı?",
+      "Syllabification": "Heceleme",
+      "EmbeddedStory": "Gömülü Hikaye"
+    },
+    "planPreview": {
+      "title": "Bugünün Akışı",
+      "thisSession": "Bu oturumda sırasıyla:",
+      "ifGood": "İyi giderse bir sonraki oturumda:"
+    }
+  },
+  "developmentNotes": {
+    "title": "Güncelleme Bilgileri",
+    "subtitle": "Uygulamamız büyümeye devam ediyor! Sabırlarınız için teşekkürler.",
+    "thisUpdate": {
+      "title": "Bu Güncellemede",
+      "items": [
+        "Program Modu'nda bazı eski kullanıcıların ilerlemelerinin 1. üniteye sıfırlanmasına neden olan hata giderildi. Bu aksaklık için özür dileriz — etkilenen eski kullanıcılara Öğretmenler Günü hediyesi olarak ücretsiz Premium üyeliği 30 Kasım 2025 tarihine kadar tanımladık. Ayrıca mevcut/eskiden Premium olan kullanıcılara ek 1 ay hediye edildi."
+      ],
+      "_tempNotes": [
+        "NOT: Aşağıdaki öğeler geçici notlardır — bir sonraki güncellemede i18n dosyalarından kaldırılacaktır."
+      ]
+    },
+    "programMode": {
+      "menuTitle": "Program Modu",
+      "menuSubtitle": "Uzman planıyla günlük oturum başlat",
+      "units": "Üniteler",
+      "unitsCount": "{count} Ünite"
+    },
+    "thisUpdateAddendum": {
+      "smallVisuals": "Büyük/Küçük kavram çiftlerinde, gerçekte küçük olan varlıkların görselleri çocuğun karışmaması için biraz daha küçültüldü."
+    },
+    "developerMessage": {
+      "short": "Not: Bu uygulamayı 6 yaşındaki otizmli oğlumla test ederek geliştiriyorum; geri bildiriminizi beklerim.",
+      "long": "Not: Bu uygulamayı 6 yaşındaki otizmli oğlumla test ederek geliştiriyorum. Okulda işlenen konuları ve öğretmen geri bildirimlerini de dikkate alıyorum. Öneri veya gözleminiz varsa lütfen geri bildirim gönderin."
+    },
+    "modes": {
+      "title": "Mod Geliştirmeleri",
+      "programMode": "Program modu geliştirilecek",
+      "reinforcementMode": "Pekiştirme modu eklenecek",
+      "angerMode": "Nazik uyarı modu: aşırı tekrar algılandığında geri bildirim kademeli ve sakin şekilde güçlenecek"
+    },
+    "content": {
+      "title": "İçerik ve Etkinlik Genişletmeleri",
+      "newObjects": "Yeni nesneler eklenecek",
+      "objectCategories": "Nesne kategorileri alt dallara ayrılacak",
+      "activityAudio": "Etkinlik seslendirmeleri daha açıklayıcı hale getirilecek",
+      "letterActivities": "Harf etkinlikleri geliştirilecek",
+      "letterDrawing": "Harf çizim çalışmaları eklenecek",
+      "freeGames": "Adam asmaca gibi serbest oyunlar eklenecek",
+      "fineMotor": "İnce motor ve akıl oyunları geliştirilecek"
+    },
+    "languages": {
+      "title": "Dil Yapısı ve Çoklu Dil Desteği",
+      "existingReview": "Mevcut yabancı diller elden geçirilecek",
+      "newLanguages": "Yeni diller eklenecek",
+      "learningActivities": "Çoklu dil yapısı, yabancı dil öğrenme aktivitelerine dönüştürülecek"
+    },
+    "themes": {
+      "title": "Tema ve Görsel Düzenlemeler",
+      "redesign": "Temalar yeniden düzenlenecek"
+    },
+    "reports": {
+      "title": "Raporlama ve Geri Bildirim Sistemi",
+      "improvedReports": "Raporlar seviyesi geliştirilecek",
+      "detailedFeedback": "Sadece etkinlik başarısı değil, etkinlik içindeki zorlanılan nesne/kavram da belirtilecek"
+    }
+  }
+}

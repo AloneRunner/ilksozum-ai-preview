@@ -1,0 +1,1523 @@
+{
+  "reasoning": {
+    "title": "Akıl Oyunları",
+    "activities": {
+      "whatDoesntBelong": {
+        "title": "Hangisi Farklı?",
+        "subtitle": "Gruba uymayanı bul"
+      },
+      "functionalMatching": {
+        "title": "İşlevsel Eşleştirme",
+        "subtitle": "Nesneleri görevlerine göre eşle"
+      },
+      "causeEffect": {
+        "title": "Neden - Sonuç",
+        "subtitle": "Olaylar arasındaki ilişkiyi bul"
+      },
+      "sequencingStories": {
+        "title": "Olay Sıralama",
+        "subtitle": "Hikayeyi doğru sıraya diz"
+      },
+      "patternCompletion": {
+        "title": "Örüntü Tamamlama",
+        "subtitle": "Sıradaki şekli tahmin et"
+      },
+      "sudoku": {
+        "title": "Görsel Sudoku",
+        "subtitle": "Eksik parçayı tamamla"
+      },
+      "memoryCards": {
+        "title": "Hafıza Kartları",
+        "subtitle": "Kartların eşini bul",
+        "instruction": "Kartların yerini aklında tut ve eşlerini bul.",
+        "remainingLabel": "Kalan karşılaştırma",
+        "memorizeTitle": "Ezberle!",
+        "playTitle": "Eşini Bul"
+      },
+      "dragAndDropCounting": {
+        "title": "Nesneleri Taşı",
+        "subtitle": "İstenen sayıda nesneyi taşı"
+      },
+      "dragAndDropPositioning": {
+        "title": "Nesneyi Yerleştir",
+        "subtitle": "Nesneyi doğru yere yerleştir",
+        "boxLabel": "KUTU"
+      },
+      "hangman": {
+        "title": "Adam Asmaca",
+        "subtitle": "Kelimeyi tahmin et"
+      }
+    },
+    "causeEffect": {
+      "rounds": {
+        "1": {
+          "question": "Yağmur yağınca ne yaparız?"
+        },
+        "2": {
+          "question": "Dondurma neden erir?"
+        },
+        "3": {
+          "question": "Tohum ne olur?"
+        },
+        "4": {
+          "question": "Eller nasıl temizlenir?"
+        },
+        "5": {
+          "question": "Bunu düşürürsen ne olur?"
+        },
+        "6": {
+          "question": "Ateş nasıl yanar?"
+        },
+        "7": {
+          "question": "Çekiçle vazo kırarsan ne olur?"
+        },
+        "8": {
+          "question": "Kar yağınca ne giyeriz?"
+        },
+        "9": {
+          "question": "Bebek acıkınca ne yapar?"
+        },
+        "10": {
+          "question": "Gömlek nasıl düzleşir?"
+        },
+        "11": {
+          "question": "Gece olunca ne yaparız?"
+        },
+        "12": {
+          "question": "Çiçek nasıl büyür?"
+        },
+        "13": {
+          "question": "Kitap okuyunca ne olur?"
+        },
+        "14": {
+          "question": "Balonu şişirince ne olur?"
+        },
+        "15": {
+          "question": "Hamur pişince ne olur?"
+        }
+      }
+    },
+    "fiveWOneH": {
+      "q_who_to_when_sick": {
+        "question": "Hastalanınca kime gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_to_when_fire": {
+        "question": "Yangın çıkınca kimi ararız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_teaches_at_school": {
+        "question": "Okulda bize kim ders anlatır?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_brings_letter": {
+        "question": "Mektupları kim getirir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_flies_plane": {
+        "question": "Uçağı kim kullanır?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_cuts_hair": {
+        "question": "Saçımızı kesmesi için kime gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_cooks_food": {
+        "question": "Yemeği kim pişirir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_provides_milk": {
+        "question": "Sütü bize kim sağlar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_makes_honey": {
+        "question": "Balı kim yapar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_reads_bedtime_stories": {
+        "question": "Geceleri bize masal anlatıp bizi kim uyutur?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_do_we_play_with": {
+        "question": "Birlikte oyun oynadığımız kişi kimdir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_is_sad_about_broken_toy": {
+        "question": "Oyuncağı kırıldığı için kim üzgün olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_is_happy_to_see_food": {
+        "question": "Yemeğini görünce kim sevinir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_is_playing_with_ball": {
+        "question": "Topla oynayan kimdir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_is_driving_car": {
+        "question": "Arabayı süren kimdir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_plows_field_and_grows_vegetables": {
+        "question": "Tarlayı sürüp sebze ve meyveleri kim yetiştirir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_goes_to_space_in_rocket": {
+        "question": "Rokete binip uzaya kim gider?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_wears_crown_and_lives_in_palace": {
+        "question": "Masallarda tacı olan ve sarayda yaşayan kimdir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_gives_first_aid": {
+        "question": "Yaralanan veya hasta olan birine ilk yardımı kim yapar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_who_studies_and_learns_at_school": {
+        "question": "Okulda ders çalışıp yeni şeyler öğrenen kimdir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_brush_teeth_with": {
+        "question": "Dişlerimizi fırçalarken fırçanın üzerine ne süreriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_use_for_soup": {
+        "question": "Çorbayı içmek için ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_erase_with": {
+        "question": "Yanlış yazdığımızda ne ile sileriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_dry_after_bath": {
+        "question": "Banyo yaptıktan sonra ne ile kurulanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_chickens_give_us_for_breakfast": {
+        "question": "Tavuklar bize kahvaltıda yediğimiz ne verir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_wash_hands_with": {
+        "question": "Ellerimizi yıkarken ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_use_to_paint": {
+        "question": "Resim yapmak için ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_use_to_tie_hair": {
+        "question": "Saçımızı bağlamak için ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_put_under_head_when_sleeping": {
+        "question": "Uyurken başımızın altına ne koyarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_wear_on_feet_when_going_out": {
+        "question": "Dışarı çıkarken ayağımıza ne giyeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_people_who_cant_see_far_wear": {
+        "question": "Uzağı iyi göremeyenler ne takar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_put_on_birthday_cake_and_blow": {
+        "question": "Doğum günü pastasının üzerine ne koyup üfleriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_squeeze_on_salad_for_sour_taste": {
+        "question": "Salataya ekşi bir tat vermesi için ne sıkarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_use_to_hammer_nail_on_wall": {
+        "question": "Duvara çivi çakmak için ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_burn_to_get_warm": {
+        "question": "Isınmak için ne yakarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_put_stuff_in_when_going_to_school": {
+        "question": "Okula giderken eşyalarımızı neyin içine koyarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_is_crispy_snack_made_of_potatoes": {
+        "question": "Çok sevdiğimiz, çıtır çıtır yenen atıştırmalık, patatesten yapılan nedir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_drink_water_with": {
+        "question": "Suyu ne ile içeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_stick_on_letter_to_mail": {
+        "question": "Mektubu postalamak için üzerine ne yapıştırırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_babies_drink_milk_with": {
+        "question": "Bebekler sütü ne ile içer?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_use_to_fix_messy_hair": {
+        "question": "Dağınık saçlarımızı düzeltmek için ne kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_what_spread_on_bread_for_breakfast": {
+        "question": "Ekmeğin üzerine kahvaltıda ne süreriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_doctors_work": {
+        "question": "Doktorlar nerede çalışır?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_go_to_swing": {
+        "question": "Salıncakta sallanmak için nereye gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_sleep_at_night": {
+        "question": "Gece olunca nerede uyuruz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_fish_live": {
+        "question": "Balıklar nerede yaşar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_teachers_teach": {
+        "question": "Öğretmenler nerede ders anlatır?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_planes_fly": {
+        "question": "Uçaklar nerede uçar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_ships_sail": {
+        "question": "Gemiler nerede yüzer?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_cars_go": {
+        "question": "Arabalar nerede gider?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_eat_out_with_family": {
+        "question": "Ailemizle dışarıda yemek yemek için nereye gidebiliriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_buy_food_for_home": {
+        "question": "Eve yiyecek almak için nereye gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_is_place_with_lots_of_books": {
+        "question": "Bir sürü kitabın olduğu ve kitap okuyabildiğimiz yer neresidir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_camels_usually_live": {
+        "question": "Develer genellikle nerede yaşar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_bears_usually_live": {
+        "question": "Ayılar genellikle nerede yaşar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_put_clean_clothes": {
+        "question": "Temiz giysilerimizi nereye koyarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_go_to_sunbathe_and_swim_in_summer": {
+        "question": "Yazın güneşlenmek ve yüzmek için nereye gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_birds_lay_eggs": {
+        "question": "Kuşlar yumurtalarını nereye yapar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_cook_cooks": {
+        "question": "Aşçı yemekleri nerede pişirir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_where_set_up_tent_for_camping": {
+        "question": "Kamp yapmak için çadırımızı nereye kurarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_use_umbrella": {
+        "question": "Şemsiyeyi ne zaman kullanırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_make_snowman": {
+        "question": "Kardan adamı ne zaman yaparız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_see_owls": {
+        "question": "Baykuşları genellikle ne zaman görürüz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_see_stars_in_sky": {
+        "question": "Gökyüzünde yıldızları ne zaman görürüz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_roosters_crow": {
+        "question": "Horozlar genellikle ne zaman öter?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_wear_beanie_when_cold": {
+        "question": "Başımız üşüdüğünde, bereyi ne zaman takarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_usually_go_to_beach": {
+        "question": "Plaja genellikle ne zaman gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_blow_out_candles_on_cake": {
+        "question": "Pastanın üzerindeki mumları ne zaman üfleriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_eat": {
+        "question": "Ne zaman yemek yeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_sleep": {
+        "question": "Ne zaman uyuruz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_bears_hibernate": {
+        "question": "Ayılar ne zaman kış uykusuna yatar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_usually_go_to_bed": {
+        "question": "Genellikle ne zaman yatağımıza gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_see_sun_in_sky": {
+        "question": "Gökyüzünde güneşi ne zaman görürüz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_turn_on_light_in_room": {
+        "question": "Odanın ışığını ne zaman açarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_wear_gloves_when_hands_cold": {
+        "question": "Ellerimiz üşüdüğünde eldivenlerimizi ne zaman giyeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_usually_wear_shorts": {
+        "question": "Genellikle ne zaman şort giyeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_when_wash_hands": {
+        "question": "Ellerimizi ne zaman yıkarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_ice_cream_melted": {
+        "question": "Dondurma neden erimiş olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_hair_is_wet": {
+        "question": "Bu saç neden ıslak?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_is_cold": {
+        "question": "Çocuk neden üşüyor olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_is_crying": {
+        "question": "Bu çocuk neden ağlıyor olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_holds_umbrella": {
+        "question": "Çocuk neden şemsiye tutuyor?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_wrinkled_clothes_became_smooth": {
+        "question": "Kırışık elbiseler neden bu kadar düzgün hale geldi?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_hands_get_dirty": {
+        "question": "Ellerimiz neden kirlenir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_is_tired": {
+        "question": "Bu çocuk neden yorulmuş olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_is_lying_down": {
+        "question": "Bu çocuk neden yatıyor?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_vase_is_broken": {
+        "question": "Vazo neden kırılmış olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_room_is_bright": {
+        "question": "Oda neden aydınlık?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_floor_is_wet": {
+        "question": "Yerler neden ıslak olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_room_is_dark": {
+        "question": "Oda neden karanlık?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_child_is_happy": {
+        "question": "Çocuk neden mutlu olmuş olabilir?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_dirty_dishes_are_clean": {
+        "question": "Kirli tabaklar neden temizlendi?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_why_some_people_wear_glasses": {
+        "question": "Bazı insanlar neden gözlük takar?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_go_to_school": {
+        "question": "Okula nasıl gideriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_open_door": {
+        "question": "Kapıyı nasıl açarız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_baby_feels": {
+        "question": "Bu bebek kendini nasıl hissediyor?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_reach_high_place": {
+        "question": "Yüksek bir yere nasıl ulaşırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_travel_at_sea": {
+        "question": "Denizde nasıl seyahat ederiz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_clean_room": {
+        "question": "Odayı nasıl temizleriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_dry_hands_after_washing": {
+        "question": "Ellerimizi yıkadıktan sonra nasıl kurularız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_child_feels": {
+        "question": "Bu çocuk kendini nasıl hissediyor?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_eat_pasta": {
+        "question": "Makarnayı nasıl yeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_comb_hair": {
+        "question": "Saçımızı nasıl tararız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_cut_paper": {
+        "question": "Kağıdı nasıl keseriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_measure_height": {
+        "question": "Boyumuzu nasıl ölçeriz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_talk_to_someone_far_away": {
+        "question": "Uzaktaki biriyle nasıl konuşuruz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_light_a_dark_room": {
+        "question": "Karanlık bir odayı nasıl aydınlatırız?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_cook_food": {
+        "question": "Yiyecekleri nasıl pişiririz?",
+        "correct": "",
+        "wrong": ""
+      },
+      "q_how_rabbit_moves": {
+        "question": "Tavşan nasıl hareket eder?",
+        "correct": "",
+        "wrong": ""
+      }
+    }
+  },
+  "fineMotor": {
+    "activities": {
+      "lineTracing": {
+        "title": "Çizgi Takip",
+        "subtitle": "Parmağınla yolu takip et"
+      },
+      "coloring": {
+        "title": "Şekil Boyama",
+        "subtitle": "Şekilleri boyamak için dokun"
+      },
+      "puzzle": {
+        "title": "Basit Yapboz",
+        "subtitle": "Resmi tamamlamak için parçaları sürükle"
+      },
+      "rhythm": {
+        "title": "Ritim Takip",
+        "subtitle": "İzle ve ritmi tekrar et"
+      }
+    }
+  },
+  "experimental": {
+    "menuTitle": "Deneysel Kavram Etkinlikleri",
+    "relativeComparison": {
+      "title": "Göreceli Karşılaştırma",
+      "menuSubtitle": "Bir karşılaştırma etkinliği seç.",
+      "instruction": "Açılan iki kartı karşılaştır ve soruyu cevapla.",
+      "remainingLabel": "Kalan karşılaştırma",
+      "images": {
+        "950": "En küçük",
+        "951": "Örnek 951",
+        "952": "Örnek 952",
+        "953": "En büyük",
+        "954": "En geniş",
+        "955": "Örnek 955",
+        "956": "Örnek 956",
+        "957": "En dar",
+        "958": "En ince",
+        "959": "Örnek 959",
+        "960": "Örnek 960",
+        "961": "En kalın",
+        "962": "En az",
+        "963": "Örnek 963",
+        "964": "Örnek 964",
+        "965": "En çok",
+        "966": "En kısa",
+        "967": "Örnek 967",
+        "968": "Örnek 968",
+        "969": "En uzun",
+        "970": "En yakın",
+        "971": "Örnek 971",
+        "972": "Örnek 972",
+        "973": "En uzak",
+        "974": "En alçak",
+        "975": "Örnek 975",
+        "976": "Örnek 976",
+        "977": "En yüksek"
+      }
+    }
+  },
+  "lineTracing": {
+    "instruction": "Parmağınla çizgiyi takip et. Çizginin üzerinde kal!"
+  },
+  "rhythmFollowing": {
+    "instruction": "Önce ritmi izle, sonra aynı şekilde dokun/basılı tut.",
+    "fail": "Tekrar dene!",
+    "watch": "Önce ritmi izle…",
+    "go": "Sıra sende!"
+  },
+  "simplePuzzle": {
+    "comingSoon": "Bu etkinlik yakında eklenecek."
+  },
+  "games": {
+    "hangman": {
+      "pickLetter": "Harf seç",
+      "remainingLives": "Kalan Hak",
+      "category": "Kategori",
+      "newGame": "Yeni Oyun",
+      "youWinTitle": "Tebrikler!",
+      "youWinDesc": "Kelimeyi buldun!",
+      "youLoseTitle": "Kaybettin",
+      "wordLabel": "Kelime",
+      "speak": {
+        "win": "Tebrikler! Kelimeyi buldun!",
+        "wordWas": "Kelime"
+      }
+    },
+    "objectCollector": {
+      "title": "Nesne Toplama",
+      "subtitle": "Doğru nesneleri sepete topla",
+      "instructions": "← → ok tuşları veya fare/parmağınla sepeti hareket ettir",
+      "youWin": "Tebrikler!",
+      "gameOver": "Oyun Bitti",
+      "finalScore": "Skor",
+      "collectFruits": "Sadece meyveleri topla!",
+      "collectAnimals": "Sadece hayvanları topla!",
+      "collectVehicles": "Sadece araçları topla!",
+      "collectRed": "Sadece kırmızı olanları topla!",
+      "collectFood": "Sadece yiyecekleri topla!",
+      "collectSchoolItems": "Sadece okul eşyalarını topla!",
+      "collectToys": "Sadece oyuncakları topla!",
+      "collectLargeAnimals": "Sadece büyük hayvanları topla!"
+    },
+    "emotionPuppet": {
+      "title": "Duygu Kuklası",
+      "subtitle": "Yüz parçalarını birleştir",
+      "instruction": "{emotion} bir yüz yap!",
+      "facePreview": "Yüz Önizleme",
+      "targetEmotion": "Hedef",
+      "selectEyebrows": "Kaşları Seç",
+      "selectEyes": "Gözleri Seç",
+      "selectMouth": "Ağzı Seç",
+      "checkButton": "Kontrol Et",
+      "emotions": {
+        "happy": "Mutlu",
+        "sad": "Üzgün",
+        "angry": "Kızgın",
+        "surprised": "Şaşkın"
+      },
+      "feedback": {
+        "correct": "Harika! {emotion} yüzü yaptın!",
+        "incorrect": "Tekrar dene!"
+      },
+      "parts": {
+        "eyes": {
+          "happy": "Neşeli Gözler",
+          "sad": "Üzgün Gözler",
+          "angry": "Kızgın Gözler",
+          "surprised": "Şaşkın Gözler"
+        },
+        "mouth": {
+          "happy": "Gülen Ağız",
+          "sad": "Üzgün Ağız",
+          "angry": "Kızgın Ağız",
+          "surprised": "Şaşkın Ağız"
+        },
+        "eyebrows": {
+          "happy": "Neşeli Kaşlar",
+          "sad": "Üzgün Kaşlar",
+          "angry": "Kızgın Kaşlar",
+          "surprised": "Şaşkın Kaşlar"
+        }
+      }
+    }
+  },
+  "fiveWOneH": {
+    "category": {
+      "who": "Kim?",
+      "what": "Ne?",
+      "where": "Nerede?",
+      "when": "Ne Zaman?",
+      "why": "Neden?",
+      "how": "Nasıl?",
+      "mixed": "Karışık"
+    },
+    "q_who_to_when_sick": {
+      "question": "Hastalanınca kime gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_to_when_fire": {
+      "question": "Yangın çıkınca kimi ararız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_uses_this": {
+      "question": "Bunu kim kullanır?",
+      "correct": "Evet! Kara tahtayı öğretmen kullanır.",
+      "wrong": "Hayır, bunu genellikle öğretmen kullanır."
+    },
+    "q_who_brings_letter": {
+      "question": "Mektupları kim getirir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_brush_teeth_with": {
+      "question": "Dişlerimizi fırçalarken fırçanın üzerine ne süreriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_brush_teeth_with_129": {
+      "question": "Dişlerimizi ne ile fırçalarız?",
+      "correct": "Evet! Dişlerimizi diş macunu ile fırçalarız.",
+      "wrong": "Hayır, dişlerimizi onunla fırçalamayız."
+    },
+    "q_what_eat_with": {
+      "question": "Yemek yemek için ne kullanırız?",
+      "correct": "Doğru! Yemek yemek için çatal kullanırız.",
+      "wrong": "Hayır, yemek için o kullanılmaz."
+    },
+    "q_where_doctor_works": {
+      "question": "Doktor nerede çalışır?",
+      "correct": "Evet! Doktor hastanede çalışır.",
+      "wrong": "Hayır, doktor hastanede çalışır."
+    },
+    "q_where_is_swing": {
+      "question": "Salıncak nerededir?",
+      "correct": "Doğru! Salıncak çocuk parkındadır.",
+      "wrong": "Hayır, salıncak parkta bulunur."
+    },
+    "q_where_do_we_sleep": {
+      "question": "Nerede uyuruz?",
+      "correct": "Evet! Yatakta uyuruz.",
+      "wrong": "Hayır, orada uyumayız."
+    },
+    "q_where_fish_lives": {
+      "question": "Balık nerede yaşar?",
+      "correct": "Evet! Balık akvaryumda yaşar.",
+      "wrong": "Hayır, balık orada yaşamaz."
+    },
+    "q_when_see_owl": {
+      "question": "Baykuşu ne zaman görürüz?",
+      "correct": "Doğru! Baykuşu gece görürüz.",
+      "wrong": "Hayır, baykuş genelde gece görülür."
+    },
+    "q_when_use_umbrella": {
+      "question": "Şemsiyeyi ne zaman kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_wear_beanie": {
+      "question": "Ne zaman bere takarız?",
+      "correct": "Doğru! Karlı havada bere takarız.",
+      "wrong": "Hayır, o zaman bere takmayız."
+    },
+    "q_why_icecream_melted": {
+      "question": "Dondurma neden eridi?",
+      "correct": "Evet! Dondurma güneşten erir.",
+      "wrong": "Hayır, dondurma bunun yüzünden erimez."
+    },
+    "q_why_clothes_neat": {
+      "question": "Elbiseler neden düzgün?",
+      "correct": "Doğru! Çünkü ütülendi.",
+      "wrong": "Hayır, bu yüzden düzgün olmaz."
+    },
+    "q_how_go_to_school": {
+      "question": "Okula nasıl gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_open_door": {
+      "question": "Kapıyı nasıl açarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_baby_feels": {
+      "question": "Bu bebek kendini nasıl hissediyor?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_is_sleeping_child": {
+      "question": "Bu çocuk nerede uyuyor olabilir?",
+      "correct": "Evet! Genelde yatakta uyuruz.",
+      "wrong": "Hayır, genelde yatakta uyuruz."
+    },
+    "q_why_child_wants_play": {
+      "question": "Bu çocuk neden oyun oynamak istiyor?",
+      "correct": "Doğru! Eğlenmek ve arkadaşlarıyla vakit geçirmek istiyor.",
+      "wrong": "Hayır, genelde eğlenmek ve arkadaşlarıyladır."
+    },
+    "q_where_child_wants_to_go_outside": {
+      "question": "Dışarıda nereye gitmek isteyebilir?",
+      "correct": "Evet! Parka gitmek isteyebilir.",
+      "wrong": "Hayır, genelde parka gitmek ister."
+    },
+    "q_why_child_tired": {
+      "question": "Bu çocuk neden yorulmuş olabilir?",
+      "correct": "Doğru! Uzun süre oynadığı veya az uyuduğu için olabilir.",
+      "wrong": "Hayır, genellikle uzun aktivite ya da az uyku yüzündendir."
+    },
+    "q_where_child_wants_go_park": {
+      "question": "Bu çocuk hangi yere gitmek istiyor?",
+      "correct": "Evet! Parka gitmek istiyor.",
+      "wrong": "Hayır, başka bir yere gitmek istemiyor."
+    },
+    "q_how_child_prefers_drive": {
+      "question": "Bu çocuk arabayla nasıl gezer?",
+      "correct": "Doğru! Emniyet kemeri takarak ve ebeveyniyle.",
+      "wrong": "Hayır, güvenli şekilde ve yetişkinle olmalı."
+    },
+    "q_when_rhino_active": {
+      "question": "Gergedanlar genelde ne zaman daha aktiftir?",
+      "correct": "Doğru! Türüne göre gündüz veya alacakaranlıkta olabilir.",
+      "wrong": "Hayır, gece değil genelde."
+    },
+    "q_where_camels_live": {
+      "question": "Develer genelde nerede bulunur?",
+      "correct": "Evet! Çöller ve kuru bölgelerde.",
+      "wrong": "Hayır, genellikle çöllerdedir."
+    },
+    "q_where_fish_live_915": {
+      "question": "Balıklar genelde nerede yaşar?",
+      "correct": "Evet! Suyun içinde yaşarlar.",
+      "wrong": "Hayır, su dışında yaşamazlar."
+    },
+    "q_when_bears_hibernate": {
+      "question": "Ayılar ne zaman kış uykusuna yatar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_flies_plane": {
+      "question": "Uçağı kim kullanır?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_cuts_hair": {
+      "question": "Saçımızı kesmesi için kime gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_provides_milk": {
+      "question": "Sütü bize kim sağlar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_erase_text": {
+      "question": "Yazıyı silmek için ne kullanırız?",
+      "correct": "Doğru! Yazıyı silmek için silgi kullanırız.",
+      "wrong": "Hayır, yazıyı onunla silmeyiz."
+    },
+    "q_what_measure_height": {
+      "question": "Boyunu ölçmek için ne kullanırsın?",
+      "correct": "Evet! Boyu ölçmek için cetvel kullanırız.",
+      "wrong": "Hayır, boyu onunla ölçmeyiz."
+    },
+    "q_what_dry_after_bath": {
+      "question": "Banyo yaptıktan sonra ne ile kurulanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_to_eat": {
+      "question": "Yemek yemek için nereye gideriz?",
+      "correct": "Evet! Yemek için restorana gideriz.",
+      "wrong": "Hayır, yemek için oraya gitmeyiz."
+    },
+    "q_where_to_read_books": {
+      "question": "Kitap okumak için nereye gidebiliriz?",
+      "correct": "Doğru! Kitap okumak için kütüphaneye gidebiliriz.",
+      "wrong": "Hayır, kitap okumak için orası uygun değil."
+    },
+    "q_where_to_shop": {
+      "question": "Alışverişi nereden yaparız?",
+      "correct": "Evet! Alışverişi marketten yaparız.",
+      "wrong": "Hayır, alışverişi oradan yapmayız."
+    },
+    "q_when_go_to_bed": {
+      "question": "Ne zaman yatağımıza gireriz?",
+      "correct": "Doğru! Yatağa gece gireriz.",
+      "wrong": "Hayır, o zaman yatağa girmeyiz."
+    },
+    "q_when_go_to_beach": {
+      "question": "Ne zaman plaja gideriz?",
+      "correct": "Evet! Güneşli havada plaja gideriz.",
+      "wrong": "Hayır, o havada plaja gitmeyiz."
+    },
+    "q_when_make_snowman": {
+      "question": "Kardan adamı ne zaman yaparız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_child_cold": {
+      "question": "Bu çocuk neden üşüyor?",
+      "correct": "Evet! Soğuk hava yüzünden üşüyor.",
+      "wrong": "Hayır, bunun yüzünden üşümez."
+    },
+    "q_why_hair_wet": {
+      "question": "Bu saç neden ıslak?",
+      "correct": "Doğru! Duş alındığı için ıslak.",
+      "wrong": "Hayır, bu yüzden ıslak değil."
+    },
+    "q_how_reach_high_shelf": {
+      "question": "Yüksek bir rafa nasıl ulaşırız?",
+      "correct": "Evet! Merdivenle ulaşırız.",
+      "wrong": "Hayır, onunla ulaşamayız."
+    },
+    "q_how_travel_at_sea": {
+      "question": "Denizde nasıl seyahat ederiz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_clean_room": {
+      "question": "Odayı nasıl temizleriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_teaches_at_school": {
+      "question": "Okulda bize kim ders anlatır?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_do_we_drink_water_with": {
+      "question": "Suyu içmek için hangisini kullanırız? Dikkatlice seç.",
+      "correct": "Evet! Suyu bardakla içeriz.",
+      "wrong": "Hayır, suyu onunla içmeyiz."
+    },
+    "q_where_do_we_store_books": {
+      "question": "Kitapları nereye koyarız? Doğru yeri seç.",
+      "correct": "Doğru! Kitaplıkta saklarız.",
+      "wrong": "Hayır, kitapları kitaplıkta saklarız."
+    },
+    "q_when_use_sunscreen": {
+      "question": "Ne zaman güneş kremi sürmeliyiz? Doğru zamanı seç.",
+      "correct": "Evet! Güneşli havada süreriz.",
+      "wrong": "Hayır, güneş kremi genelde güneşli havada sürülür."
+    },
+    "q_why_wash_hands": {
+      "question": "Ellerimizi neden yıkarız? Sağlıklı nedeni seç.",
+      "correct": "Doğru! Temiz olmak ve mikroplardan korunmak için.",
+      "wrong": "Hayır, ellerimizi temiz olmak için yıkarız."
+    },
+    "q_how_dry_hands": {
+      "question": "Ellerimizi yıkadıktan sonra nasıl kurularız? Doğru yöntemi seç.",
+      "correct": "Evet! Havluyla kurularız.",
+      "wrong": "Hayır, eller havluyla kurulanır."
+    },
+    "q_who_makes_honey": {
+      "question": "Balı kim yapar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_reads_bedtime_stories": {
+      "question": "Geceleri bize masal anlatıp bizi kim uyutur?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_do_we_play_with": {
+      "question": "Birlikte oyun oynadığımız kişi kimdir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_is_sad_about_broken_toy": {
+      "question": "Oyuncağı kırıldığı için kim üzgün olabilir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_is_happy_to_see_food": {
+      "question": "Yemeğini görünce kim sevinir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_is_playing_with_ball": {
+      "question": "Topla oynayan kimdir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_is_driving_car": {
+      "question": "Arabayı süren kimdir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_plows_field_and_grows_vegetables": {
+      "question": "Tarlayı sürüp sebze ve meyveleri kim yetiştirir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_goes_to_space_in_rocket": {
+      "question": "Rokete binip uzaya kim gider?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_wears_crown_and_lives_in_palace": {
+      "question": "Masallarda tacı olan ve sarayda yaşayan kimdir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_gives_first_aid": {
+      "question": "Yaralanan veya hasta olan birine ilk yardımı kim yapar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_studies_and_learns_at_school": {
+      "question": "Okulda ders çalışıp yeni şeyler öğrenen kimdir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_erase_with": {
+      "question": "Yanlış yazdığımızda ne ile sileriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_wash_hands_with": {
+      "question": "Ellerimizi yıkarken ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_use_to_tie_hair": {
+      "question": "Saçımızı bağlamak için ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_put_under_head_when_sleeping": {
+      "question": "Uyurken başımızın altına ne koyarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_drink_water_with": {
+      "question": "Suyu ne ile içeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_go_to_swing": {
+      "question": "Salıncakta sallanmak için nereye gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_sleep_at_night": {
+      "question": "Gece olunca nerede uyuruz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_fish_live": {
+      "question": "Balıklar nerede yaşar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_teachers_teach": {
+      "question": "Öğretmenler nerede ders anlatır?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_planes_fly": {
+      "question": "Uçaklar nerede uçar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_ships_sail": {
+      "question": "Gemiler nerede yüzer?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_cars_go": {
+      "question": "Arabalar nerede gider?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_eat_out_with_family": {
+      "question": "Ailemizle dışarıda yemek yemek için nereye gidebiliriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_buy_food_for_home": {
+      "question": "Eve yiyecek almak için nereye gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_is_place_with_lots_of_books": {
+      "question": "Bir sürü kitabın olduğu ve kitap okuyabildiğimiz yer neresidir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_camels_usually_live": {
+      "question": "Develer genellikle nerede yaşar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_bears_usually_live": {
+      "question": "Ayılar genellikle nerede yaşar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_put_clean_clothes": {
+      "question": "Temiz giysilerimizi nereye koyarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_go_to_sunbathe_and_swim_in_summer": {
+      "question": "Yazın güneşlenmek ve yüzmek için nereye gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_birds_lay_eggs": {
+      "question": "Kuşlar yumurtalarını nereye yapar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_cook_cooks": {
+      "question": "Aşçı yemekleri nerede pişirir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_set_up_tent_for_camping": {
+      "question": "Kamp yapmak için çadırımızı nereye kurarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_see_stars_in_sky": {
+      "question": "Gökyüzünde yıldızları ne zaman görürüz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_roosters_crow": {
+      "question": "Horozlar genellikle ne zaman öter?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_wear_beanie_when_cold": {
+      "question": "Başımız üşüdüğünde, bereyi ne zaman takarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_blow_out_candles_on_cake": {
+      "question": "Pastanın üzerindeki mumları ne zaman üfleriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_eat": {
+      "question": "Ne zaman yemek yeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_sleep": {
+      "question": "Ne zaman uyuruz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_usually_go_to_bed": {
+      "question": "Genellikle ne zaman yatağımıza gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_see_sun_in_sky": {
+      "question": "Gökyüzünde güneşi ne zaman görürüz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_turn_on_light_in_room": {
+      "question": "Odanın ışığını ne zaman açarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_wear_gloves_when_hands_cold": {
+      "question": "Ellerimiz üşüdüğünde eldivenlerimizi ne zaman giyeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_usually_wear_shorts": {
+      "question": "Genellikle ne zaman şort giyeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_wash_hands": {
+      "question": "Ellerimizi ne zaman yıkarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_ice_cream_melted": {
+      "question": "Dondurma neden erimiş olabilir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_hair_is_wet": {
+      "question": "Bu saç neden ıslak?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_child_is_cold": {
+      "question": "Çocuk neden üşüyor olabilir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_child_is_crying": {
+      "question": "Bu çocuk neden ağlıyor olabilir?",
+      "correct": "Doğru! Çünkü canı acımış ya da üzgün olabilir.",
+      "wrong": "Hayır, genelde başka bir nedenle ağlamaz."
+    },
+    "q_why_child_holds_umbrella": {
+      "question": "Çocuk neden şemsiye tutuyor?",
+      "correct": "Doğru! Çünkü yağmur yağıyor olabilir veya güneşten korunuyor olabilir.",
+      "wrong": "Hayır, şemsiye genellikle yağmur veya güneş için kullanılır."
+    },
+    "q_why_wrinkled_clothes_became_smooth": {
+      "question": "Kırışık elbiseler neden bu kadar düzgün hale geldi?",
+      "correct": "Doğru! Çünkü ütülenmiş olabilir.",
+      "wrong": "Hayır, ütülenmeden genelde düzgünleşmez."
+    },
+    "q_why_hands_get_dirty": {
+      "question": "Ellerimiz neden kirlenir?",
+      "correct": "Doğru! Oyun oynarken, yemek hazırlarken veya dışarıdayken kirlenebilir.",
+      "wrong": "Hayır, eller her zaman temiz kalmaz; bu yüzden yıkanmaları gerekir."
+    },
+    "q_why_child_is_tired": {
+      "question": "Bu çocuk neden yorulmuş olabilir?",
+      "correct": "Doğru! Uzun süre oynadığı veya yeterince uyumadığı için yorulmuş olabilir.",
+      "wrong": "Hayır, genelde dinlenmeden yorulmaz."
+    },
+    "q_why_child_is_lying_down": {
+      "question": "Bu çocuk neden yatıyor?",
+      "correct": "Doğru! Dinleniyor ya da uyuyor olabilir.",
+      "wrong": "Hayır, genelde dinlenmek ya da uyumak için uzanır."
+    },
+    "q_why_vase_is_broken": {
+      "question": "Vazo neden kırılmış olabilir?",
+      "correct": "Doğru! Düşmüş veya sert bir şeye çarpmış olabilir.",
+      "wrong": "Hayır, vazo genelde düşmeden kırılmaz."
+    },
+    "q_why_room_is_bright": {
+      "question": "Oda neden aydınlık?",
+      "correct": "Doğru! Işık açık olabilir veya güneş içeri giriyor olabilir.",
+      "wrong": "Hayır, ışık olmadan oda parlak olmaz."
+    },
+    "q_why_floor_is_wet": {
+      "question": "Yerler neden ıslak olabilir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_room_is_dark": {
+      "question": "Oda neden karanlık?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_child_is_happy": {
+      "question": "Çocuk neden mutlu olmuş olabilir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_dirty_dishes_are_clean": {
+      "question": "Kirli tabaklar neden temizlendi?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_why_some_people_wear_glasses": {
+      "question": "Bazı insanlar neden gözlük takar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_child_feels": {
+      "question": "Bu çocuk kendini nasıl hissediyor?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_who_cooks_food": {
+      "question": "Yemeği kim pişirir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_use_for_soup": {
+      "question": "Çorbayı içmek için ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_chickens_give_us_for_breakfast": {
+      "question": "Tavuklar bize kahvaltıda yediğimiz ne verir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_use_to_paint": {
+      "question": "Resim yapmak için ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_wear_on_feet_when_going_out": {
+      "question": "Dışarı çıkarken ayağımıza ne giyeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_people_who_cant_see_far_wear": {
+      "question": "Uzağı iyi göremeyenler ne takar?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_put_on_birthday_cake_and_blow": {
+      "question": "Doğum günü pastasının üzerine ne koyup üfleriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_squeeze_on_salad_for_sour_taste": {
+      "question": "Salataya ekşi bir tat vermesi için ne sıkarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_use_to_hammer_nail_on_wall": {
+      "question": "Duvara çivi çakmak için ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_burn_to_get_warm": {
+      "question": "Isınmak için ne yakarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_put_stuff_in_when_going_to_school": {
+      "question": "Okula giderken eşyalarımızı neyin içine koyarız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_is_crispy_snack_made_of_potatoes": {
+      "question": "Çok sevdiğimiz, çıtır çıtır yenen atıştırmalık, patatesten yapılan nedir?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_stick_on_letter_to_mail": {
+      "question": "Mektubu postalamak için üzerine ne yapıştırırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_babies_drink_milk_with": {
+      "question": "Bebekler sütü ne ile içer?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_use_to_fix_messy_hair": {
+      "question": "Dağınık saçlarımızı düzeltmek için ne kullanırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_what_spread_on_bread_for_breakfast": {
+      "question": "Ekmeğin üzerine kahvaltıda ne süreriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_where_doctors_work": {
+      "question": "Doktorlar nerede çalışır?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_see_owls": {
+      "question": "Baykuşları genellikle ne zaman görürüz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_when_usually_go_to_beach": {
+      "question": "Plaja genellikle ne zaman gideriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_reach_high_place": {
+      "question": "Yüksek bir yere nasıl ulaşırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_dry_hands_after_washing": {
+      "question": "Ellerimizi yıkadıktan sonra nasıl kurularız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_eat_pasta": {
+      "question": "Makarnayı nasıl yeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_comb_hair": {
+      "question": "Saçımızı nasıl tararız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_cut_paper": {
+      "question": "Kağıdı nasıl keseriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_measure_height": {
+      "question": "Boyumuzu nasıl ölçeriz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_talk_to_someone_far_away": {
+      "question": "Uzaktaki biriyle nasıl konuşuruz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_light_a_dark_room": {
+      "question": "Karanlık bir odayı nasıl aydınlatırız?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_cook_food": {
+      "question": "Yiyecekleri nasıl pişiririz?",
+      "correct": "",
+      "wrong": ""
+    },
+    "q_how_rabbit_moves": {
+      "question": "Tavşan nasıl hareket eder?",
+      "correct": "",
+      "wrong": ""
+    }
+  }
+}

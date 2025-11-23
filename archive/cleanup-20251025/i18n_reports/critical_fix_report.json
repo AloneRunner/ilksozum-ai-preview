@@ -1,0 +1,156 @@
+[
+  {
+    "file": "en.json",
+    "ok": true,
+    "backup": "backup\\i18n\\en.json.criticalfix.bak",
+    "moves": [
+      {
+        "type": "dotted->nested-skip",
+        "key": "settingsEx.backToSettingsAria",
+        "to": "settingsEx.backToSettingsAria"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.noWordsForGroup",
+        "to": "letters.noWordsForGroup"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.couldNotCreateForLetter",
+        "to": "letters.couldNotCreateForLetter"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.syllableRestarting",
+        "to": "letters.syllableRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "objects.noTestForCategory",
+        "to": "objects.noTestForCategory"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "objects.activityRestarting",
+        "to": "objects.activityRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "categories.objectsIntl.noCuratedSet",
+        "to": "categories.objectsIntl.noCuratedSet"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noContentForActivity",
+        "to": "app.noContentForActivity"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noMoreImagesForActivity",
+        "to": "app.noMoreImagesForActivity"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noActivitySelected",
+        "to": "app.noActivitySelected"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.activityLoadError",
+        "to": "app.activityLoadError"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.randomActivityRestarting",
+        "to": "app.randomActivityRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.activityRestarting",
+        "to": "app.activityRestarting"
+      },
+      {
+        "type": "merge-parentChild->activities",
+        "parent": "reasoning",
+        "child": "memoryCards"
+      }
+    ]
+  },
+  {
+    "file": "de.json",
+    "ok": true,
+    "backup": "backup\\i18n\\de.json.criticalfix.bak",
+    "moves": [
+      {
+        "type": "dotted->nested-skip",
+        "key": "settingsEx.backToSettingsAria",
+        "to": "settingsEx.backToSettingsAria"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.noWordsForGroup",
+        "to": "letters.noWordsForGroup"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.couldNotCreateForLetter",
+        "to": "letters.couldNotCreateForLetter"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "letters.syllableRestarting",
+        "to": "letters.syllableRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "objects.noTestForCategory",
+        "to": "objects.noTestForCategory"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "objects.activityRestarting",
+        "to": "objects.activityRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "categories.objectsIntl.noCuratedSet",
+        "to": "categories.objectsIntl.noCuratedSet"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noContentForActivity",
+        "to": "app.noContentForActivity"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noMoreImagesForActivity",
+        "to": "app.noMoreImagesForActivity"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.noActivitySelected",
+        "to": "app.noActivitySelected"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.activityLoadError",
+        "to": "app.activityLoadError"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.randomActivityRestarting",
+        "to": "app.randomActivityRestarting"
+      },
+      {
+        "type": "dotted->nested",
+        "key": "app.activityRestarting",
+        "to": "app.activityRestarting"
+      },
+      {
+        "type": "merge-parentChild->activities",
+        "parent": "reasoning",
+        "child": "memoryCards"
+      }
+    ]
+  }
+]

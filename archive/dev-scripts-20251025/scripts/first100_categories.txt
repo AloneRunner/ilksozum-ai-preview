@@ -1,0 +1,100 @@
+1	Eşyalar ve Nesneler / Taşıtlar
+2	Eşyalar ve Nesneler / Ev Eşyaları
+3	Canlılar / Bitkiler
+4	none
+5	none
+6	none
+7	none
+8	none
+9	none
+10	none
+11	Mekanlar, Binalar ve Doğa / Doğa ve Uzay
+12	Canlılar / Hayvanlar
+13	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+14	Eşyalar ve Nesneler / Ev Eşyaları
+15	Yiyecekler ve İçecekler / Diğer Yiyecekler
+16	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+17	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+18	Eşyalar ve Nesneler / Diğer Nesneler
+19	Eşyalar ve Nesneler / Ev Eşyaları
+20	Eşyalar ve Nesneler / Okul ve Ofis Eşyaları
+21	Eşyalar ve Nesneler / Ev Eşyaları
+22	Yiyecekler ve İçecekler / Meyveler
+23	Yiyecekler ve İçecekler / Diğer Yiyecekler
+24	Eşyalar ve Nesneler / Ev Eşyaları
+25	Canlılar / Hayvanlar
+26	Canlılar / Hayvanlar
+27	Canlılar / Bitkiler
+28	Canlılar / Hayvanlar
+29	Canlılar / Hayvanlar
+30	Yiyecekler ve İçecekler / Diğer Yiyecekler
+31	Canlılar / Bitkiler
+32	Canlılar / Hayvanlar
+33	none
+34	none
+35	none
+36	none
+37	Eşyalar ve Nesneler / Okul ve Ofis Eşyaları
+38	none
+39	none
+40	none
+41	Canlılar / Hayvanlar
+42	Canlılar / Hayvanlar
+43	Yiyecekler ve İçecekler / Meyveler
+44	none
+45	none
+46	none
+47	none
+48	none
+49	none
+50	none
+51	Eşyalar ve Nesneler / Aletler
+52	Mekanlar, Binalar ve Doğa / Doğa ve Uzay
+53	Eşyalar ve Nesneler / Aletler
+54	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+55	Yiyecekler ve İçecekler / Meyveler
+56	Eşyalar ve Nesneler / Aletler
+57	Canlılar / Bitkiler
+58	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+59	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+60	Yiyecekler ve İçecekler / Diğer Yiyecekler
+61	Mekanlar, Binalar ve Doğa / Doğa ve Uzay
+62	Yiyecekler ve İçecekler / Diğer Yiyecekler
+63	Yiyecekler ve İçecekler / Diğer Yiyecekler
+64	none
+65	Yiyecekler ve İçecekler / Meyveler
+66	Eşyalar ve Nesneler / Ev Eşyaları
+67	Eşyalar ve Nesneler / Ev Eşyaları
+68	Eşyalar ve Nesneler / Ev Eşyaları
+69	none
+70	none
+71	none
+72	Eşyalar ve Nesneler / Aletler
+73	Canlılar / Hayvanlar
+74	none
+75	none
+76	none
+77	none
+78	none
+79	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+80	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+81	Eşyalar ve Nesneler / Ev Eşyaları
+82	none
+83	none
+84	Canlılar / Meslekler
+85	none
+86	none
+87	none
+88	none
+89	none
+90	none
+91	none
+92	Canlılar / Hayvanlar
+93	Eşyalar ve Nesneler / Giysiler ve Aksesuarlar
+94	Yiyecekler ve İçecekler / Meyveler
+95	none
+96	none
+97	none
+98	Yiyecekler ve İçecekler / Sebzeler
+99	Yiyecekler ve İçecekler / Sebzeler
+100	Canlılar / Hayvanlar

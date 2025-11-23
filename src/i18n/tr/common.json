@@ -1,0 +1,184 @@
+{
+  "app": {
+    "name": "İlk Sözüm: Otizm ve Okul Öncesi",
+    "description": "Otizmli çocuklar için kelimeleri, kavramları ve sesleri öğreten interaktif eğitim kartları.",
+    "printPreview": "Baskı Önizleme",
+    "savePdf": "PDF'i Kaydet",
+    "print": "Yazdır",
+    "back": "Geri Dön",
+    "developing": "Geliştirme Aşamasında",
+    "pdfSavedInfo": "PDF kaydedildi. Belgeler klasörünüzü kontrol edin veya paylaş menüsünü kullanın.",
+    "pdfSaveError": "PDF kaydedilirken bir hata oluştu. Lütfen tekrar deneyin.",
+    "pdfCreateError": "PDF oluşturulurken bir hata oluştu. Lütfen tekrar deneyin.",
+    "pdfJobName": "İlk Kelimelerim Kartları",
+    "shareTitle": "PDF Kaydedildi",
+    "shareText": "PDF dosyası kaydedildi. Paylaşmak ister misiniz?",
+    "shareDialogTitle": "PDF'i Paylaş",
+    "noContentForActivity": "Bu aktivite için içerik bulunamadı.",
+    "noMoreImagesForActivity": "Bu aktivite için gösterilecek başka resim kalmadı.",
+    "noActivitySelected": "Aktivite seçilmedi.",
+    "activityLoadError": "Aktivite yüklenirken bir hata oluştu.",
+    "randomActivityRestarting": "Mevcut rastgele aktivite yeniden başlatılıyor...",
+    "activityRestarting": "Aktivite yeniden başlatılıyor..."
+  },
+  "choice": {
+    "readQuestion": "Soruyu Seslendir",
+    "matchPrompt": "Hangisi bununla eşleşiyor?",
+    "label": "Etiket",
+    "hint": "İpucu",
+    "showLabel": "Etiketleri Göster",
+    "hideLabel": "Etiketleri Gizle",
+    "showHint": "İpucunu Göster",
+    "learnShapes": "Şekilleri Öğren",
+    "learnEmotions": "Duyguları Öğren",
+    "hideHint": "İpucunu Gizle",
+    "banImageAria": "Bu resmi bir daha gösterme",
+    "learnColors": "Renkleri Öğren"
+  },
+  "accessibility": {
+    "autoSpeakOn": "Otomatik Seslendirmeyi Aç",
+    "autoSpeakOff": "Otomatik Seslendirmeyi Kapat"
+  },
+  "feedback": {
+    "correctPrefix": "Evet, bu",
+    "wrongPrefix": "Hayır, bu",
+    "rightPrefix": "Doğru, bu",
+    "sentence": {
+      "correct": "Evet, bu {noun} {adjective}.",
+      "wrong": "Hayır, bu {noun} {adjective} değil."
+    }
+  },
+  "settings": {
+    "language": "Dil",
+    "languageSubtitle": "Arayüz ve konuşma dili",
+    "languageNote": "Harf aktiviteleri Beta aşamasındadır. Hatalar olabilir.",
+    "languageAutoNote": "Not: Bazı çeviriler YZ ile oluşturulmuştur ve hata içerebilir. Etkilenen ebeveynlerden özür dileriz — düzeltmemiz için lütfen geri bildirim gönderin."
+  },
+  "categories": {
+    "objectsIntl": {
+      "title": "Nesneler",
+      "subtitle": "Türkçe dışındaki diller için seçilmiş nesne setleri",
+      "noCuratedSet": "Bu kategori için henüz seçilmiş bir set yok."
+    }
+  },
+  "menu": {
+    "hello": "Merhaba",
+    "appTitle": "İlk Sözüm: Eğitim Kartları",
+    "experimentalTag": "Deneysel",
+    "random": {
+      "title": "Rastgele Mod",
+      "subtitle": "Seçili aktivitelerden karışık oyna"
+    },
+    "programMode": {
+      "title": "Program Modu",
+      "subtitle": "Uzman planı ile günlük seans başlat"
+    },
+    "parentTips": {
+      "title": "Ebeveyn İpuçları",
+      "subtitle": "Uygulamayı daha etkili kullanın"
+    },
+    "letterSound": {
+      "title": "Harfler ve Sesler",
+      "subtitle": "Harfleri ve sesleri öğren, hecele ve oku."
+    },
+    "objects": {
+      "title": "Nesneleri Öğrenelim",
+      "subtitle": "Hayvanları, meyveleri ve daha fazlasını öğren."
+    },
+    "concepts": {
+      "title": "Kavram Aktiviteleri",
+      "subtitle": "Renkleri, şekilleri ve zıt kavramları öğren."
+    },
+    "reasoning": {
+      "title": "Akıl Oyunları",
+      "subtitle": "Hafıza, sudoku ve mantık oyunları oyna."
+    },
+    "fineMotor": {
+      "title": "İnce Motor",
+      "subtitle": "Çizgi Takibi, Boyama ve daha fazlası",
+      "developingNote": "Geliştirme Aşamasında",
+      "backButton": "İnce Motor Menüsüne Geri Dön"
+    },
+    "achievements": {
+      "categories": {
+        "fineMotor": "İnce Motor Becerileri"
+      },
+      "fineMotor": {
+        "lineTracing": "Çizgi Takibi",
+        "shapeColoring": "Şekil Boyama",
+        "rhythmFollowing": "Ritim Takibi"
+      }
+    },
+    "fiveWOneH": {
+      "title": "5N1K",
+      "subtitle": "Kim • Ne • Nerede • Ne Zaman • Neden • Nasıl",
+      "developingNote": "Geliştirme Aşamasında",
+      "category": {
+        "who": "Kim?",
+        "what": "Ne?",
+        "where": "Nerede?",
+        "when": "Ne Zaman?",
+        "why": "Neden?",
+        "how": "Nasıl?",
+        "mixed": "Karışık"
+      }
+    }
+  },
+  "common": {
+    "previous": "Önceki",
+    "next": "Sonraki"
+  },
+  "tabs": {
+    "activities": "Aktiviteler",
+    "communication": "İfade Kartları",
+    "achievements": "Raporlar",
+    "settings": "Ayarlar"
+  },
+  "consent": {
+    "title": "Gizlilik Onayı",
+    "body": "Uygulamayı kullanmaya devam etmek için Gizlilik Politikamızı kabul etmelisiniz. Kişisel veri toplamıyoruz; ilerlemeniz ve ayarlarınız cihazınızda kalır. Ücretsiz sürümde kişiselleştirilmemiş reklamlar gösterilebilir.",
+    "accept": "Kabul Ediyorum",
+    "viewPolicy": "Gizlilik Politikasını Oku"
+  },
+  "themes": {
+    "simple": "Basit",
+    "balon": "Balon",
+    "gunes": "Güneş",
+    "tilki": "Tilki",
+    "ay": "Ay",
+    "geceorman": "Gece Ormanı",
+    "yagmur": "Yağmur",
+    "kus": "Kuşlar",
+    "tilki2": "Çöl Tilkisi",
+    "kedi": "Kedi",
+    "kar": "Kar",
+    "gunbatimi": "Gün Batımı",
+    "ay2": "Hilal",
+    "zurafa": "Zürafa",
+    "geometri": "Geometrik",
+    "balloon": "Balon",
+    "sun": "Güneş",
+    "fox": "Tilki",
+    "moon": "Ay",
+    "nightForest": "Gece Ormanı",
+    "rain": "Yağmur",
+    "birds": "Kuşlar",
+    "prairieFox": "Çöl Tilkisi",
+    "cat": "Kedi",
+    "snow": "Kar",
+    "sunset": "Gün Batımı",
+    "crescent": "Hilal",
+    "giraffe": "Zürafa",
+    "geometric": "Geometrik"
+  },
+  "completion": {
+    "heading": "Tebrikler!",
+    "msg": {
+      "low": "Tekrar denemeye ne dersin?",
+      "mid": "Çok iyi gidiyorsun!",
+      "high": "Harika bir iş çıkardın!"
+    },
+    "restart": "Yeniden Oyna",
+    "home": "Ana Menü"
+  }
+}
